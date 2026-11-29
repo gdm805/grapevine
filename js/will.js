@@ -4623,6 +4623,9 @@
     'Utah': { cite: 'Utah Code section 75-2-1001' },
     'Vermont': { cite: 'section 408 of Title 14A of the Vermont Statutes' },
     'Virginia': { cite: 'Va. Code section 64.2-726' },
+    /* Washington (28 Nov 2026, read on app.leg.wa.gov): chapter 11.118 RCW -- a trust for the care of animals is valid (11.118.020),
+       ends when no designated animal is living, no year cap; enforcer may be anyone named (11.118.050), no remainder required (11.118.040) */
+    'Washington': { cite: 'chapter 11.118 RCW' },
     'West Virginia': { cite: 'W. Va. Code section 44D-4-408' },
     'Wisconsin': { cite: 'Wis. Stat. section 701.0408', enforcerNote: 'The Enforcer is the animal protector of this Trust under Wis. Stat. section 701.0408.' },
     'Wyoming': { cite: 'Wyo. Stat. section 4-10-409' }
