@@ -5776,7 +5776,8 @@
   function paintPkgHero(f, idx) {
     var hero = document.querySelector('.will-hero'); if (!hero || f.plan === 'doc') return;
     var over = hero.querySelector('.overline'), h1 = hero.querySelector('h1'), lead = hero.querySelector('.lead'), sw = hero.querySelector('.kind-switch');
-    if (over) over.textContent = 'Document ' + (idx + 1) + ' of ' + f.docs.length + ' \u00b7 ' + window.GVFlow.labelFor(docId);
+    var part = pkgParts(f).filter(function (p) { return p.ids.indexOf(idx) > -1; })[0];
+    if (over) over.textContent = (part && Object.keys(part.bases).length > 1 ? part.label + ' \u00b7 ' : '') + window.GVFlow.labelFor(docId);
     var finished = stepId === 'review' && idx === f.docs.length - 1;
     if (finished) {
       if (over) over.textContent = 'All ' + f.docs.length + ' documents answered';
@@ -5786,14 +5787,47 @@
       return;
     }
     if (h1) h1.textContent = 'Let\u2019s write your ' + pkgName(f) + ' package';
-    if (lead) lead.textContent = 'You\u2019ll answer a few plain questions for each of the ' + f.docs.length + ' documents, one after another, and see a preview of each as you go. Names and details you\u2019ve already given carry over, so you only type them once. Your answers stay in this browser.';
+    if (lead) lead.textContent = 'You\u2019ll answer a few plain questions for each document, one after another, and see a preview of each as you go. Names and details you\u2019ve already given carry over, so you only type them once. Your answers stay in this browser.';
     if (sw) sw.hidden = true;
   }
   function pkgName(f) {
     var short = { will: 'Last Will', essentials: 'Will', health: 'Powers of Attorney and Health Care', trustpaper: 'Trust Paperwork', trustonly: 'Trust', trustdoc: 'Living Trust', doc: 'Document' };
     return short[f.plan] || (f.plan.charAt(0).toUpperCase() + f.plan.slice(1));
   }
+  /* PACKAGE PARTS (Greg, 28 Nov 2026): a package's track shows a few parts, not every document ("listing all of
+     the documents is daunting"). Documents next to each other in the same part become one chip; a couple's two
+     copies of a personal document fall in the same part. A single document bought on its own keeps the list. */
+  var PKG_PARTS = { trust: 'trust', trustjoint: 'trust', schedulea: 'trust', cert: 'trust', affidavit: 'trust', assignment: 'trust',
+    pourover: 'pourover', will: 'will', dpoa: 'dpoa', hcd: 'health', dementia: 'health', hipaa: 'health', finalwishes: 'wishes', contacts: 'wishes' };
+  function pkgParts(f) {
+    var parts = [];
+    f.docs.forEach(function (k, i) {
+      var b = window.GVFlow.baseOf(k), g = PKG_PARTS[b] || k, last = parts[parts.length - 1];
+      if (last && last.g === g) { last.ids.push(i); last.bases[b] = 1; } else { var bs = {}; bs[b] = 1; parts.push({ g: g, ids: [i], bases: bs }); }
+    });
+    parts.forEach(function (p) {
+      p.label = { trust: 'Living Trust Documents', pourover: 'Pour-Over Will', will: 'Will', dpoa: 'Power of Attorney', health: 'Health Care Documents' }[p.g] ||
+        (p.g === 'wishes' ? (p.bases.finalwishes && p.bases.contacts ? 'Final Wishes and Contacts' : (p.bases.finalwishes ? 'Final Wishes' : 'Important Contacts')) : window.GVFlow.baseLabel(f.docs[p.ids[0]]));
+    });
+    return parts;
+  }
   function renderPkgTrack(f, idx) {
+    if (f.plan !== 'doc') {
+      var parts = pkgParts(f), cur = 0;
+      var isDoneAt = function (i) { return (f.done || []).indexOf(f.docs[i]) > -1 || i < idx; };
+      var chips = parts.map(function (p, n) {
+        var here = p.ids.indexOf(idx) > -1, allDone = p.ids.every(isDoneAt);
+        if (here) cur = n;
+        var cls = here ? 'pkg-current' : (allDone ? 'pkg-done' : 'pkg-upcoming');
+        /* the chip opens the part's first unanswered document (or its first, when all are answered) */
+        var to = p.ids.filter(function (i) { return !isDoneAt(i); })[0]; if (to === undefined) to = p.ids[0];
+        var count = here && p.ids.length > 1 ? ' · ' + (p.ids.indexOf(idx) + 1) + ' of ' + p.ids.length : '';
+        return '<a class="pkg-step ' + cls + '" href="' + esc(pageUrl(f.docs[to])) + '">' + (!here && allDone ? '✓ ' : '') + esc(p.label) + count + '</a>';
+      }).join('<span class="pkg-sep">→</span>') + '<span class="pkg-sep">→</span><a class="pkg-step pkg-summary-step" href="' + esc(window.GVUrl('package.html')) + '">Review &amp; download</a>';
+      return '<div class="pkg-track"><span class="pkg-label">' + esc(pkgName(f) + ' package — part ' + (cur + 1) + ' of ' + parts.length) + '</span>' +
+        '<div class="pkg-steps">' + chips + '</div>' +
+        '<button type="button" class="link pkg-restart" data-reset-pkg>Start the whole package over</button></div>';
+    }
     var steps = f.docs.map(function (k, i) {
       /* green with a check = answered (even ones after this document, when coming back from the summary) */
       var isDone = (f.done || []).indexOf(k) > -1 || i < idx;
