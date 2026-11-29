@@ -1022,8 +1022,60 @@
   /* SIGNING COUNTY IN THE NOTARY BLOCK (30 Oct 2026): when the customer has said which county they'll sign in,
      the notary venue line ("County of ____") and an "Executed in ____ County" line carry it instead of a blank.
      A power of attorney governed by another state's law keeps the blank (the county list is the home state's). */
+  /* SIGNING DATE INSIDE THE DOCUMENT (Greg, 28 Nov 2026): the will, pour-over will, power of attorney, health care
+     directive, dementia preferences, HIPAA authorization, Schedule A and codicil print their date lines from state
+     text with blanks. When a signing date has been given (this document's own, or the one shared from the others),
+     those blanks are filled in: the signer's date, the witnesses' date lines and the notary's date (the trust already
+     fills the notary's date the same way). Left blank on purpose: a date line under an agent's, proxy's or
+     representative's acceptance (they may sign another day), the date of another document ("power of attorney dated
+     ___"), and commission or expiration dates. */
+  var DATE_FILL_KINDS = { will: 1, pourover: 1, dpoa: 1, hcd: 1, dementia: 1, hipaa: 1, schedulea: 1, codicil: 1 };
+  function ordinalDay(n) { var s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
+  function fillSignDates(t, iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return t;
+    var year = m[1], month = MONTHS[+m[2] - 1], day = +m[3], full = month + ' ' + day + ', ' + year, dayOf = ordinalDay(day) + ' day of ' + month;
+    var B = '_{3,}';
+    var SKIP_LINE = /\b(agent|advocate|proxy|representative|attorney-in-fact|authority to act|I accept|accept the duties|accept appointment|willing to serve)\b/i;
+    var lines = t.split('\n');
+    for (var i = 0; i < lines.length; i++) {
+      var ln = lines[i];
+      if (ln.indexOf('___') === -1) continue;
+      /* whose date line is this? an acceptance by an agent or representative stays blank */
+      /* only signature lines, short lines and first-person statements by a named person ("I, [name], accept") count (a witness's "I declare ... I am not the agent" does not), so a long paragraph
+         that merely mentions "an agent" doesn't stop the principal's own date */
+      var ctx = lines.slice(Math.max(0, i - 3), i + 1).filter(function (x) { x = x.trim(); return x.charAt(0) === '@' || x.length < 200 || /^I, /.test(x); }).join(' ');
+      if (SKIP_LINE.test(ctx) && !/\bPrincipal'?s? Signature|Signature of Principal|Testator|Declarant/i.test(lines.slice(Math.max(0, i - 2), i).join(' '))) continue;
+      ln = ln
+        /* "this ___ day of ___, 20___" and its variations */
+        .replace(new RegExp('\\b(this|the) ' + B + ' day of the month of ' + B + '(?: of the year ' + B + ')?', 'gi'), function (x, w) { return w + ' ' + ordinalDay(day) + ' day of the month of ' + month + ' of the year ' + year; })
+        .replace(new RegExp('\\b(this|the) ' + B + ' day of ' + B + ',? A\\.D\\.,? ' + B, 'gi'), function (x, w) { return w + ' ' + dayOf + ', A.D., ' + year; })
+        .replace(new RegExp('\\b(this|the) ' + B + ' day of ' + B + '(?:,? (?:in the year )?(?:20 ?_{2,}|' + B + '))?', 'gi'), function (x, w) { return w + ' ' + dayOf + ', ' + year; })
+
+        /* "___, 20___" -- not the date of another document ("power of attorney dated ___, 20___") */
+        .replace(new RegExp('(^|[^A-Za-z])(dated\\s*)?' + B + ',? ?20 ?_{2,}', 'g'), function (x, pre, dated) { return dated && /[a-z]/.test(dated.charAt(0)) ? x : pre + (dated || '') + full; })
+        /* signature-block date lines: "Date: ___", "DATED: ___", "Date ___", "Doc. Date: ___", "Date of notarial act: ___" */
+        .replace(new RegExp('^(@line\\s+(?:DATED|Dated|Date|\\(Date\\)|Doc\\. Date|Date of notarial act)\\s*:?\\s*)' + B, ''), function (x, lab) { return lab + full; })
+        .replace(new RegExp('(\\bSignature: _{3,}\\s+Date:\\s*)' + B, 'g'), function (x, lab) { return lab + full; })
+        /* the notary's "before me on ___", "On ___, before me", "signed my name on ___" */
+        .replace(new RegExp('(\\b(?:before me|signed my name|executed|Executed|acknowledged)(?: [^_]{0,40})? on )' + B + '(\\s*\\((?:D|d)ate\\))?', 'g'), function (x, lab, paren) { return /expire/i.test(lab) ? x : lab + full; })
+        .replace(new RegExp('(^|@line\\s+|[.;]\\s+)(On )' + B + '(,? before me)', 'g'), function (x, pre, on, rest) { return pre + on + full + rest; })
+        .replace(new RegExp('(\\bsign my name to this [^_]{0,80}? on )' + B, 'g'), function (x, lab) { return lab + full; })
+        .replace(new RegExp('(\\ball on )' + B + '( \\(date\\))', 'g'), function (x, lab) { return lab + full; });
+      /* any other notary or oath line: "... before me ... on ___." / "on: (Date) ___" */
+      if (/before me|sworn|acknowledged|subscribed/i.test(ln) && !/expire/i.test(ln))
+        ln = ln.replace(new RegExp('(\\bon:?(?: \\((?:D|d)ate\\))? )' + B + '(?=[\\s.,;]|$)', 'g'), function (x, lab) { return lab + full; });
+      lines[i] = ln;
+    }
+    return lines.join('\n');
+  }
   function docText() {
-    var t = docTextRaw(), c = BLANK ? '' : clean(answers.signingCounty);
+    var t = withSignCounty(docTextRaw());
+    if (BLANK || !DATE_FILL_KINDS[kindKey]) return t;
+    return fillSignDates(t, 'signingDate' in answers ? answers.signingDate : readProfile().signingDate);
+  }
+  function withSignCounty(t) {
+    var c = BLANK ? '' : clean(answers.signingCounty);
     if (!c || (kindKey === 'dpoa' && dpGov(answers) !== answers.state)) return t;
     var bare = c.replace(/\s+(county|parish)$/i, '');
     return t.replace(/^(@line\s+)(county|parish)(\s+of)?(:?\s*)_{4,}/gim, function (m, at, lab, of, sep) { return at + lab + (of || '') + sep + (/[A-Z]{3}/.test(lab) ? bare.toUpperCase() : bare); })
@@ -5965,7 +6017,9 @@
     if (acts && !acts.querySelector('.how-sign-btn')) acts.insertAdjacentHTML('beforeend', '<a class="btn btn-secondary how-sign-btn" href="' + esc(target) + '">How to sign</a>');
     if (!box || !window.GVExport || !window.GVExport.signingSheet) return;
     box.id = 'how-to-sign';
-    if (!clean(answers.signingDate)) box.insertAdjacentHTML('beforeend', '<p class="instr-date"><strong>The date:</strong> it isn\u2019t filled in ahead of time. Every date line in the document is left blank, so you write in the date by hand on the day you sign.</p>');
+    /* the date these documents use: their own answer, or (documents that don't ask) the one given on the others */
+    var docDate = 'signingDate' in answers ? answers.signingDate : (DATE_FILL_KINDS[kindKey] ? readProfile().signingDate : '');
+    if (!clean(docDate)) box.insertAdjacentHTML('beforeend', '<p class="instr-date"><strong>The date:</strong> it isn\u2019t filled in ahead of time. Every date line in the document is left blank, so you write in the date by hand on the day you sign.</p>');
     var label = (window.GVFlow && window.GVFlow.baseLabel) ? window.GVFlow.baseLabel(docId) : 'Your document';
     box.insertAdjacentHTML('beforeend', '<div class="instr-btns"><button type="button" class="btn btn-secondary btn-sm" data-sign-pdf>Download signing steps (PDF)</button></div>' +
       '<p class="hint instr-note" role="status">The signing steps print on their own pages, separate from your document.</p>');
