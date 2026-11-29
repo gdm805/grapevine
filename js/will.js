@@ -911,7 +911,21 @@
     children: { name: '', minor: false }, successors: { name: '' }, coPRs: { name: '' }, gifts: { item: '', to: '', recipient: '' },
     beneficiaries: { name: '', share: '', contingent: 'descendants', contName: '' }
   };
+  /* UNDER 18 (Greg, 28 Nov 2026): "Are any of your children under 18?" is its own Yes/No question (anyMinors).
+     The small per-child "Under 18" box was easy to miss -- and children carried over from the trust all
+     arrive unticked -- so the guardian questions and the will's Guardian article were silently left out.
+     No = no child is a minor; Yes with one of your own children = that child; Yes with more = the ones ticked.
+     Answers saved before this question existed: a ticked child counts as Yes. */
+  function syncMinors(a) {
+    if (!a || a.hasChildren !== 'yes') return;
+    var kids = a.children || [];
+    if (!a.anyMinors && kids.some(function (c) { return clean(c.name) && c.minor; })) a.anyMinors = 'yes';
+    var own = kids.filter(function (c) { return clean(c.name) && c.rel !== 'spouse'; });
+    if (a.anyMinors === 'no') kids.forEach(function (c) { c.minor = false; });
+    else if (a.anyMinors === 'yes' && own.length === 1) own[0].minor = true;
+  }
   function hasMinor(a) {
+    syncMinors(a);
     return a.hasChildren === 'yes' && (a.children || []).some(function (c) { return clean(c.name) && c.minor; });
   }
   var STEPS_WILL = [
@@ -1196,9 +1210,19 @@
         rows = '<div class="rowset">' + answers.children.map(function (c, i) {
           return '<div class="rowitem"><input class="input" data-list="children" data-i="' + i + '" data-f="name" value="' + val(c.name) + '" placeholder="Child\u2019s full name" aria-label="Child ' + (i + 1) + ' name">' +
             (answers.marital === 'married' ? relSelect('children', i, c.rel, CHILD_REL_WILL) : '') +
-            '<label class="check sm"><input type="checkbox" data-list="children" data-i="' + i + '" data-f="minor" data-rerender' + (c.minor ? ' checked' : '') + '><span>Under 18</span></label>' +
             rm('children', i, 'child ' + (i + 1), answers.children.length > 1) + '</div>';
         }).join('') + '</div><button type="button" class="btn btn-secondary btn-sm" data-add="children">+ Add another child</button>';
+        syncMinors(answers);
+        rows += field('Are any of your children under 18?', pills('anyMinors', [['yes', 'Yes'], ['no', 'No']], true),
+          'If so, the next steps ask who would look after them.');
+        var own = [];
+        answers.children.forEach(function (c, i) { if (c.rel !== 'spouse' && (clean(c.name) || answers.children.length > 1)) own.push(i); });
+        if (answers.anyMinors === 'yes' && own.length > 1) {
+          rows += field('Which ones are under 18?', '<div class="checks">' + own.map(function (i) {
+            var c = answers.children[i];
+            return '<label class="check"><input type="checkbox" data-list="children" data-i="' + i + '" data-f="minor" data-rerender' + (c.minor ? ' checked' : '') + '><span>' + (clean(c.name) ? esc(clean(c.name)) : 'Child ' + (i + 1)) + '</span></label>';
+          }).join('') + '</div>');
+        }
       }
       return stepHead('Do you have children?', 'Include adopted children. Stepchildren are not included unless you name them later.') +
         pills('hasChildren', [['yes', 'Yes'], ['no', 'No']], true) + rows +
@@ -1327,6 +1351,11 @@
       if (!a.hasChildren) e.push('Tell us whether you have children.');
       if (a.hasChildren === 'yes' && !a.children.some(function (c) { return clean(c.name); })) e.push('Enter at least one child\u2019s name.');
       if (a.hasChildren === 'yes' && a.marital === 'married' && a.children.some(function (c) { return clean(c.name) && !c.rel; })) e.push('For each child, choose whose child they are.');
+      if (a.hasChildren === 'yes') {
+        syncMinors(a);
+        if (!a.anyMinors) e.push('Tell us whether any of your children are under 18.');
+        else if (a.anyMinors === 'yes' && !a.children.some(function (c) { return clean(c.name) && c.rel !== 'spouse' && c.minor; })) e.push('Tick each of your children who is under 18.');
+      }
     } else if (id === 'guardian') {
       guardianErrors(a, e);
     } else if (id === 'propfid') {
@@ -1552,6 +1581,7 @@
   ];
   /* a guardian can be named only for your OWN minor children, so a spouse's child (a stepchild) is left out */
   function minorsOf(a) {
+    syncMinors(a);
     return (a.children || []).map(function (c, i) { return { child: clean(c.name), minor: !!c.minor, idx: i, rel: c.rel }; }).filter(function (c) { return c.child && c.minor && c.rel !== 'spouse'; });
   }
   /* WHOSE CHILD (married will / pour-over will): 'both' = ours, 'mine' = mine from a prior relationship,
@@ -1595,6 +1625,7 @@
     if (a.propFid === 'yes' && !clean(a.propFidName)) e.push('Enter the name of the person who should manage it.');
   }
   function willKids(a) {
+    syncMinors(a);
     var married = a.marital === 'married';
     var all = (a.children || []).map(function (c) { return { name: clean(c.name), minor: !!c.minor, rel: married ? (c.rel || '') : 'both' }; }).filter(function (c) { return c.name; });
     return {
@@ -1771,6 +1802,11 @@
       if (!a.hasChildren) e.push('Tell us whether you have children.');
       if (a.hasChildren === 'yes' && !a.children.some(function (c) { return clean(c.name); })) e.push('Enter at least one child’s name.');
       if (a.hasChildren === 'yes' && a.marital === 'married' && a.children.some(function (c) { return clean(c.name) && !c.rel; })) e.push('For each child, choose whose child they are.');
+      if (a.hasChildren === 'yes') {
+        syncMinors(a);
+        if (!a.anyMinors) e.push('Tell us whether any of your children are under 18.');
+        else if (a.anyMinors === 'yes' && !a.children.some(function (c) { return clean(c.name) && c.rel !== 'spouse' && c.minor; })) e.push('Tick each of your children who is under 18.');
+      }
     } else if (id === 'trust') {
       if (!clean(a.trustName)) e.push('Enter the name of your trust.');
       if (!handOrig(a) && !newTrustHere(a) && !/^\d{4}-\d{2}-\d{2}$/.test(a.trustDate || '')) e.push('Enter the date your trust was first signed.');
