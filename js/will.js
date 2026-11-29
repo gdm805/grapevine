@@ -1075,11 +1075,15 @@
     return fillSignDates(t, 'signingDate' in answers ? answers.signingDate : readProfile().signingDate);
   }
   function withSignCounty(t) {
-    var c = BLANK ? '' : clean(answers.signingCounty);
+    /* a document that doesn't ask where it's signed (the codicil) uses the signing county given on the others, then its own county */
+    var c = BLANK ? '' : ('signingCounty' in answers ? clean(answers.signingCounty) : (DATE_FILL_KINDS[kindKey] ? clean(readProfile().signingCounty || answers.county || '') : ''));
     if (!c || (kindKey === 'dpoa' && dpGov(answers) !== answers.state)) return t;
     var bare = c.replace(/\s+(county|parish)$/i, '');
     return t.replace(/^(@line\s+)(county|parish)(\s+of)?(:?\s*)_{4,}/gim, function (m, at, lab, of, sep) { return at + lab + (of || '') + sep + (/[A-Z]{3}/.test(lab) ? bare.toUpperCase() : bare); })
-      .replace(/^(@line\s+Executed in )_{4,}(\s+(County|Parish)\b)/gim, function (m, at, rest) { return at + bare + rest; });
+      .replace(/^(@line\s+Executed in )_{4,}(\s+(County|Parish)\b)/gim, function (m, at, rest) { return at + bare + rest; })
+      /* the will's (and codicil's) own execution line, "I execute this Will on ___ in ___ County" (Greg, 28 Nov 2026) */
+      .replace(/(I execute this (?:Will|Codicil) on [^\n]*? in )_{4,}(\s+(?:County|Parish)\b)/g, function (m, at, rest) { return at + bare + rest; })
+      .replace(/(I execute this (?:Will|Codicil) on [^\n]*? in the City or County of )_{4,}/g, function (m, at) { return at + bare; });
   }
   function docTextRaw() {
     if (kindKey === 'dpoa') {
