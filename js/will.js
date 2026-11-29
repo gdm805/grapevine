@@ -2823,7 +2823,7 @@
   /* ---------- REVOCABLE LIVING TRUST (single trustmaker) ---------- */
   var EMPTY_TRUST = {
     state: '', county: '', ageOk: false, freeOk: false,
-    trustName: '', trustNameAuto: false, trustType: 'NEW', origTrustName: '', origTrustDate: '',
+    trustName: '', trustNameAuto: false, trustType: '', origTrustName: '', origTrustDate: '',
     name: '',
     maritalStatus: '', spouse: '', partner: '', revokeSpouse: '',
     children: [{ name: '' }],
@@ -3134,6 +3134,9 @@
     if (id === 'start') {
       if (!st) e.push('Choose your state.');
       else if (!st.supported) e.push(st.note || 'We can’t offer a trust in that state yet.');
+      /* no preset answer (Greg, 28 Nov 2026): with "A new trust" preset, a package skipped this whole screen
+         (the state carries over), so a customer wanting a restatement never saw the choice */
+      if (!a.trustType) e.push('Tell us whether this is a new trust or a restatement of one you already signed.');
       if (a.trustType === 'RESTATEMENT' && !clean(a.trustName)) e.push('Enter the name of your original trust.');
       if (a.trustType === 'RESTATEMENT') {
         if (!a.origTrustDate) e.push('Enter the date your original trust was signed.');
@@ -3173,7 +3176,7 @@
   /* ---------- REVOCABLE LIVING TRUST (joint -- married couple or domestic partners) ---------- */
   var EMPTY_TRUST_JOINT = {
     state: '', county: '', ageOk: false, freeOk: false,
-    trustName: '', trustNameAuto: false, trustType: 'NEW', origTrustName: '', origTrustDate: '',
+    trustName: '', trustNameAuto: false, trustType: '', origTrustName: '', origTrustDate: '',
     name1: '', name2: '',
     maritalStatus: '',
     children: [{ name: '' }],
@@ -3437,6 +3440,9 @@
     if (id === 'start') {
       if (!st) e.push('Choose your state.');
       else if (!st.supported) e.push(st.note || 'We can’t offer a trust in that state yet.');
+      /* no preset answer (Greg, 28 Nov 2026): with "A new trust" preset, a package skipped this whole screen
+         (the state carries over), so a customer wanting a restatement never saw the choice */
+      if (!a.trustType) e.push('Tell us whether this is a new trust or a restatement of one you already signed.');
       if (a.trustType === 'RESTATEMENT' && !clean(a.trustName)) e.push('Enter the name of your original trust.');
       if (a.trustType === 'RESTATEMENT') {
         if (!a.origTrustDate) e.push('Enter the date your original trust was signed.');
