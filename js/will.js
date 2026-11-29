@@ -5798,7 +5798,7 @@
      the documents is daunting"). Documents next to each other in the same part become one chip; a couple's two
      copies of a personal document fall in the same part. A single document bought on its own keeps the list. */
   var PKG_PARTS = { trust: 'trust', trustjoint: 'trust', schedulea: 'trust', cert: 'trust', affidavit: 'trust', assignment: 'trust',
-    pourover: 'pourover', will: 'will', dpoa: 'dpoa', hcd: 'health', dementia: 'health', hipaa: 'health', finalwishes: 'wishes', contacts: 'wishes' };
+    pourover: 'pourover', will: 'will', dpoa: 'dpoa', hcd: 'health', dementia: 'health', hipaa: 'health', finalwishes: 'health', contacts: 'health' };
   function pkgParts(f) {
     var parts = [];
     f.docs.forEach(function (k, i) {
@@ -5806,8 +5806,11 @@
       if (last && last.g === g) { last.ids.push(i); last.bases[b] = 1; } else { var bs = {}; bs[b] = 1; parts.push({ g: g, ids: [i], bases: bs }); }
     });
     parts.forEach(function (p) {
-      p.label = { trust: 'Living Trust Documents', pourover: 'Pour-Over Will', will: 'Will', dpoa: 'Power of Attorney', health: 'Health Care Documents' }[p.g] ||
-        (p.g === 'wishes' ? (p.bases.finalwishes && p.bases.contacts ? 'Final Wishes and Contacts' : (p.bases.finalwishes ? 'Final Wishes' : 'Important Contacts')) : window.GVFlow.baseLabel(f.docs[p.ids[0]]));
+      /* Final Wishes and Important Contacts are part of Health Care Documents (Greg, 28 Nov 2026); a package
+         with only those two (the Will package's Important Contacts) names them as they are */
+      var careDocs = p.bases.hcd || p.bases.dementia || p.bases.hipaa;
+      p.label = (p.g === 'health' && careDocs ? 'Health Care Documents' : { trust: 'Living Trust Documents', pourover: 'Pour-Over Will', will: 'Will', dpoa: 'Power of Attorney' }[p.g]) ||
+        (p.g === 'health' ? (p.bases.finalwishes && p.bases.contacts ? 'Final Wishes and Contacts' : (p.bases.finalwishes ? 'Final Wishes' : 'Important Contacts')) : window.GVFlow.baseLabel(f.docs[p.ids[0]]));
     });
     return parts;
   }
