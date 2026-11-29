@@ -247,11 +247,33 @@
   function autoTrustName(a, kind) {
     if (kind.key !== 'trust' && kind.key !== 'trustjoint') return;
     if (a.trustType === 'RESTATEMENT') { if (a.trustNameAuto) { a.trustName = ''; a.trustNameAuto = false; } return; }
+    /* "What should your trust be called?" (trustNameChoice, Greg 28 Nov 2026): 'auto' = named after the
+       Trustmaker(s); 'own' = the name they type. Answers saved before the question: a typed name = 'own'. */
+    if (!a.trustNameChoice && clean(a.trustName) && !a.trustNameAuto) a.trustNameChoice = 'own';
+    if (a.trustNameChoice === 'own') { if (a.trustNameAuto) { a.trustName = ''; a.trustNameAuto = false; } return; }
+    if (a.trustNameChoice === 'auto') a.trustNameAuto = true;
     if (clean(a.trustName) && !a.trustNameAuto) return;
     var d = defaultTrustName(a, kind.key);
     a.trustName = d; a.trustNameAuto = !!d;
   }
   function theTrust(n) { return !n ? '' : (/^the\s/i.test(n) ? capThe(n) : 'The ' + n); }
+  /* the trust's name, asked on the About you screen of a NEW trust (it used to be an optional box on the first
+     screen, which a package skips when the state carries over -- so the choice was never seen) */
+  function trustNameQ(joint) {
+    if (answers.trustType === 'RESTATEMENT') return '';
+    var d = defaultTrustName(answers, joint ? 'trustjoint' : 'trust');
+    var h = field('What should your trust be called?', pills('trustNameChoice', [['auto', joint ? 'Name it after us' : 'Name it after me'], ['own', joint ? 'Choose our own name' : 'Choose my own name']], true),
+      d ? 'Named after ' + (joint ? 'you both' : 'you') + ', it is called \u201c' + esc(d) + '.\u201d' : (joint ? 'Named after you both, it is called, for example, \u201cThe Maria and John Alvarez Living Trust.\u201d' : 'Named after you, it is called, for example, \u201cThe Maria Elena Alvarez Living Trust.\u201d'));
+    /* switching to "my own name": start from an empty box, not the automatic name */
+    if (answers.trustNameChoice === 'own' && answers.trustNameAuto) { answers.trustName = ''; answers.trustNameAuto = false; }
+    if (answers.trustNameChoice === 'own') h += field('Name of your trust', text('trustName', 'For example, The Alvarez Family Trust'), 'Starting it with \u201cThe\u201d is common, for example \u201cThe Alvarez Family Trust.\u201d You can change it anytime before you sign.');
+    return h;
+  }
+  function trustNameErrors(a, e) {
+    if (a.trustType === 'RESTATEMENT') return;
+    if (!a.trustNameChoice) e.push('Choose what your trust should be called.');
+    else if (a.trustNameChoice === 'own' && !clean(a.trustName)) e.push('Type the name you want for your trust.');
+  }
   /* How property is titled in the trust's name -- the exact wording to give a bank, brokerage or title company:
      "[Name(s)], as (Co-)Trustee(s) of [Trust Name], dated ___, and any amendments made to it" */
   function trustTitle(names, trustName, date, restatedOn) {
@@ -3000,7 +3022,7 @@
         /* a restatement keeps the original trust's name: that is the only name asked for */
         (answers.trustType === 'RESTATEMENT' ?
           field('Name of your original trust', text('trustName', ''), 'Type it exactly as it appears on your trust, starting with \u201cThe\u201d (for example, \u201cThe Alvarez Family Trust\u201d) if your trust\u2019s name begins that way.') + field('Date your original trust was signed', '<input class="input" type="date" data-k="origTrustDate" value="' + val(answers.origTrustDate) + '">') :
-          field('Name your trust (optional)', text('trustName', 'For example, The Maria Elena Alvarez Living Trust'), 'Leave this blank and your trust is named after you, for example \u201cThe Maria Elena Alvarez Living Trust.\u201d You can change it anytime.')) +
+          '') +
         '<div class="checks">' +
         (ABOUT_OK ? '' : '<label class="check"><input type="checkbox" data-k="ageOk"' + (answers.ageOk ? ' checked' : '') + '><span>I am 18 or older.</span></label>' +
         '<label class="check"><input type="checkbox" data-k="freeOk"' + (answers.freeOk ? ' checked' : '') + '><span>I am creating this trust of my own free will.</span></label>') +
@@ -3009,7 +3031,8 @@
     about: function () {
       return stepHead('About you', 'You’re the Trustmaker — the person creating the trust.') +
         field('Your full legal name', text('name', 'For example, Maria Elena Alvarez', { auto: 'off' })) +
-        field('County where you live', countySelect('county'), 'Your other documents use this too, so you won’t be asked again.');
+        field('County where you live', countySelect('county'), 'Your other documents use this too, so you won’t be asked again.') +
+        trustNameQ(false);
     },
     family: function () {
       var h = stepHead('Your family', '') +
@@ -3086,7 +3109,7 @@
       }
       return stepHead('Your trust is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
         '<div class="sum">' +
-        row('Trust name', esc(v.trust_name), 'start') +
+        row('Trust name', esc(v.trust_name), answers.trustType === 'RESTATEMENT' ? 'start' : 'about') +
         row('State', esc(v.state), 'start') +
         row('Trustmaker', esc(v.name), 'about') +
         row('Successor trustee', v.is_cotrustees ? 'Together' + (v.cotrustee_separate ? ' (each may act alone)' : '') + ': ' + v.cotrustees.map(function (c) { return esc(c.cotrustee); }).join(', ') + (v.has_backup_trustees ? '<br>Backup(s): ' + v.backup_trustees.map(function (b) { return esc(b.backup_trustee); }).join(', ') : '') : v.successors.map(function (s) { return esc(s.successor); }).join(', then '), 'trustee') +
@@ -3119,6 +3142,7 @@
       if (!a.freeOk) e.push('Confirm that you are creating this trust of your own free will.');
     } else if (id === 'about') {
       if (clean(a.name).length < 2) e.push('Enter your full legal name.');
+      trustNameErrors(a, e);
     } else if (id === 'family') {
       if (!a.maritalStatus) e.push('Choose your marital status.');
       if (a.maritalStatus === 'MARRIED' && !clean(a.spouse)) e.push('Enter your spouse’s name.');
@@ -3288,7 +3312,7 @@
         /* a restatement keeps the original trust's name: that is the only name asked for */
         (answers.trustType === 'RESTATEMENT' ?
           field('Name of your original trust', text('trustName', ''), 'Type it exactly as it appears on your trust, starting with \u201cThe\u201d (for example, \u201cThe Alvarez Family Trust\u201d) if your trust\u2019s name begins that way.') + field('Date your original trust was signed', '<input class="input" type="date" data-k="origTrustDate" value="' + val(answers.origTrustDate) + '">') :
-          field('Name your trust (optional)', text('trustName', 'For example, The Alvarez Family Trust'), 'Leave this blank and your trust is named after you both, for example \u201cThe Maria and John Alvarez Living Trust.\u201d You can change it anytime.')) +
+          '') +
         '<div class="checks">' +
         (ABOUT_OK ? '' : '<label class="check"><input type="checkbox" data-k="ageOk"' + (answers.ageOk ? ' checked' : '') + '><span>We are both 18 or older.</span></label>' +
         '<label class="check"><input type="checkbox" data-k="freeOk"' + (answers.freeOk ? ' checked' : '') + '><span>We are creating this trust of our own free will.</span></label>') +
@@ -3298,7 +3322,8 @@
       return stepHead('About you both', 'You’re both Trustmakers — the people creating the trust together.') +
         field('First Trustmaker’s full legal name', text('name1', 'For example, Maria Elena Alvarez', { auto: 'off' })) +
         field('Second Trustmaker’s full legal name', text('name2', 'For example, John Michael Alvarez')) +
-        field('County where you live', countySelect('county'), 'Your other documents use this too, so you won’t be asked again.');
+        field('County where you live', countySelect('county'), 'Your other documents use this too, so you won’t be asked again.') +
+        trustNameQ(true);
     },
     family: function () {
       var h = stepHead('Your family', '') +
@@ -3388,7 +3413,7 @@
       }
       return stepHead('Your trust is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
         '<div class="sum">' +
-        row('Trust name', esc(v.trust_name), 'start') +
+        row('Trust name', esc(v.trust_name), answers.trustType === 'RESTATEMENT' ? 'start' : 'about') +
         row('State', esc(v.state), 'start') +
         row('Trustmakers', esc(v.name1) + (v.name2 ? ' and ' + esc(v.name2) : ''), 'about') +
         row('Successor trustee', v.is_cotrustees ? 'Together' + (v.cotrustee_separate ? ' (each may act alone)' : '') + ': ' + v.cotrustees.map(function (c) { return esc(c.cotrustee); }).join(', ') + (v.has_backup_trustees ? '<br>Backup(s): ' + v.backup_trustees.map(function (b) { return esc(b.backup_trustee); }).join(', ') : '') : v.successors.map(function (s) { return esc(s.successor); }).join(', then '), 'trustee') +
@@ -3421,6 +3446,7 @@
     } else if (id === 'about') {
       if (clean(a.name1).length < 2) e.push('Enter the first Trustmaker’s full legal name.');
       if (clean(a.name2).length < 2) e.push('Enter the second Trustmaker’s full legal name.');
+      trustNameErrors(a, e);
     } else if (id === 'family') {
       if ((a.children || []).some(function (c) { return clean(c.name) && !c.rel; })) e.push('For each child, choose whose child they are.');
       if (!a.maritalStatus) e.push('Choose whether you are married or registered domestic partners.');
