@@ -1435,7 +1435,10 @@
     if (a.trusteeMode === 'COTRUSTEES' && !clean(a.successors[0].name) && (a.cotrustees || []).some(function (x) { return clean(x.name); })) { a.successors[0].name = clean(a.cotrustees[0].name); a.cotrustees = a.cotrustees.slice(1); }
     var plan = planOf(a);
     if (plan === 'trust') plan = '';
-    var h = planPicker('successor trustee', false);
+    /* joint trust: the Trustmakers already serve, and the survivor serves alone, so this only picks who comes after both */
+    var h = KIND.key === 'trustjoint'
+      ? planPicker('successor trustee', false, 'Who should take over after both of you?', 'Backups step in only if the person before them can’t serve, in the order you list them. None of them serves while either of you can.')
+      : planPicker('successor trustee', false);
     if (!plan) return h;
     applyPlan(a, plan, 'co');
     h += field(isCoPlan(plan) ? 'First successor co-trustee’s full name' : 'Successor trustee’s full name', '<input class="input" data-list="successors" data-i="0" data-f="name" value="' + val(a.successors[0].name) + '" placeholder="Full legal name" autocomplete="off" aria-label="Successor trustee">');
@@ -1546,15 +1549,15 @@
     else { b.prMode = isCoPlan(plan) ? 'co' : 'successive'; b.trusteeMode = isCoPlan(plan) ? 'COTRUSTEES' : 'SUCCESSIVE'; }
     return b;
   }
-  function planPicker(noun, trustOk) {
+  function planPicker(noun, trustOk, ask, hint) {
     var a = answers, plan = planOf(a), p = trustOk ? trustPeople() : null;
     if (plan === 'trust' && !p) plan = '';
     var opts = [['', 'Choose one'], ['one', 'One person'], ['backups', 'One person, with backup(s)'],
       ['separate', 'Two or more people, any one can act alone'], ['together', 'Two or more people, who must act together']];
     if (p) opts.push(['trust', 'Same as my trust: ' + trustPeopleText(p)]);
-    return field('How do you want to name your ' + noun + '?', '<select class="input" data-k="peoplePlan" data-rerender autocomplete="off" aria-label="How do you want to name your ' + noun + '">' +
+    return field(ask || 'How do you want to name your ' + noun + '?', '<select class="input" data-k="peoplePlan" data-rerender autocomplete="off" aria-label="How do you want to name your ' + noun + '">' +
       opts.map(function (o) { return '<option value="' + o[0] + '"' + (plan === o[0] ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('') + '</select>',
-      'Backups step in only if the person before them can’t serve, in the order you list them.');
+      hint || 'Backups step in only if the person before them can’t serve, in the order you list them.');
   }
   function trustNote(noun) {
     var p = trustPeople();
@@ -3346,7 +3349,11 @@
       return h;
     },
     trustee: function () {
-      return stepHead('Who should manage your trust if neither of you can?', 'Each of you serves as an initial Trustee, and while both of you can, you act together. When one of you dies or can no longer serve, the other continues as the sole Trustee. Your successor trustee takes over only after neither of you is able to serve.') + trusteeFields();
+      /* Greg, 28 Nov 2026: the personal documents let each person pick an agent from a dropdown (often the spouse), so
+         couples expected to name each other here too. The joint trust does that automatically -- said plainly first. */
+      return stepHead('Who should manage your trust if neither of you can?', 'While you\u2019re both able, you serve together as Trustees.') +
+        '<div class="jt-note"><strong>If one of you dies or can\u2019t serve, the other serves alone as Trustee.</strong> This is automatic, so you don\u2019t need to name each other here. The people you name below take over only when neither of you can serve.</div>' +
+        trusteeFields();
     },
     firstdeath: function () {
       return stepHead('When the first of you dies, what happens to that person\u2019s share?', 'Either way, the survivor keeps full control of their own share, and everything is provided for the survivor first. The difference is what happens to the share of the one who died.') +

@@ -78,6 +78,8 @@ textarea.input { min-height: 92px; padding: 12px 14px; line-height: 1.5; font-fa
 .errs { background: #fbe4e4; color: #9c2f2f; border-radius: var(--r-md); padding: 14px 16px; font-size: 15px; }
 .errs ul { margin: 6px 0 0 18px; padding: 0; }
 .errs p { margin-top: 4px; }
+.jt-note { background: var(--grape-tint); color: var(--ink); border-radius: var(--r-md); padding: 12px 16px; font-size: 15px; line-height: 1.5; margin: 0 0 18px; }
+.jt-note strong { color: var(--grape-deep); }
 .restored { background: var(--leaf-tint); color: var(--leaf-deep); border-radius: var(--r-md); padding: 10px 14px; font-size: 14px; }
 .nav-row { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; padding-top: 18px; border-top: 1px solid var(--line); }
 .sum { display: grid; }
