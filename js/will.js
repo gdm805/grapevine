@@ -814,7 +814,16 @@
     var v = {};
     try { v = buildVars(answers, states, tpl.settings) || {}; } catch (e) { v = {}; }
     var subs = answers.state ? [(answers.state === 'District of Columbia' ? 'District of Columbia' : 'State of ' + answers.state)] : [];
-    var front = [{ k: 'cover', lines: lines, subs: subs, dated: 'Dated: ' + (v.signing_date || '____________________') }];
+    /* the cover's date (Greg, 28 Nov 2026): a document that asks for the signing date uses its own answer (the Health
+       Care Directive asks but never set signing_date, so its cover stayed blank); a document that doesn't ask (Schedule A,
+       the wills, power of attorney, dementia preferences, HIPAA, Important Contacts) uses the date given on the
+       others, since the documents are signed at one sitting */
+    var sd = v.signing_date || '';
+    if (!sd) {
+      var own = 'signingDate' in answers ? answers.signingDate : readProfile().signingDate;
+      if (own && /^\d{4}-\d{2}-\d{2}$/.test(own)) sd = longDate(own);
+    }
+    var front = [{ k: 'cover', lines: lines, subs: subs, dated: 'Dated: ' + (sd || '____________________') }];
     if (TOC_KINDS[kindKey]) {
       var items = blocks.filter(function (b) { return b.k === 'article'; }).map(function (b) { return { n: b.n, t: b.t }; });
       if (items.length > 1) front.push({ k: 'toc', items: items });
