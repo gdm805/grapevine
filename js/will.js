@@ -2214,7 +2214,7 @@
      directive the person already has, so it asks fewer questions than the will or the power of attorney. */
   var EMPTY_DEM = {
     state: '', capableOk: false, capacityCheck: '',
-    name: '',
+    name: '', signingDate: '',
     valueAutonomy: false, valueComfort: false, valueCustom: false, valueCustomText: '',
     approach: '', customizeStages: false, mildGoal: '', moderateGoal: '', advancedGoal: '',
     hospitalization: '', infection: '', polst: '',
@@ -2282,7 +2282,8 @@
         '<div class="checks">' +
         (ABOUT_OK ? '' : '<label class="check"><input type="checkbox" data-k="capableOk"' + (answers.capableOk ? ' checked' : '') + '><span>I am 18 or older, and I am making this of my own free will.</span></label>') +
         '</div>' +
-        field('Right now, are you able to understand this document and communicate your own wishes?', pills('capacityCheck', [['yes', 'Yes'], ['unsure', 'I’m not sure']], true));
+        field('Right now, are you able to understand this document and communicate your own wishes?', pills('capacityCheck', [['yes', 'Yes'], ['unsure', 'I’m not sure']], true)) +
+        signDateField('Sign it the same day as your health care directive.');   /* (Greg, 30 Nov 2026: a document bought on its own had no date to use) */
       if (answers.capacityCheck === 'unsure') {
         h += '<div class="restored">That’s okay — this will be here whenever you’re ready. If you have any legal questions about your particular circumstances we recommend that you seek a qualified attorney to assist you.</div>';
       }
@@ -2674,7 +2675,7 @@
   /* ---------- HIPAA AUTHORIZATION ---------- */
   var EMPTY_HIPAA = {
     state: '', ageOk: false, freeOk: false,
-    name: '', dob: '', address: '',
+    name: '', dob: '', address: '', signingDate: '',
     recipients: [{ name: '', contact: '' }],
     agentName: '', agentAddress: '', agentContact: '', alt1Name: '', alt2Name: '',
     authPsych: '', psychRecipients: '', psychPurpose: '',
@@ -2840,7 +2841,8 @@
     },
     signing: function () {
       return stepHead('Signing', '') +
-        field('Will someone sign this on your behalf, as your legally authorized representative?', pills('signedByRep', [['yes', 'Yes'], ['no', 'No']], true));
+        field('Will someone sign this on your behalf, as your legally authorized representative?', pills('signedByRep', [['yes', 'Yes'], ['no', 'No']], true)) +
+        signDateField();   /* (Greg, 30 Nov 2026) */
       },
     review: function () {
       var v = buildVarsHipaa(answers, states, tpl.settings);
@@ -4425,7 +4427,7 @@
     state: '', spouseMarried: '', spouseName: '',
     trustType: 'SINGLE',
     trustName: '', origTrustDate: '', trustRestated: '', restatementDate: '',
-    tm1Name: '', tm2Name: '',
+    tm1Name: '', tm2Name: '', signingDate: '',
     assetRealProperty: '', realProperty: [{ address: '', ownership: '', countyState: '', deedReference: '' }],
     assetBank: '', bankAccounts: [{ institution: '', type: '', last4: '', ownership: '' }],
     assetBrokerage: '', brokerageAccounts: [{ institution: '', type: '', last4: '', ownership: '' }],
@@ -4504,6 +4506,7 @@
           if (answers.spouseMarried === 'yes') h += field('Your spouse\u2019s or partner\u2019s full legal name', text('spouseName', ''));
         }
       }
+      h += signDateField();   /* the date Schedule A is signed (Greg, 30 Nov 2026) */
       return h;
     },
     assets: function () {
