@@ -1400,7 +1400,7 @@
       }
       var bens = v.beneficiaries.map(function (b) { return esc(b.beneficiary) + ' (' + esc(b.share) + '%)'; }).join(', ');
       var pr = (v.pr_co ? 'Together' + (v.pr_separate ? ' (each may act alone)' : '') + ': ' + esc(v.co_prs.map(function (x) { return x.co_pr; }).join(', ')) : esc(v.executor)) + (v.has_successors ? '<br>Backup(s): ' + esc(v.successors.map(function (x) { return x.successor; }).join(', ')) : '');
-      return stepHead('Your will is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
+      return stepHead('Your will is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps.') +
         '<div class="sum">' +
         row('Lives in', esc([v.county ? v.county + ' County' : '', v.state].filter(Boolean).join(', ')), 'start') +
         row('Name', esc(v.name) + (v.has_spouse ? ', married to ' + esc(v.spouse) : ''), 'about') +
@@ -1856,7 +1856,7 @@
       if (planOf(answers) === 'trust') pr = 'Same as your trust: ' + pr;
       if (v.successors.length) pr += '<br>Backup(s): ' + esc(v.successors.map(function (x) { return x.successor; }).join(', '));
       var guardians = v.guardian_nominations.map(function (g) { return (v.guardian_nominations.length > 1 ? esc(g.applies_to) + ': ' : '') + esc(g.guardian); }).join('; ');
-      return stepHead('Your pour-over will is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
+      return stepHead('Your pour-over will is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps.') +
         '<div class="sum">' +
         row('Lives in', esc([v.county ? v.county + ' County' : '', v.state].filter(Boolean).join(', ')), 'start') +
         row('Name', esc(v.name) + (v.married_or_dp ? ', with ' + esc(v.spouse) : ''), 'about') +
@@ -2164,7 +2164,7 @@
       }
       var agent = esc(v.agent) + (v.has_co_agents ? ' and ' + esc(v.co_agents.map(function (x) { return x.co_agent; }).join(', ')) + (v.co_separate ? ' (each may act alone)' : ' (must act together)') : '') + (v.has_successors ? '<br>Backup(s): ' + esc(v.successors.map(function (x) { return x.successor; }).join(', ')) : '');
       var starts = dpSet(answers, 'effective_choice') === 'no' ? 'Right away (the only option in ' + esc(v.governing_state) + ')' : (answers.effective === 'incapacity' ? 'Only if I become incapacitated' : (answers.effective === 'now' ? 'Right away' : ''));
-      return stepHead('Your power of attorney is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
+      return stepHead('Your power of attorney is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps.') +
         '<div class="sum">' +
         row('Lives in', esc([v.county ? v.county + ' County' : '', v.state].filter(Boolean).join(', ')), 'start') +
         row('Form used', esc(v.governing_state), 'start') +
@@ -2606,7 +2606,7 @@
       function row(label, value, goto) {
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
-      return stepHead('Your health care directive is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
+      return stepHead('Your health care directive is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps.') +
         '<div class="sum">' +
         row('State', esc(v.state), 'start') +
         row('Name', esc(v.name), 'about') +
@@ -3175,7 +3175,7 @@
       function row(label, value, goto) {
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
-      return stepHead('Your trust is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
+      return stepHead('Your trust is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps.') +
         '<div class="sum">' +
         row('Trust name', esc(v.trust_name), answers.trustType === 'RESTATEMENT' ? 'start' : 'about') +
         row('State', esc(v.state), 'start') +
@@ -3193,7 +3193,6 @@
         '<p class="hint export-status" id="export-status" role="status"></p>' +
         (draft ? '<p class="draft-inline">This is a preview. Your final copy, without the preview mark, downloads after checkout.</p>' : '') +
         '<div class="instr">' + instr + '</div>' +
-        deedBox() +
         '<p class="reset"><button type="button" class="link" data-reset>Start over</button></p>';
     }
   };
@@ -3486,7 +3485,7 @@
       function row(label, value, goto) {
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
-      return stepHead('Your trust is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
+      return stepHead('Your trust is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps.') +
         '<div class="sum">' +
         row('Trust name', esc(v.trust_name), answers.trustType === 'RESTATEMENT' ? 'start' : 'about') +
         row('State', esc(v.state), 'start') +
@@ -3503,7 +3502,6 @@
         '<p class="hint export-status" id="export-status" role="status"></p>' +
         (draft ? '<p class="draft-inline">This is a preview. Your final copy, without the preview mark, downloads after checkout.</p>' : '') +
         '<div class="instr">' + instr + '</div>' +
-        deedBox() +
         '<p class="reset"><button type="button" class="link" data-reset>Start over</button></p>';
     }
   };
@@ -3726,7 +3724,7 @@
       function row(label, value, goto) {
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
-      return stepHead('Your Certification is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below.') +
+      return stepHead('Your Certification is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps.') +
         '<div class="sum">' +
         row('Trust name', esc(v.trust_name), 'start') +
         row('State', esc(v.state), 'start') +
@@ -3922,7 +3920,7 @@
       function row(label, value, goto) {
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
-      return stepHead('Your Affidavit is ready to review', 'Read every word. Then download the PDF, print it, and follow the signing steps below — it must be sworn before a notary, not just signed.') +
+      return stepHead('Your Affidavit is ready to review', 'Read every word. Then download the PDF, print it, and follow your signing steps — it must be sworn before a notary, not just signed.') +
         '<div class="sum">' +
         row('Trust name', esc(v.trust_name), 'start') +
         row('State', esc(v.state), 'start') +
@@ -4301,7 +4299,7 @@
       function row(label, value, goto) {
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
-      return stepHead('Your Final Wishes are ready to review', 'Read every word, then follow the signing steps below for your state.') +
+      return stepHead('Your Final Wishes are ready to review', 'Read every word, then follow your signing steps.') +
         '<div class="sum">' +
         row('Your name', esc(v.name), 'you') +
         row('State', esc(v.state), 'start') +
@@ -4778,7 +4776,7 @@
       function row(label, value, goto) {
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
-      return stepHead('Your pet trust is ready to review', 'Read every word, then follow the signing steps below for your state.') +
+      return stepHead('Your pet trust is ready to review', 'Read every word, then follow your signing steps.') +
         '<div class="sum">' +
         row('Trust', esc(v.trust_name), 'about') +
         row('Lives in', esc(v.county_state), 'start') +
@@ -5053,7 +5051,7 @@
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
       var ch = [v.do_trustee ? 'Successor trustee' : '', v.do_residue ? 'Who receives what’s left' : '', v.do_add_gifts ? 'Gifts added' : '', v.do_remove_gifts ? 'Gifts cancelled' : '', v.do_backups ? 'Backup beneficiaries' : '', v.do_young ? 'Young beneficiaries' : '', v.do_pets ? 'Pets' : '', v.do_exclude ? 'People who receive nothing' : ''].filter(Boolean).join(', ');
-      return stepHead('Your amendment is ready to review', 'Read every word, then follow the signing steps below.') +
+      return stepHead('Your amendment is ready to review', 'Read every word, then follow your signing steps.') +
         '<div class="sum">' +
         row('Amendment', esc(v.ordinal + ' Amendment to ' + v.trust_name), 'trust') +
         row('Trustmaker' + (v.is_joint ? 's' : ''), esc(v.trustmakers), 'trust') +
@@ -5352,7 +5350,7 @@
         return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
       }
       var ch = [v.do_executor ? 'Personal representative' : '', v.do_guardian ? 'Guardian' : '', v.do_residue ? 'Who receives what’s left' : '', v.do_add_gifts ? 'Gifts added' : '', v.do_remove_gifts ? 'Gifts cancelled' : '', v.do_backups ? 'Backup beneficiaries' : '', v.do_young ? 'Young beneficiaries' : '', v.do_pets ? 'Pets' : '', v.do_exclude ? 'People who receive nothing' : ''].filter(Boolean).join(', ');
-      return stepHead('Your codicil is ready to review', 'Read every word, then follow the signing steps below for your state.') +
+      return stepHead('Your codicil is ready to review', 'Read every word, then follow your signing steps.') +
         '<div class="sum">' +
         row('Codicil', esc(v.ordinal + ' Codicil to the will of ' + v.name), 'will') +
         row('Will dated', esc(v.will_date), 'will') +
@@ -5722,7 +5720,6 @@
           : 'Read it over. When your package is finished, you\u2019ll pay once, then download everything.';
       }
       signingHelp();
-      deedHelp();
       reviewBeforePay();
       /* next to the Download button on every document's last screen (28 Oct 2026, Greg) */
       var dlBtn = stepEl.querySelector('[data-pdf]'), dlRow = dlBtn && dlBtn.closest('.actions');
@@ -5936,101 +5933,29 @@
     } catch (e) { return; /* storage blocked: keep the steps here */ }
     var p = document.createElement('p');
     p.className = 'hint pkg-sign-note';
-    p.innerHTML = 'The signing steps for this document are the first pages of the \u201cDownload all\u201d PDF on your <a href="' + esc(window.GVUrl('package.html')) + '">package summary</a>.';
+    p.innerHTML = 'The signing steps for this document are the first pages of the \u201cDownload all\u201d PDF on your <a href="' + esc(window.GVUrl('package.html')) + '">package summary</a>. <a href="' + esc(window.GVUrl('signing.html')) + '">How signing works</a>';
     box.parentNode.replaceChild(p, box);
   }
-  /* "How to sign", easy to find (8 Oct 2026 -- customers kept asking how to sign): a "How to sign" button beside
-     Download and Print that jumps to the steps (inside a package, to the package summary, where every document's
-     steps are), plus "Download / Print signing steps", which make a separate PDF of just the steps
-     (js/will-export.js signingSheet) -- never part of the document itself. */
-  /* DEED WORKSHEET (22 Nov 2026): a living trust's review screen offers a one- or two-page PDF that gathers what a
-     deed preparer, title company, attorney or county recorder asks for when a home is moved into the trust: the
-     exact new-owner wording, the property from the trust's own Schedule A answers, blanks to copy from the current
-     deed, and what to ask the county. Instructions only, never a deed (deed rules differ by state and county).
-     Facts only: it names who can prepare a deed, it doesn't choose one. */
-  function deedBox() {
-    return '<div class="deed-ws"><h3>Moving your home into your trust</h3>' +
-      '<p>A home goes into a trust by a new deed, recorded with the county. Deed forms and recording rules differ by state and county, so Tovakin doesn’t prepare deeds. This worksheet gathers what a deed preparer, title company, attorney or county recorder will ask for, with your trust’s exact wording filled in.</p>' +
-      '<div class="instr-btns"><button type="button" class="btn btn-secondary btn-sm" data-deed-ws>Download deed worksheet (PDF)</button></div>' +
-      '<p class="hint deed-ws-note" role="status"></p></div>';
-  }
-  function deedBlocks() {
-    var v = buildVars(answers, states, tpl.settings), joint = kindKey === 'trustjoint';
-    var owners = joint ? [v.name1, v.name2].filter(Boolean).join(' and ') : v.name;
-    var B = '________________________________________';
-    var homes = (answers.realProperty || []).filter(function (h) { return clean(h.address); });
-    if (!homes.length) homes = [{}];
-    var bl = [{ k: 'center', t: 'Deed Worksheet: Moving Your Home Into Your Trust' },
-      { k: 'p', t: 'This is a worksheet, not a deed. It is not signed or recorded. Bring it to whoever prepares your deed: a title company, an attorney, an online deed service, or the county recorder’s office, which can tell you the forms and fees it uses.' },
-      { k: 'plain', t: 'First: get a copy of your current deed' },
-      { k: 'p', t: 'Request a copy of the current deed for the property from the county recorder’s office in the county where the property is. Many counties provide copies online, by mail or in person, often for a small fee. Most of the information on the new deed can be copied from the current deed: the owners’ names, the legal description, the parcel number and the recording information.' },
-      { k: 'plain', t: 'The new owner' },
-      { k: 'p', t: 'On the new deed, the owner receiving the property (the grantee) is the trust’s trustee' + (joint ? 's' : '') + ', named like this:' },
-      { k: 'p', t: '**' + v.title_line + '**' },
-      { k: 'p', t: v.trust_type === 'RESTATEMENT' ? 'The date shown is the date of the original trust.' : 'The trust\u2019s date is the date you sign it in front of the notary.' + (v.signing_date ? '' : ' Fill it in above once it is signed.') }];
-    if (!joint) {
-      bl.push({ k: 'p', t: '**Example** (one person’s trust, with that person as the only trustee). The exact wording of your deed form depends on your state:' });
-      bl.push({ k: 'p', t: 'Grantor (from): ' + (v.name || 'Jane Smith') + ', [your name and status as they appear on the current deed, for example “an unmarried person”]' });
-      bl.push({ k: 'p', t: 'Grantee (to): ' + (v.name || 'Jane Smith') + ', as Trustee of ' + (theTrust(v.trust_name) || 'The Jane Smith Living Trust') + ', dated [the date you signed the trust], and any amendments made to it' });
-    }
-    homes.forEach(function (h, i) {
-      bl.push({ k: 'plain', t: homes.length > 1 ? 'Property ' + (i + 1) : 'The property' });
-      bl.push({ k: 'line', t: 'Property address: ' + (clean(h.address) || B) });
-      bl.push({ k: 'line', t: 'County and state: ' + (clean(h.countyState) || B) });
-      bl.push({ k: 'line', t: 'Owner(s) on the current deed, exactly as written there: ' + B });
-      bl.push({ k: 'line', t: 'How title is held now (for example sole owner, joint tenants, community property): ' + (clean(h.ownership) || B) });
-      bl.push({ k: 'line', t: 'Parcel number (APN), often on the current deed or the property tax bill: ' + B });
-      bl.push({ k: 'line', t: 'Current deed’s recording number or book and page, and date: ' + B });
-      bl.push({ k: 'p', t: '**Legal description.** Copy it word for word from the current deed. The street address alone is not enough.' });
-      bl.push({ k: 'line', t: B + B });
-      bl.push({ k: 'line', t: B + B });
-      bl.push({ k: 'line', t: B + B });
-    });
-    bl.push({ k: 'plain', t: 'Who signs the new deed' });
-    bl.push({ k: 'p', t: 'The current owner' + (joint ? 's' : '') + ' on the deed (the grantor' + (joint ? 's' : '') + '), here ' + owners + ', usually before a notary. In some states a spouse who is not on the deed must also sign, for example because of homestead or community property rules.' });
-    bl.push({ k: 'plain', t: 'What to ask the county recorder or your deed preparer' });
-    bl.push({ k: 'ul', items: [
-      'Which deed form is used for a transfer to your own trust in this state (often a quitclaim, grant or warranty deed).',
-      'The recording fee and the page rules: margins, paper size, and the blank space the county needs at the top.',
-      'Whether a transfer tax applies, and the exemption form for a transfer into your own revocable trust.',
-      'Any property tax, homestead or change-of-ownership form that must be filed with the deed.',
-      'Whether the deed must say who prepared it, and whether it can be recorded electronically.'] });
-    bl.push({ k: 'plain', t: 'After it is recorded' });
-    bl.push({ k: 'ul', items: [
-      'Keep the recorded deed (or a copy) with your trust, and list the property on your Schedule A.',
-      'Tell your home insurer about the transfer. Insurers often add the trust to the policy.',
-      'If there is a mortgage: federal law (the Garn-St Germain Act) generally keeps a lender from calling a home loan due because the borrower moved the home into the borrower’s own revocable trust and still lives there. Many lenders still ask to be told.',
-      'If you have a homestead or senior property tax exemption, check whether it carries over or must be filed again.'] });
-    return bl;
-  }
-  function deedHelp() {
-    var btn = stepEl.querySelector('[data-deed-ws]'); if (!btn || !window.GVExport) return;
-    var msg = stepEl.querySelector('.deed-ws-note');
-    btn.addEventListener('click', function () {
-      window.GVExport.pdf(deedBlocks(), { footer: 'Deed worksheet (instructions only, not a deed)', draftLabel: '', title: 'Deed Worksheet' }).then(function (blob) {
-        var a = document.createElement('a'), u = URL.createObjectURL(blob);
-        a.href = u; a.download = 'Tovakin-Deed-Worksheet.pdf'; document.body.appendChild(a); a.click();
-        setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1500);
-        msg.textContent = 'Your deed worksheet is downloading to your Downloads folder.';
-      }).catch(function () { msg.textContent = 'We could not build the deed worksheet. Please reload the page and try again.'; });
-    });
-  }
+  /* HOW TO SIGN (30 Nov 2026, Greg: the full "How to sign" box made the last screen too long). The steps are no
+     longer shown on the screen: one short line links to the Signing page (signing.html) and offers this document's
+     own steps for the person's state as a separate PDF (js/will-export.js signingSheet), never part of the document.
+     The steps box stays in the page, hidden, as the source of that PDF. A package's steps are still the first pages
+     of its "Download all" PDF (js/package.js, built from GrapevineWill.signing). */
+  /* (the deed worksheet was removed 30 Nov 2026, Greg: nobody read it) */
   function signingHelp() {
-    if (kindKey === 'contacts') return;   /* nothing to sign: its note says so, no "How to sign" buttons */
-    var box = stepEl.querySelector('.instr'), note = stepEl.querySelector('.pkg-sign-note');
-    var target = box ? '#how-to-sign' : '';
-    if (!target) return;
-    var acts = stepEl.querySelector('.actions:not(.pkg-continue)');
-    if (acts && !acts.querySelector('.how-sign-btn')) acts.insertAdjacentHTML('beforeend', '<a class="btn btn-secondary how-sign-btn" href="' + esc(target) + '">How to sign</a>');
+    if (kindKey === 'contacts') return;   /* nothing to sign: its short note says so */
+    var box = stepEl.querySelector('.instr');
     if (!box || !window.GVExport || !window.GVExport.signingSheet) return;
-    box.id = 'how-to-sign';
+    box.hidden = true;
     /* the date these documents use: their own answer, or (documents that don't ask) the one given on the others */
     var docDate = 'signingDate' in answers ? answers.signingDate : (DATE_FILL_KINDS[kindKey] ? readProfile().signingDate : '');
-    if (!clean(docDate)) box.insertAdjacentHTML('beforeend', '<p class="instr-date"><strong>The date:</strong> it isn\u2019t filled in ahead of time. Every date line in the document is left blank, so you write in the date by hand on the day you sign.</p>');
+    if (!clean(docDate)) box.insertAdjacentHTML('beforeend', '<p class="instr-date"><strong>The date:</strong> it isn’t filled in ahead of time. Every date line in the document is left blank, so you write in the date by hand on the day you sign.</p>');
     var label = (window.GVFlow && window.GVFlow.baseLabel) ? window.GVFlow.baseLabel(docId) : 'Your document';
-    box.insertAdjacentHTML('beforeend', '<div class="instr-btns"><button type="button" class="btn btn-secondary btn-sm" data-sign-pdf>Download signing steps (PDF)</button></div>' +
-      '<p class="hint instr-note" role="status">The signing steps print on their own pages, separate from your document.</p>');
-    var msg = box.querySelector('.instr-note');
+    box.insertAdjacentHTML('afterend', '<div class="sign-line" id="how-to-sign"><p><strong>Signing:</strong> who must be there when you sign depends on the document and your state. ' +
+      '<a href="' + esc(window.GVUrl('signing.html')) + '">How signing works</a></p>' +
+      '<div class="instr-btns"><button type="button" class="btn btn-secondary btn-sm" data-sign-pdf>Download your signing steps (PDF)</button></div>' +
+      '<p class="hint instr-note" role="status"></p></div>');
+    var line = box.nextElementSibling, msg = line.querySelector('.instr-note');
     function sheet() {
       return window.GVExport.signingSheet([{ label: label, html: box.innerHTML }]);
     }
@@ -6040,11 +5965,10 @@
       setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1500);
     }
     var FILE = 'Tovakin-How-to-Sign.pdf';
-    box.querySelector('[data-sign-pdf]').addEventListener('click', function () {
+    line.querySelector('[data-sign-pdf]').addEventListener('click', function () {
       sheet().then(function (blob) { saveBlob(blob, FILE); msg.textContent = 'Your signing steps are downloading to your Downloads folder.'; })
         .catch(function () { msg.textContent = 'We could not build the signing steps PDF. Please reload the page and try again.'; });
     });
-    /* (the "Print signing steps" button was removed 23 Oct 2026; its leftover click hookup broke this screen until 25 Oct) */
   }
   /* the blank template of this document, set to the person's state (North Carolina requires that a customer can
      see the document's wording before buying: N.C. Gen. Stat. 84-2.2; the blank template is never blurred) */

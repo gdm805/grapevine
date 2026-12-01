@@ -15,7 +15,7 @@
   btn.addEventListener('click', function () { set(!header.classList.contains('open')); });
   header.addEventListener('click', function (e) { if (e.target.closest('.primary a')) set(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && header.classList.contains('open')) { set(false); btn.focus(); } });
-  window.addEventListener('resize', function () { if (window.innerWidth > 960) set(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1279) set(false); });
 })();
 
 /* AD LINKS (15 Oct 2026): a visitor who arrives from one of our tagged ad links (?utm_source=meta&utm_campaign=kids-will)
@@ -169,12 +169,12 @@ var GV_CHAT = { url: 'https://grapevine-help-chat.gdm805.workers.dev', on: true 
   var chatOn = false;
   try { chatOn = !!GV_CHAT.url && (GV_CHAT.on || localStorage.getItem('grapevine.chat') === '1'); } catch (e) { chatOn = !!GV_CHAT.url && GV_CHAT.on; }
   function url(p) { return window.GVUrl ? window.GVUrl(p) : p; }
-  /* "How do I sign?": someone with a package in progress goes straight to its signing steps (package summary);
-     anyone else to the Questions page answer, which says where the steps are */
+  /* "How do I sign?": the Signing page (signing.html, 30 Nov 2026), which explains signing for every document
+     and says where each person's own steps for their state are */
   function signHref() {
     var f = null;
     try { f = JSON.parse(localStorage.getItem('grapevine.flow.v1') || 'null'); } catch (e) { f = null; }
-    return url('questions.html') + '#how-to-sign';
+    return url('signing.html');
   }
   var wrap = document.createElement('div');
   wrap.id = 'gv-help';

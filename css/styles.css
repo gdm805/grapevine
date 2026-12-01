@@ -73,7 +73,9 @@ a { color: var(--grape); }
 /* the header logo (images/tovakin-logo.svg since 13 Oct 2026; was images/grapevine-logo-header.svg at 72px) */
 .brand img { height: 81px; width: auto; }
 .primary { display: flex; gap: clamp(16px, 2.6vw, 34px); margin-left: auto; }
-.primary a { color: var(--ink-soft); text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; }
+.primary a { color: var(--ink-soft); text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; white-space: nowrap; }
+/* six menu items since the Signing page (30 Nov 2026): slightly tighter spacing and a slightly smaller logo (81px to 68px) so all six fit on one line */
+@media (min-width: 1280px) { .primary { gap: 16px; } .primary a { font-size: 14.5px; } .bar { gap: 18px; } .brand img { height: 68px; } }
 .primary a:hover { color: var(--ink); border-bottom-color: var(--leaf); }
 
 /* the menu button (phones and tablets only; see js/nav.js) */
@@ -215,6 +217,9 @@ a { color: var(--grape); }
   .steps { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .steps p { max-width: 52ch; }
   .foot-grid { grid-template-columns: minmax(0, 1fr); }
+}
+/* the header menu folds into the menu button below 1280px wide: six items since the Signing page (30 Nov 2026) need a full laptop width to fit on one line */
+@media (max-width: 1279px) {
   .primary { display: none; }
   .bar { gap: 12px; }
   .bar .btn { margin-left: auto; }
@@ -580,6 +585,7 @@ details[id] { scroll-margin-top: 110px; }
 .brand-tag { position: absolute; left: 32.8%; right: 3%; bottom: 9px; font: 600 10.5px/1 "DM Sans", system-ui, sans-serif; letter-spacing: 0.215em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
 @media (max-width: 720px) { .brand-tag { font-size: 8.5px; bottom: 7px; letter-spacing: 0.2em; } }
 @media (max-width: 480px) { .brand-tag { display: none; } }
+@media (min-width: 1280px) { .brand-tag { font-size: 8.5px; bottom: 7px; letter-spacing: 0.2em; } }   /* the 68px desktop logo (see the header menu note) */
 
 /* footer social links (28 Oct 2026): Facebook facebook.com/tovakinwills, Instagram @tovakin.app */
 .foot-social { display: flex; gap: 18px; margin: 4px 0 10px; }
