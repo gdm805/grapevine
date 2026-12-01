@@ -930,7 +930,7 @@
   /* ---------- what the person is asked ---------- */
   var EMPTY_WILL = {
     state: '', ageOk: false, freeOk: false,
-    name: '', county: '', signingCounty: '', marital: '', spouse: '', revokeSpouse: '',
+    name: '', county: '', signingCounty: '', signingDate: '', marital: '', spouse: '', revokeSpouse: '',
     hasChildren: '', children: [{ name: '', minor: false }],
     guardian: '', altGuardian: '', gAlt2: '', guardianMode: 'same', eachGuardian: {},
     propFid: '', propFidName: '', propAlt1: '',
@@ -1288,6 +1288,7 @@
         field('Your full legal name', text('name', 'For example, Maria Elena Alvarez', { auto: 'off' })) +
         field('County where you live', countySelect('county')) +
         signCountyField('This goes in the county line of the self-proving affidavit and notary section.') +
+        signDateField() +   /* the signing date on the will and pour-over will too (Greg, 30 Nov 2026) */
         field('Are you married or in a registered domestic partnership?', pills('marital', [['unmarried', 'No'], ['married', 'Yes']], true)) +
         (answers.marital === 'married' ? field('Your spouse\u2019s or domestic partner\u2019s full legal name', text('spouse', '')) + revokeQ('will') : '');
     },
@@ -1479,7 +1480,7 @@
   /* ================= POUR-OVER WILL (for use with a trust) ================= */
   var EMPTY_PO = {
     state: '', ageOk: false, freeOk: false, trustOk: false,
-    name: '', county: '', signingCounty: '', marital: '', spouse: '', revokeSpouse: '',
+    name: '', county: '', signingCounty: '', signingDate: '', marital: '', spouse: '', revokeSpouse: '',
     hasChildren: '', children: [{ name: '', minor: false }],
     trustName: '', trustDate: '', jointTrust: '', otherTrustmaker: '',
     prMode: 'successive', executor: '', successors: [{ name: '' }], coPRs: [{ name: '' }, { name: '' }],
@@ -1812,6 +1813,7 @@
         field('Your full legal name', text('name', 'For example, Maria Elena Alvarez', { auto: 'off' })) +
         field('County where you live', countySelect('county')) +
         signCountyField('This goes in the county line of the self-proving affidavit and notary section.') +
+        signDateField() +   /* the signing date on the will and pour-over will too (Greg, 30 Nov 2026) */
         field('Are you married or in a registered domestic partnership?', pills('marital', [['unmarried', 'No'], ['married', 'Yes']], true)) +
         (answers.marital === 'married'
           ? field('Your spouse’s or domestic partner’s full legal name', text('spouse', '')) +
@@ -2029,7 +2031,7 @@
 
   var EMPTY_DP = {
     state: '', govState: '', ageOk: false, freeOk: false,
-    name: '', county: '', signingCounty: '',
+    name: '', county: '', signingCounty: '', signingDate: '',
     agent: '', successors: [{ name: '' }],
     agentMode: 'single', coAgents: [{ name: '' }],
     effective: '', determiner: '', facility: '', trustPowers: '', dpRoute: ''
@@ -2129,7 +2131,8 @@
       return stepHead('About you', 'Use your name as it appears on your ID.') +
         field('Your full legal name', text('name', 'For example, Maria Elena Alvarez', { auto: 'off' })) +
         field('County where you live', countySelect('county')) +
-        signCountyField('This goes in the notary section and the line that says where the document was signed.');
+        signCountyField('This goes in the notary section and the line that says where the document was signed.') +
+        signDateField();   /* (Greg, 30 Nov 2026) */
     },
     agent: function () {
       return stepHead('Who should act for you?', 'Your agent is the person who can handle your money and property for you, such as paying bills and dealing with your bank. Your document calls this person your Agent.') + coupleRoleNote('Agent') +
