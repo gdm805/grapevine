@@ -630,3 +630,8 @@ s.was { color: var(--ink-mute, #6b6b75); font-weight: 400; font-size: 0.6em; tex
 .sale-note { margin: 12px 0; padding: 10px 14px; border-radius: 12px; background: #fdecea; color: #7a1c16; font-size: 15px; line-height: 1.45; }
 .price-tabs s.was { font-size: 0.95em; vertical-align: baseline; }
 .price-tabs a.on s.was { color: rgba(255,255,255,0.75); }
+
+/* WHO WE ARE (4 Dec 2026) */
+.who-inner { max-width: 68ch; }
+.who-inner p:not(.overline) { font-size: 18px; color: var(--ink-soft); margin: 14px 0 0; }
+.who-inner h2 { margin-bottom: 8px; }
