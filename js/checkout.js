@@ -134,6 +134,8 @@
     } catch (e) { adTag = ''; }
     if (link) { payHref = link + (link.indexOf('?') > -1 ? '&' : '?') + 'client_reference_id=' + encodeURIComponent(plan + '_' + payHousehold + (plan === 'doc' && docKey ? '_' + docKey : (adTag ? '_x' : '')) + adTag); }
     /* beta testers: Stripe applies the 100%-off code for them (see GV_BETA in js/plans.js) */
+    /* the price shown here goes to the Meta Pixel when the pay button is clicked (InitiateCheckout, below) */
+    payValue = betaTester() ? 0 : Math.round(Number(price || 0) * 100) / 100;
     if (link && betaTester()) payHref += '&prefilled_promo_code=' + encodeURIComponent(window.GV_BETA.code);
     /* the holiday sale: Stripe applies the sale's promotion code for everyone (js/plans.js GV_SALE) */
     else if (link && sale) payHref += '&prefilled_promo_code=' + encodeURIComponent(sale.code);
@@ -318,6 +320,16 @@
       box.innerHTML = '<p>The terms couldn’t load here. <a href="' + window.GVUrl('terms.html') + '" target="_blank" rel="noopener">Open them in a new tab</a>.</p>';
     });
   }, true);
+
+  /* META PIXEL (4 Dec 2026): when the "Continue to secure payment" button is clicked, tell the Meta Pixel (in this
+     page's head) that a checkout started, with the price and currency only -- never which document, nor anything typed.
+     Stripe charges in US dollars. If the Pixel didn't load (blocked), nothing happens and payment works as usual. */
+  var payValue = 0;
+  root.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a.btn-primary');
+    if (!a || !/^https:\/\/buy\.stripe\.com\//.test(a.getAttribute('href') || '')) return;
+    try { if (typeof window.fbq === 'function') window.fbq('track', 'InitiateCheckout', { value: payValue, currency: 'USD' }); } catch (x) { /* never block payment */ }
+  });
 
   render();
   loadSurvey();

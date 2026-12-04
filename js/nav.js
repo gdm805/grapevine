@@ -20,7 +20,8 @@
 
 /* AD LINKS (15 Oct 2026): a visitor who arrives from one of our tagged ad links (?utm_source=meta&utm_campaign=kids-will)
    has that tag remembered in this browser, so checkout can note which ad a paid order came from (js/checkout.js adds it to
-   the Stripe reference). No tracking pixel, no cookies, nothing sent anywhere until the person pays. Kept 30 days. */
+   the Stripe reference). No cookies; this note itself is sent nowhere until the person pays. Kept 30 days. (The Meta Pixel
+   on some pages, added 4 Dec 2026, is separate: see privacy.html section 7.) */
 (function () {
   'use strict';
   try {

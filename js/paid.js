@@ -85,6 +85,21 @@
     .catch(function () { problem('We couldn’t reach the payment check. Check your internet connection and try again.' + ASK_EMAIL, true); });
 
   var wasFree = false;
+  /* META PIXEL (4 Dec 2026): tell the Meta Pixel (in this page's head) about a payment Stripe has confirmed, with the
+     amount and currency only (Stripe charges in US dollars) -- never the plan, document, name or email. The Stripe
+     receipt number is the event ID, and it is remembered in this browser so reloading this page doesn't count the
+     same order twice. If the Pixel didn't load (blocked), nothing happens. */
+  function trackPurchase(value) {
+    try {
+      if (typeof window.fbq !== 'function' || !session) return;
+      var KEY = 'grapevine.fbpurchase.v1', sent = [];
+      try { sent = JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch (e) { sent = []; }
+      if (sent.indexOf(session) > -1) return;
+      window.fbq('track', 'Purchase', { value: Math.round(Number(value || 0) * 100) / 100, currency: 'USD' }, { eventID: session });
+      sent.push(session);
+      try { localStorage.setItem(KEY, JSON.stringify(sent.slice(-50))); } catch (e) { /* storage blocked */ }
+    } catch (x) { /* never break this page */ }
+  }
   function finish(verified, confirmedDoc) {
     /* a single-document purchase unlocks just the document that was chosen at checkout (remembered in this
        browser); if it can't be found -- say, someone paid on a different device -- ask which one it was */
@@ -127,7 +142,9 @@
     /* and straight to the signing steps: a package's are all on its summary; a single document's are on its own page */
     var signHref = one ? window.GVUrl(goTo) + '#how-to-sign' : window.GVUrl('signing.html');
     var what = plan === 'doc' ? esc(window.GVFlow ? window.GVFlow.baseLabel(docKey) : 'Your document') : plan === 'trustdoc' ? 'Your living trust' : 'Your ' + esc(p.name) + ' package';
-    var amount = wasFree ? '$0 (beta tester)' : money(plan === 'doc' && GV.docPrice ? GV.docPrice(docKey, (GV.trustSide || []).indexOf(docKey) > -1 ? 'single' : household) : GV.priceFor(plan, household)) + ', one-time';
+    var paidPrice = plan === 'doc' && GV.docPrice ? GV.docPrice(docKey, (GV.trustSide || []).indexOf(docKey) > -1 ? 'single' : household) : GV.priceFor(plan, household);
+    var amount = wasFree ? '$0 (beta tester)' : money(paidPrice) + ', one-time';
+    if (verified && !wasFree) trackPurchase(paidPrice);
     root.innerHTML =
       '<div class="paid-card">' +
       '<div class="paid-badge"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>' +
