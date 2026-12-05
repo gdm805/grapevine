@@ -1,21 +1,23 @@
-/* PRINTED AND SHIPPED (5 Dec 2026, Greg): the "Want it on paper?" section on the pricing page.
-   Printed documents $49, or printed in a 1" binder with labeled tabs $118. Shipping (USPS Priority Mail) included.
-   The section stays hidden until BOTH Stripe Payment Links below are filled in. In Stripe, make each link
-   collect the customer's shipping address and email (Payment Link > Options > Collect customers' addresses).
-   photo: set to true once images/photos/binder-1600.jpg (and -800.jpg) are in place. */
-window.GV_PRINT = {
-  docsLink: '',     /* Stripe Payment Link for Printed documents, $49 */
-  binderLink: '',   /* Stripe Payment Link for Printed documents in a binder with tabs, $118 */
+/* ESTATE PLANNING BINDER (5 Dec 2026, Greg): the "Keep it all in one place" section on the pricing page.
+   An empty custom 1-inch padded binder with a labeled tab for each document type, mailed by USPS Priority Mail.
+   The customer prints and files their own documents; Tovakin never receives them.
+   The section stays hidden until link is filled in. In Stripe, make the Payment Link collect the customer's
+   shipping address (Payment Link > Options > Collect customers' addresses).
+   price: change it here and in the Stripe Payment Link together.
+   photo: set to true once images/photos/binder-1600.jpg, binder-800.jpg and the .webp copies are in place. */
+window.GV_BINDER = {
+  link: '',
+  price: 79,
   photo: false
 };
 
 (function () {
-  var c = window.GV_PRINT || {}, sec = document.getElementById('print');
-  if (!sec || !c.docsLink || !c.binderLink) return;
-  var a = sec.querySelector('[data-print="docs"]'), b = sec.querySelector('[data-print="binder"]');
-  if (a) a.href = c.docsLink;
-  if (b) b.href = c.binderLink;
-  var fig = sec.querySelector('.print-photo');
+  var c = window.GV_BINDER || {}, sec = document.getElementById('binder');
+  if (!sec || !c.link) return;
+  var a = sec.querySelector('[data-binder-link]'), p = sec.querySelector('[data-binder-price]');
+  if (a) a.href = c.link;
+  if (p && c.price) p.textContent = '$' + c.price;
+  var fig = sec.querySelector('.binder-photo');
   if (fig && c.photo) fig.hidden = false;
   sec.hidden = false;
 })();
