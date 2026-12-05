@@ -10,7 +10,7 @@
    photo: set to true once images/photos/binder-1600.jpg, binder-800.jpg and the .webp copies are in place. */
 window.GV_PRINT = {
   print:  { link: '', price: 49 },
-  bundle: { link: '', price: 138 },
+  bundle: { link: '', price: 118 },
   binder: { link: 'https://buy.stripe.com/cNi6oHc5R5WvcqC68D2oE0l', price: 79 },
   photo: false
 };
