@@ -271,6 +271,47 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
   </div>
 </section>
 
+<!-- PRINTED AND SHIPPED (5 Dec 2026): links and photo are set in js/print.js; hidden until both links are filled in -->
+<section class="section tint" id="print" aria-labelledby="print-h" hidden>
+  <div class="container">
+    <div class="section-head">
+      <p class="overline">Printed and shipped</p>
+      <h2 id="print-h">Want it on paper? We’ll print it and mail it.</h2>
+      <p class="sub">After you’ve bought your documents, we can print them and ship them to your door, ready to sign. Shipping by USPS Priority Mail is included, and it arrives in 7 to 10 business days.</p>
+    </div>
+    <figure class="photo photo-wide print-photo" hidden><picture><source type="image/webp" srcset="images/photos/binder-800.webp?v=20261205a 800w, images/photos/binder-1600.webp?v=20261205a 1600w" sizes="(min-width: 1180px) 1120px, 94vw"><img src="images/photos/binder-1600.jpg?v=20261205a" alt="A Tovakin binder with labeled tabs and printed documents, ready to ship" width="1600" height="1066" loading="lazy" decoding="async"></picture></figure>
+    <div class="plans print-plans">
+      <article class="plan">
+        <header>
+          <h3>Printed documents</h3>
+          <p class="plan-tag">Every document you bought, printed and mailed to you.</p>
+        </header>
+        <p class="price"><span class="amt">$49</span><span class="per">one-time, shipping included</span></p>
+        <ul class="includes">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Printed on quality paper, one-sided, ready to sign</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Your signing steps printed with them</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Shipped flat by USPS Priority Mail</li>
+        </ul>
+        <a class="btn btn-secondary" data-print="docs" href="#print">Order printed documents</a>
+      </article>
+      <article class="plan best">
+        <header>
+          <h3>Printed in a binder</h3>
+          <p class="plan-tag">Your documents printed and organized in a binder your family can find.</p>
+        </header>
+        <p class="price"><span class="amt">$118</span><span class="per">one-time, shipping included</span></p>
+        <ul class="includes">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Everything in Printed documents</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>A 1-inch binder with a labeled tab for each document</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Shipped in a sturdy box by USPS Priority Mail</li>
+        </ul>
+        <a class="btn btn-primary" data-print="binder" href="#print">Order the binder</a>
+      </article>
+    </div>
+    <p class="table-note">You’ll still sign your documents yourself, following the signing steps for your state.</p>
+  </div>
+</section>
+
 <!-- COMPARE -->
 <section class="section" id="compare">
   <div class="container">
@@ -429,6 +470,7 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
 <script src="js/flow.js?v=20261204a"></script>
 <script src="js/pricing.js?v=20261204a"></script>
 <script src="js/testimonials.js?v=20261205a"></script>
+<script src="js/print.js?v=20261205a"></script>
 <script src="js/nav.js?v=20261204a"></script>
 </body>
 </html>
