@@ -5730,6 +5730,14 @@
       /* next to the Download button on every document's last screen (28 Oct 2026, Greg) */
       var dlBtn = stepEl.querySelector('[data-pdf]'), dlRow = dlBtn && dlBtn.closest('.actions');
       if (dlRow && !stepEl.querySelector('.buy-disclaimer')) dlRow.insertAdjacentHTML('afterend', '<p class="buy-disclaimer"><strong>Tovakin is not a law firm.</strong> This document is not a substitute for the advice of an attorney.</p>');
+      /* PRINT AND MAIL (5 Dec 2026, Greg): a single paid document gets "We print it and mail it" under Download;
+         inside a package it lives on the package summary instead (js/mailorder.js) */
+      if (dlRow && !inFlow && paidUp() && !closedState()) withMail(function () {
+        if (!window.GVMail.on() || stepEl.querySelector('[data-mail-box]')) return;
+        var after = stepEl.querySelector('.buy-disclaimer') || dlRow;
+        after.insertAdjacentHTML('afterend', window.GVMail.box());
+        window.GVMail.wire(stepEl, function () { return window.GVExport.pdf(docBlocks(), exportOptions()); }, caGate);
+      });
     }
     if (focusSel) { var f = stepEl.querySelector(focusSel); if (f) f.focus(); }
     renderDoc(); save();
@@ -6377,6 +6385,7 @@
      so a printout straight from the page came out with no footer. The PDF always has it. */
   /* California: written consent before the first delivery (js/ca-consent.js) */
   function caGate(fn) { if (window.GVCaConsent) window.GVCaConsent.require(fn); else fn(); }
+  function withMail(cb) { if (window.GVMail) return cb(); var s = document.createElement('script'); s.src = 'js/mailorder.js?v=20261205a'; s.onload = cb; document.head.appendChild(s); }
   function printViaPdf() {
     function pageFallback() { setFooter(); setPane('p'); setTimeout(function () { window.print(); }, 50); }
     if (!window.GVExport || !window.GVExport.printStart) { pageFallback(); return; }

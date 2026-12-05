@@ -271,9 +271,9 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
   </div>
 </section>
 
-<!-- PRINT AND BINDER (5 Dec 2026, Greg): three mail-order extras. Printed documents: the customer emails their
-     finished PDF after paying; we print, ship and delete it (privacy.html s2 and s8 say so). Binder only: an empty
-     padded binder with tabs. Links, prices and photo are set in js/print.js; each card stays hidden until its
+<!-- PRINT AND BINDER (5 Dec 2026, Greg): three mail-order extras. Printed documents: ordered from the Download
+     screen, which sends the finished PDF to our print-upload program (deleted after 30 days; privacy.html s2, s8). Binder only: an empty
+     padded binder with tabs. Links, prices and photo are set in js/mailorder.js; each card stays hidden until its
      link is filled in, and the section stays hidden until at least one is. -->
 <section class="section tint" id="binder" aria-labelledby="binder-h" hidden>
   <div class="container">
@@ -295,8 +295,8 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Shipped by USPS Priority Mail, arrives in 7 to 10 business days</li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Binder not included</li>
         </ul>
-        <a class="btn btn-primary" data-print-link href="#binder">Order printing</a>
-        <p class="plan-alt">After you pay, email your finished PDF to <a href="mailto:support@tovakin.com">support@tovakin.com</a>. We print it, ship it, and delete your file.</p>
+        <a class="btn btn-primary" data-print-link href="#packages">Choose your documents</a>
+        <p class="plan-alt">Buy your documents first, then choose this right under the Download button. Your file is deleted automatically within 30 days.</p>
       </article>
       <article class="plan best" data-print-item="bundle" hidden>
         <header>
@@ -309,8 +309,8 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>A custom 1-inch padded binder with labeled tabs</li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Shipped by USPS Priority Mail, arrives in 7 to 10 business days</li>
         </ul>
-        <a class="btn btn-primary" data-print-link href="#binder">Order the set</a>
-        <p class="plan-alt">After you pay, email your finished PDF to <a href="mailto:support@tovakin.com">support@tovakin.com</a>. We print it, ship it, and delete your file.</p>
+        <a class="btn btn-primary" data-print-link href="#packages">Choose your documents</a>
+        <p class="plan-alt">Buy your documents first, then choose this right under the Download button. Your file is deleted automatically within 30 days.</p>
       </article>
       <article class="plan" data-print-item="binder" hidden>
         <header>
@@ -489,7 +489,8 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
 <script src="js/flow.js?v=20261204a"></script>
 <script src="js/pricing.js?v=20261204a"></script>
 <script src="js/testimonials.js?v=20261205a"></script>
-<script src="js/print.js?v=20261205d"></script>
+<script src="js/mailorder.js?v=20261205a"></script>
+<script src="js/print.js?v=20261205e"></script>
 <script src="js/nav.js?v=20261204a"></script>
 </body>
 </html>

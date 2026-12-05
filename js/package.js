@@ -201,6 +201,16 @@
       status('We could not build the combined PDF. Open each document to print it instead.', true);
     }).then(function () { busy(false); });
   });
+  /* PRINT AND MAIL (5 Dec 2026, Greg): "We print it and mail it" under Download all, once paid (js/mailorder.js) */
+  function withMail(cb) { if (window.GVMail) return cb(); var s = document.createElement('script'); s.src = 'js/mailorder.js?v=20261205a'; s.onload = cb; document.head.appendChild(s); }
+  if (paid) withMail(function () {
+    var payBox = root.querySelector('.pkg-sum-pay');
+    if (!payBox || !window.GVMail.on() || payBox.querySelector('[data-mail-box]')) return;
+    payBox.insertAdjacentHTML('beforeend', window.GVMail.box());
+    window.GVMail.wire(payBox, function () { return buildPackage().then(function (r) { return r.blob; }); }, function (fn) {
+      if (window.GVCaConsent && window.GVCaConsent.needed()) window.GVCaConsent.require(fn); else fn();
+    });
+  });
   function sheetPartsFrom(out) {
     return out.map(function (r, i) { return { label: F.labelFor(f.docs[i]), html: r && r.signing }; })
       .filter(function (p, i) { return p.html && done.indexOf(f.docs[i]) > -1; });
