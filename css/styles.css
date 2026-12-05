@@ -644,7 +644,8 @@ s.was { color: var(--ink-mute, #6b6b75); font-weight: 400; font-size: 0.6em; tex
 .tm-card figcaption strong { color: var(--ink); }
 
 /* ESTATE PLANNING BINDER (5 Dec 2026) */
-.binder-plans { display: grid; grid-template-columns: minmax(0, 560px); justify-content: center; margin-top: 24px; }
+.binder-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; max-width: 1080px; margin: 24px auto 0; }
+.binder-note { text-align: center; margin-top: 24px; color: var(--ink-soft); }
 .binder-plans .plan-tag { min-height: 0; }
 #binder .photo-wide { margin-top: 24px; }
 

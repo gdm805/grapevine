@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Nunito+Sans:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=20261205b">
+<link rel="stylesheet" href="css/styles.css?v=20261205c">
 <!-- META PIXEL (4 Dec 2026): marketing, checkout and payment pages only. Not on the document pages or About you,
      where people type their answers (see privacy.html section 7). -->
 <!-- Meta Pixel Code -->
@@ -271,34 +271,63 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
   </div>
 </section>
 
-<!-- ESTATE PLANNING BINDER (5 Dec 2026, Greg): an empty binder with tabs, mailed to the customer, who prints their
-     own documents and files them. Tovakin never receives anyone's documents. Link, price and photo are set in js/print.js;
-     the section stays hidden until the link is filled in. -->
+<!-- PRINT AND BINDER (5 Dec 2026, Greg): three mail-order extras. Printed documents: the customer emails their
+     finished PDF after paying; we print, ship and delete it (privacy.html s2 and s8 say so). Binder only: an empty
+     padded binder with tabs. Links, prices and photo are set in js/print.js; each card stays hidden until its
+     link is filled in, and the section stays hidden until at least one is. -->
 <section class="section tint" id="binder" aria-labelledby="binder-h" hidden>
   <div class="container">
     <div class="section-head">
-      <p class="overline">Keep it all in one place</p>
-      <h2 id="binder-h">An estate planning binder, mailed to you</h2>
-      <p class="sub">Print your documents at home, file each one behind its tab, and your family will know exactly where to look.</p>
+      <p class="overline">No printer? No problem.</p>
+      <h2 id="binder-h">Printed, tabbed and mailed to you</h2>
+      <p class="sub">Shipping is always included.</p>
     </div>
     <figure class="photo photo-wide binder-photo" hidden><picture><source type="image/webp" srcset="images/photos/binder-800.webp?v=20261205a 800w, images/photos/binder-1600.webp?v=20261205a 1600w" sizes="(min-width: 1180px) 1120px, 94vw"><img src="images/photos/binder-1600.jpg?v=20261205a" alt="A Tovakin estate planning binder with labeled tabs" width="1600" height="1066" loading="lazy" decoding="async"></picture></figure>
     <div class="plans binder-plans">
-      <article class="plan best">
+      <article class="plan" data-print-item="print" hidden>
         <header>
-          <h3>Estate Planning Binder</h3>
-          <p class="plan-tag">A custom padded binder with labeled tabs, ready for the documents you print.</p>
+          <h3>Printed documents</h3>
+          <p class="plan-tag">Your finished documents, printed and ready to sign.</p>
         </header>
-        <p class="price"><span class="amt" data-binder-price>$79</span><span class="per">one-time, shipping included</span></p>
+        <p class="price"><span class="amt" data-print-price>$49</span><span class="per">one-time, shipping included</span></p>
+        <ul class="includes">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Your documents printed on quality paper</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Shipped by USPS Priority Mail, arrives in 7 to 10 business days</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Binder not included</li>
+        </ul>
+        <a class="btn btn-primary" data-print-link href="#binder">Order printing</a>
+        <p class="plan-alt">After you pay, email your finished PDF to <a href="mailto:support@tovakin.com">support@tovakin.com</a>. We print it, ship it, and delete your file.</p>
+      </article>
+      <article class="plan best" data-print-item="bundle" hidden>
+        <header>
+          <h3>Binder + printed documents</h3>
+          <p class="plan-tag">Everything printed, filed behind its tab, and ready to sign.</p>
+        </header>
+        <p class="price"><span class="amt" data-print-price>$138</span><span class="per">one-time, shipping included</span></p>
+        <ul class="includes">
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Your documents printed and filed in the binder</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>A custom 1-inch padded binder with labeled tabs</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Shipped by USPS Priority Mail, arrives in 7 to 10 business days</li>
+        </ul>
+        <a class="btn btn-primary" data-print-link href="#binder">Order the set</a>
+        <p class="plan-alt">After you pay, email your finished PDF to <a href="mailto:support@tovakin.com">support@tovakin.com</a>. We print it, ship it, and delete your file.</p>
+      </article>
+      <article class="plan" data-print-item="binder" hidden>
+        <header>
+          <h3>Binder only</h3>
+          <p class="plan-tag">A custom padded binder with labeled tabs for the documents you print.</p>
+        </header>
+        <p class="price"><span class="amt" data-print-price>$79</span><span class="per">one-time, shipping included</span></p>
         <ul class="includes">
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>A custom 1-inch padded estate planning binder</li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>A labeled tab for each document type</li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Shipped by USPS Priority Mail, arrives in 7 to 10 business days</li>
-          <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Covered by our 30-day money-back guarantee</li>
         </ul>
-        <a class="btn btn-primary" data-binder-link href="#binder">Order the binder</a>
-        <p class="plan-alt">Your documents aren’t included. You print them from your own download, so they never leave your hands.</p>
+        <a class="btn btn-primary" data-print-link href="#binder">Order the binder</a>
+        <p class="plan-alt">Your documents aren’t included. You print them yourself and file them behind the tabs.</p>
       </article>
     </div>
+    <p class="binder-note">All three are covered by our <a href="terms.html#s7">30-day money-back guarantee</a>.</p>
   </div>
 </section>
 
@@ -460,7 +489,7 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
 <script src="js/flow.js?v=20261204a"></script>
 <script src="js/pricing.js?v=20261204a"></script>
 <script src="js/testimonials.js?v=20261205a"></script>
-<script src="js/print.js?v=20261205c"></script>
+<script src="js/print.js?v=20261205d"></script>
 <script src="js/nav.js?v=20261204a"></script>
 </body>
 </html>
