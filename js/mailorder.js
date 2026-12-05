@@ -9,7 +9,7 @@
    price: change it here and in the Stripe Payment Link together. Every link must collect a shipping address. */
 window.GV_PRINT = {
   uploadUrl: '',
-  print:  { link: '', price: 49 },
+  print:  { link: 'https://buy.stripe.com/5kQbJ1edZckT9eqeF92oE0m', price: 49 },
   bundle: { link: '', price: 118 },
   binder: { link: 'https://buy.stripe.com/cNi6oHc5R5WvcqC68D2oE0l', price: 79 },
   photo: false
