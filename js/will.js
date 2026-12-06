@@ -6385,7 +6385,7 @@
      so a printout straight from the page came out with no footer. The PDF always has it. */
   /* California: written consent before the first delivery (js/ca-consent.js) */
   function caGate(fn) { if (window.GVCaConsent) window.GVCaConsent.require(fn); else fn(); }
-  function withMail(cb) { if (window.GVMail) return cb(); var s = document.createElement('script'); s.src = 'js/mailorder.js?v=20261205a'; s.onload = cb; document.head.appendChild(s); }
+  function withMail(cb) { if (window.GVMail) return cb(); var s = document.createElement('script'); s.src = 'js/mailorder.js?v=20261206a'; s.onload = cb; document.head.appendChild(s); }
   function printViaPdf() {
     function pageFallback() { setFooter(); setPane('p'); setTimeout(function () { window.print(); }, 50); }
     if (!window.GVExport || !window.GVExport.printStart) { pageFallback(); return; }

@@ -202,7 +202,7 @@
     }).then(function () { busy(false); });
   });
   /* PRINT AND MAIL (5 Dec 2026, Greg): "We print it and mail it" under Download all, once paid (js/mailorder.js) */
-  function withMail(cb) { if (window.GVMail) return cb(); var s = document.createElement('script'); s.src = 'js/mailorder.js?v=20261205a'; s.onload = cb; document.head.appendChild(s); }
+  function withMail(cb) { if (window.GVMail) return cb(); var s = document.createElement('script'); s.src = 'js/mailorder.js?v=20261206a'; s.onload = cb; document.head.appendChild(s); }
   if (paid) withMail(function () {
     var payBox = root.querySelector('.pkg-sum-pay');
     if (!payBox || !window.GVMail.on() || payBox.querySelector('[data-mail-box]')) return;

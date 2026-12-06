@@ -35,7 +35,8 @@ window.GVMail = (function () {
     return '<div class="mail-box" data-mail-box>' +
       '<h3>No printer? We’ll print it and mail it to you.</h3>' +
       '<p>Shipping included. Arrives in 7 to 10 business days. Your file is deleted automatically within 30 days.</p>' +
-      '<div class="mail-btns">' + opt('print', 'Printed documents') + opt('bundle', 'Printed + binder with tabs') + '</div>' +
+      '<div class="mail-btns">' + opt('print', 'Printed documents') + opt('bundle', 'Printed + binder with tabs') +
+      (C.binder && C.binder.link ? '<a class="btn btn-secondary" href="' + C.binder.link + '">Empty binder with tabs \u2014 $' + C.binder.price + '</a>' : '') + '</div>' +
       '<p class="mail-status" role="status"></p></div>';
   }
   function upload(blob) {
