@@ -4,7 +4,9 @@
    never edited to change its meaning. Use first name + last initial; the state is optional.
    To add one, copy a line like this inside the [ ] and fill it in:
      { quote: 'Their exact words here.', name: 'Sarah K.', state: 'Washington', doc: 'Will Package' },
-   (doc is optional: what they bought.) An apostrophe inside the words needs a backslash: don\'t */
+   (doc is optional: what they bought.) If they got Tovakin free or at a discount (a beta tester, a friend),
+   add  free: true  and the card says "Received free access" (FTC: disclose any free product or payment).
+   An apostrophe inside the words needs a backslash: don\'t */
 window.GV_TESTIMONIALS = [
 ];
 
@@ -15,7 +17,7 @@ window.GV_TESTIMONIALS = [
   var html = list.map(function (t) {
     var who = esc(t.name) + (t.state ? ', ' + esc(t.state) : '');
     return '<figure class="tm-card"><blockquote>&ldquo;' + esc(t.quote) + '&rdquo;</blockquote>' +
-      '<figcaption><strong>' + who + '</strong>' + (t.doc ? '<span>' + esc(t.doc) + '</span>' : '') + '</figcaption></figure>';
+      '<figcaption><strong>' + who + '</strong>' + (t.doc ? '<span>' + esc(t.doc) + '</span>' : '') + (t.free ? '<span>Received free access</span>' : '') + '</figcaption></figure>';
   }).join('');
   var secs = document.querySelectorAll('[data-testimonials]');
   for (var i = 0; i < secs.length; i++) {
