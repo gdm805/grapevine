@@ -110,3 +110,17 @@
     window.addEventListener('hashchange', function () { var h = fromHash(); if (h && panels.some(function (p) { return p.id === h; })) show(h); });
   }
 })();
+
+/* START-A-PLAN COUNT (8 Dec 2026, Greg): one Meta Pixel event, "StartPlan", when someone clicks a plan's button on
+   this page, so Ads Manager shows how many visitors start versus how many reach checkout. It sends only the plan
+   name (the same thing the page address already shows), fires on this marketing page only, and never runs on the
+   question pages. */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-cta]');
+    if (!a) return;
+    try {
+      if (typeof window.fbq === 'function') window.fbq('trackCustom', 'StartPlan', { plan: a.getAttribute('data-doc') || a.getAttribute('data-plan') || '' });
+    } catch (x) { /* never block the click */ }
+  }, true);
+})();
