@@ -5667,6 +5667,16 @@
     }
     stepEl.innerHTML = backToSum + note + err + (SPOUSE2 && (stepId === 'start' || (startSkip && stepId === startSkip.landing)) ? mirrorBox() : '') + unsupported + KIND.render[stepId]() + nav +
       (stepId === 'review' ? '' : '<p class="tpl-link">Curious what the finished document looks like? <a href="' + esc(blankHref()) + '" target="_blank" rel="noopener">See the blank template</a></p>');
+    /* the county list depends on the state, so a screen that asks the county shows the state right above it,
+       even when the state was answered on an earlier screen or carried over (8 Dec 2026, Greg) */
+    var cSel = stepEl.querySelector('select[data-k="county"]');
+    if (cSel && !stepEl.querySelector('select[data-k="state"]')) {
+      var cF = cSel.closest('.f');
+      if (cF) cF.insertAdjacentHTML('beforebegin', field('State where you live', '<select class="input" data-k="state" autocomplete="off" data-rerender><option value="">Choose your state</option>' +
+        states.list.map(function (s) {
+          return '<option value="' + esc(s.name) + '"' + (answers.state === s.name ? ' selected' : '') + (s.supported || s.closed ? '' : ' disabled') + '>' + esc(s.name) + (s.supported || s.closed ? '' : ' (not available yet)') + '</option>';
+        }).join('') + '</select>'));
+    }
     /* key words in this screen's questions get a tap-to-see definition (js/glossary.js) */
     if (window.GVGlossary) { window.GVGlossary.close(); window.GVGlossary.decorate(stepEl); }
     /* HARD STOP for a closed state (23 Oct 2026, Greg): the first screen shows only the state question and the one-sentence
@@ -6281,6 +6291,14 @@
       else if (t.hasAttribute('data-list')) answers[t.getAttribute('data-list')][+t.getAttribute('data-i')][t.getAttribute('data-f')] = t.value;
       else if (t.hasAttribute('data-path')) setPath(answers, t.getAttribute('data-path'), t.value);
       if (KIND.key === 'will' && t.name === 'residuary') applyPreset(t.value);
+    }
+    /* a new state: a county from the old state's list no longer fits, so it is cleared */
+    if (t.getAttribute('data-k') === 'state' && clean(answers.county)) {
+      var nAb = (window.HCD_STATE_ABBR || {})[answers.state], nList = (window.HCD_COUNTY_DATA || {})[nAb] || [];
+      if (!nList.some(function (c) { return countyKey(c) === countyKey(answers.county); })) {
+        answers.county = '';
+        if ('signingCounty' in answers && !answers.signCountyOther) { answers.signingCounty = ''; answers.signCountyFrom = ''; }
+      }
     }
     /* the home county and the signing county on one screen: redraw so the signing county follows it at once */
     if (t.getAttribute('data-k') === 'county' && document.querySelector('[data-k="signCountyOther"], select[data-k="signingCounty"]')) {
