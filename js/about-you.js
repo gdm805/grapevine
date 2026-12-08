@@ -1,8 +1,11 @@
 /* Tovakin "About you" (about-you.html): the first screen of a package that includes the Health Care Directive or
    HIPAA Authorization (Essentials, Complete, Health Care; see needsAbout in js/flow.js). Single documents, the Will
    package and Trust Paperwork skip it (17 Oct 2026): each document asks for what it needs itself.
-   Collects the personal information every document uses -- full legal name, home address with state and
-   county, phone, and date of birth (and the same for a spouse or partner in a couple's package) -- once, and
+   LIGHT START (8 Dec 2026, Greg): asks only full legal name, state, and the two confirmations (18 or older,
+   own free will) -- and the spouse's for a couple. Phone, date of birth, address and county are asked by the
+   documents that need them (the will's first screen asks the county; the Health Care Directive and HIPAA
+   Authorization have their own About you screens), and each document saves them for the next. It used to ask
+   for everything here, and ad visitors were leaving at this screen. Collects these once, and
    saves it to the shared profile (grapevine.profile.v1) that js/will.js reads to fill in each document.
    All fields are required. Then it continues to the package's next unfinished document. */
 (function () {
@@ -77,8 +80,6 @@
     var n = prefix === '2' ? '2' : '';
     return (couple ? '<h3 class="about-who">' + who + '</h3>' : '') +
       field('Full legal name', input('name' + n, 'text', 'As it appears on your ID')) +
-      field('Phone', input('phone' + n, 'tel', 'Phone number', 'off')) +
-      field('Date of birth', input('dob' + n, 'date', '')) +
       '<label class="check"><input type="checkbox" data-k="ageOk' + n + '"' + (p['ageOk' + n] ? ' checked' : '') + '><span>' + (n ? 'They are' : 'I am') + ' 18 or older.</span></label>' +
       '<label class="check"><input type="checkbox" data-k="freeOk' + n + '"' + (p['freeOk' + n] ? ' checked' : '') + '><span>' + (n ? 'They are making their documents of their own free will.' : 'I am making my documents of my own free will.') + '</span></label>';
   }
@@ -88,17 +89,12 @@
     var err = errors.length ? '<div class="errs" role="alert"><strong>Almost there.</strong><ul>' + errors.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul></div>' : '';
     root.innerHTML = err +
       '<h2 class="q-title">' + (couple ? 'About the two of you' : 'About you') + '</h2>' +
-      '<p class="q-sub">Every field is used in your documents, now or later.</p>' +
+      '<p class="q-sub">Just the basics to start. We\u2019ll ask anything else only when a document needs it.</p>' +
       person('1', 'You') +
-      '<h3 class="about-who">' + (couple ? 'Where you live' : 'Where you live') + '</h3>' +
-      field('Street address', input('street', 'text', 'Street and unit number', 'address-line1')) +
-      field('City', input('city', 'text', '', 'address-level2')) +
-      field('State', stateSelect()) +
+      field('State where you live', stateSelect()) +
       /* a state Tovakin doesn't serve yet: say so right away, naming only that state (js/plans.js GV_CLOSED_STATES) */
       (window.GVClosedState && window.GVClosedState(p.state) ? '<div class="errs" role="alert"><p>' + esc(window.GVClosedState(p.state)) + '</p></div>' : '') +
       (off ? '' :
-      field('County', countySelect()) +
-      field('ZIP code', input('zip', 'text', '5-digit ZIP', 'postal-code')) +
       (couple ? person('2', 'Your spouse or partner') : '') +
       '<div class="nav-row"><span></span><button type="button" class="btn btn-primary" data-save>Continue <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>');
   }
@@ -106,23 +102,12 @@
     var e = [];
     function need(k, msg) { if (!clean(p[k])) e.push(msg); }
     need('name', 'Enter your full legal name.');
-    need('phone', 'Enter your phone number.');
-    if (clean(p.phone) && String(p.phone).replace(/\D/g, '').length < 10) e.push('Your phone number looks incomplete.');
-    need('dob', 'Enter your date of birth.');
     if (!p.ageOk) e.push('Confirm that you are 18 or older.');
     if (!p.freeOk) e.push('Confirm that you are making your documents of your own free will.');
-    need('street', 'Enter your street address.');
-    need('city', 'Enter your city.');
     need('state', 'Choose your state.');
     if (window.GVClosedState && window.GVClosedState(p.state)) e.push(window.GVClosedState(p.state));
-    need('county', 'Choose your county.');
-    need('zip', 'Enter your ZIP code.');
-    if (clean(p.zip) && !/^\d{5}(-\d{4})?$/.test(clean(p.zip))) e.push('Your ZIP code should be 5 digits.');
     if (couple) {
       need('name2', 'Enter your spouse or partner’s full legal name.');
-      need('phone2', 'Enter your spouse or partner’s phone number.');
-      if (clean(p.phone2) && String(p.phone2).replace(/\D/g, '').length < 10) e.push('Your spouse or partner’s phone number looks incomplete.');
-      need('dob2', 'Enter your spouse or partner’s date of birth.');
       if (!p.ageOk2) e.push('Confirm that your spouse or partner is 18 or older.');
       if (!p.freeOk2) e.push('Confirm that your spouse or partner is making their documents of their own free will.');
     }
@@ -160,7 +145,7 @@
     errors = validate();
     if (errors.length) { draw(); root.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     /* the one-line address the documents print: "street, city, ST 12345" */
-    p.address = clean(p.street) + ', ' + clean(p.city) + ', ' + (ABBR[p.state] || p.state) + ' ' + clean(p.zip);
+    if (clean(p.street) && clean(p.city) && clean(p.zip)) p.address = clean(p.street) + ', ' + clean(p.city) + ', ' + (ABBR[p.state] || p.state) + ' ' + clean(p.zip);
     p.name = clean(p.name); if (p.name2) p.name2 = clean(p.name2);
     p.aboutDone = true;
     write(p);
