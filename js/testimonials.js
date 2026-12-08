@@ -11,7 +11,7 @@
    An apostrophe inside the words needs a backslash: don\'t */
 window.GV_TESTIMONIALS = [
   { quote: 'Having a family made me realize I couldn\'t put off getting our estate plan in place any longer, and Tovakin made the whole process way easier than I ever expected. One of the biggest barriers for my family was the financial burden. Tovakin made it affordable and easy to do from the comfort of our home. I\'ve already started recommending Tovakin to friends who have been procrastinating on their will or trust!', name: 'Cody J.', state: 'Washington', free: true },
-  { quote: 'Its intuitive design, exceptional educational resources, and ease of use transformed what I had procrastinated for years into a manageable and rewarding experience. My only regret is not discovering Tovakin sooner!', name: 'Jeff M.', state: 'Washington', note: ['Family member of the owner', 'Received access in a trade'] },
+  { quote: 'Its intuitive design, exceptional educational resources, and ease of use transformed what I had procrastinated for years into a manageable and rewarding experience. My only regret is not discovering Tovakin sooner!', name: 'Jeff M.', state: 'Washington', note: ['Family member of the owner'] },
 ];
 
 (function () {
