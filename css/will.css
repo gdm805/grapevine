@@ -366,3 +366,11 @@ textarea.input { min-height: 92px; padding: 12px 14px; line-height: 1.5; font-fa
   .doc .cover::after, .doc .toc::after { content: ""; position: absolute; left: calc(-1 * var(--doc-pad)); right: calc(-1 * var(--doc-pad)); bottom: calc(-1 * var(--page-gap)); height: var(--page-gap); background: #e7e9ee; border-top: 1px solid rgba(37, 36, 41, .12); border-bottom: 1px solid rgba(37, 36, 41, .12); }
   .doc .pagebreak.front-end { display: none; }
 }
+
+/* QUESTIONS FULL WIDTH (8 Dec 2026, Greg): on every screen but the last, the question stands alone, centered, with
+   room around it; the live document appears only on the review screen (js/will.js draw sets data-step) */
+.will-layout[data-step="q"] { grid-template-columns: minmax(0, 680px); justify-content: center; }
+.will-layout[data-step="q"] .preview { display: none !important; }
+.will-layout[data-step="q"] .wizard { display: grid !important; }
+.will-work:has(.will-layout[data-step="q"]) .pane-tabs { display: none !important; }
+.tpl-link { margin: 4px 0 0; font-size: 14px; color: var(--ink-soft); }

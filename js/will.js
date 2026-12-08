@@ -5615,6 +5615,10 @@
       if (answers.state && !HIPAA_CACHE[answers.state] && !HIPAA_FAIL[answers.state] && !HIPAA_PENDING[answers.state]) hipaaLoad(answers.state, function () { draw(focusSel); });
     }
     if (BLANK) { progEl.innerHTML = ''; stepEl.innerHTML = blankPanel(); renderDoc(); return; }
+    /* QUESTIONS FULL WIDTH (8 Dec 2026, Greg): the live document shows only on the last screen (review), where the
+       person reads all of it before paying. Every other screen is the question alone, with a small link to the
+       blank template at the bottom (css/will.css [data-step="q"]). */
+    if (layout) layout.setAttribute('data-step', stepId === 'review' ? 'review' : 'q');
     var flow = window.GVFlow && window.GVFlow.current();
     var inFlow = !!(flow && flow.docs.indexOf(docId) > -1 && !(flow.plan === 'doc' && flow.docs.length === 1));
     var flowIdx = inFlow ? flow.docs.indexOf(docId) : -1;
@@ -5661,7 +5665,8 @@
         if (tr) tr.addEventListener('click', function () { caGate(function () { printViaPdf(); }); });
       }
     }
-    stepEl.innerHTML = backToSum + note + err + (SPOUSE2 && (stepId === 'start' || (startSkip && stepId === startSkip.landing)) ? mirrorBox() : '') + unsupported + KIND.render[stepId]() + nav;
+    stepEl.innerHTML = backToSum + note + err + (SPOUSE2 && (stepId === 'start' || (startSkip && stepId === startSkip.landing)) ? mirrorBox() : '') + unsupported + KIND.render[stepId]() + nav +
+      (stepId === 'review' ? '' : '<p class="tpl-link">Curious what the finished document looks like? <a href="' + esc(blankHref()) + '" target="_blank" rel="noopener">See the blank template</a></p>');
     /* key words in this screen's questions get a tap-to-see definition (js/glossary.js) */
     if (window.GVGlossary) { window.GVGlossary.close(); window.GVGlossary.decorate(stepEl); }
     /* HARD STOP for a closed state (23 Oct 2026, Greg): the first screen shows only the state question and the one-sentence
@@ -5873,7 +5878,7 @@
       return;
     }
     if (h1) h1.textContent = 'Let\u2019s write your ' + pkgName(f) + ' package';
-    if (lead) lead.textContent = 'You\u2019ll answer a few plain questions for each document, one after another, and see a preview of each as you go. Names and details you\u2019ve already given carry over, so you only type them once. Your answers stay in this browser.';
+    if (lead) lead.textContent = 'You\u2019ll answer a few plain questions for each document, one after another, and read each one in full before you pay. Names and details you\u2019ve already given carry over, so you only type them once. Your answers stay in this browser.';
     if (sw) sw.hidden = true;
   }
   function pkgName(f) {
