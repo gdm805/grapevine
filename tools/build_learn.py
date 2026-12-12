@@ -58,7 +58,7 @@ def parse(raw):
         cut = re.search(r'^---\s*$', rest, re.M)
         if not cut:
             continue
-        a = {'slug': slug, 'title': slug, 'category': 'General', 'date': '', 'summary': '', 'image': '', 'alt': '',
+        a = {'slug': slug, 'title': slug, 'category': 'General', 'date': '', 'summary': '', 'image': '', 'alt': '', 'cta': '',
              'body': re.sub(r'^---\s*\n', '', rest[cut.start():]).strip()}
         for line in rest[:cut.start()].split('\n'):
             mm = re.match(r'^(\w+):\s*(.*)$', line.strip())
@@ -159,6 +159,10 @@ def row(a):
 
 
 def article_html(a, published, inline, version):
+    # optional "cta: Button words | page.html" line in an article: its own button instead of "Compare the documents"
+    c = [x.strip() for x in a['cta'].split('|')] if a['cta'] else []
+    cta = (('Free to answer and read. Pay only when you download.', esc(c[1]), esc(c[0])) if len(c) == 2 and re.match(r'^[\w\-./#?=&]+$', c[1])
+           else ('See what each document does, then answer a few plain questions to make yours.', 'index.html#finder', 'Compare the documents'))
     related = [x for x in published if x['slug'] != a['slug'] and x['category'] == a['category']][:2]
     if len(related) < 2:
         related = (related + [x for x in published if x['slug'] != a['slug'] and x not in related])[:2]
@@ -167,10 +171,11 @@ def article_html(a, published, inline, version):
             '<p class="post-cat">%s</p><h1>%s</h1><p class="post-meta">%s &middot; %d min read</p>%s'
             '<div class="prose">%s</div>'
             '<p class="note"><strong>General information, not legal advice.</strong> Laws differ by state and change over time. Tovakin is not a law firm. For advice about your situation, talk to a licensed attorney in your state.</p>'
-            '<aside class="cta-card"><div><h2>Ready to put this into action?</h2><p>See what each document does, then answer a few plain questions to make yours.</p></div><a class="btn btn-primary" href="../index.html#finder">Compare the documents <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></aside>'
+            '<aside class="cta-card"><div><h2>Ready to put this into action?</h2><p>%s</p></div><a class="btn btn-primary" href="../%s">%s <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></aside>'
             '%s</div></article>'
             % (esc(a['category']), esc(a['title']), esc(fmt_date(a['date'])), a['minutes'],
                photo(a, '(min-width: 760px) 720px, 94vw', version, '../'), body(a['body'], inline),
+               cta[0], cta[1], cta[2],
                ('<section class="related"><h3>Keep reading</h3><ul class="post-list">' + ''.join(row(x) for x in related) + '</ul></section>') if related else ''))
 
 

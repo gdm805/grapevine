@@ -749,4 +749,177 @@ For many employer plans, such as a 401(k), federal law generally gives a spouse 
 Beneficiary designations are made and changed on each company's own form, usually through its website or by request. A will or trust does not change them. Your [Important Contacts](contacts.html) document is one place to list each account and who holds it.
 
 You can [write your will](will.html) or [your living trust](trust.html) here.
+
+=== how-to-make-a-will-in-texas
+title: How to make a will in Texas
+category: State guides
+date: 2026-12-11
+summary: Texas will rules in plain English: who can make one, how many witnesses you need, when a notary helps, and whether a living trust makes sense.
+cta: Start your Texas will free | will.html
+---
+A Texas will doesn't need a lawyer's letterhead to be valid. It needs the right signatures. Here are the rules in plain English.
+
+## Texas will rules at a glance
+
+- **Who can make one:** Anyone of sound mind who is 18 or older, is or has been married, or is serving in the armed forces
+- **Witnesses:** 2, each at least 14 years old, who sign in front of you
+- **Notary:** Not required. Adding one makes your will "self-proving"
+- **Handwritten will:** Valid without witnesses if it's entirely in your own handwriting
+
+## What "self-proving" means
+
+A self-proving affidavit is a short sworn statement that you and your witnesses sign in front of a notary. It lets the court accept your will later without hunting down your witnesses. Tovakin's Texas will comes with one.
+
+## Will or living trust in Texas?
+
+A will goes through probate court after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Texas is also a [community property state](learn.html#community-property-states), which matters for married couples.
+
+## Your pets
+
+Texas law lets you set up a trust for the care of your animals. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+## Signing it
+
+Sign in front of both witnesses (and the notary, for the self-proving part). Your download comes with step-by-step [signing instructions](signing.html).
+
+Sources: [Texas Estates Code chapter 251](https://statutes.capitol.texas.gov/Docs/ES/htm/ES.251.htm) (sections 251.001, 251.051, 251.052, 251.104) and Texas Property Code section 112.037.
+
+=== how-to-make-a-will-in-new-york
+title: How to make a will in New York
+category: State guides
+date: 2026-12-11
+summary: New York will rules in plain English: witnesses, the 30-day rule, when a notary helps, and how New York living trusts are signed.
+cta: Start your New York will free | will.html
+---
+New York is a little pickier than most states about how a will is signed. The good news: the rules are short. Here they are in plain English.
+
+## New York will rules at a glance
+
+- **Who can make one:** Anyone 18 or older of sound mind
+- **Where you sign:** At the very end of the will. Anything written below your signature doesn't count
+- **Witnesses:** At least 2. You sign (or tell them it's your signature) in front of each one
+- **Tell them it's your will:** You must tell each witness the document is your will
+- **Timing:** Both witnesses sign within the same 30 days, and add their addresses
+- **Notary:** Not required. Adding one makes probate easier
+- **Handwritten will:** Generally not valid, except for certain service members and mariners
+
+## What a notary adds
+
+Your witnesses can sign a sworn statement in front of a notary saying they watched you sign. The court can accept it instead of calling them in later. Tovakin's New York will comes with one.
+
+## Will or living trust in New York?
+
+A will goes through Surrogate's Court after you die. A funded [living trust](living-trust.html) generally skips that. One New York twist: a living trust has to be signed and notarized (or signed in front of two witnesses) to be valid. Tovakin's New York trust includes the notary section.
+
+## Your pets
+
+New York law lets you set up a trust for the care of your pets. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+## Signing it
+
+Your download comes with step-by-step [signing instructions](signing.html) for New York.
+
+Sources: [EPTL 3-2.1](https://www.nysenate.gov/legislation/laws/EPT/3-2.1), [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17), [EPTL 7-8.1](https://www.nysenate.gov/legislation/laws/EPT/7-8.1) and [SCPA 1406](https://www.nysenate.gov/legislation/laws/SCP/1406).
+
+=== how-to-make-a-will-in-michigan
+title: How to make a will in Michigan
+category: State guides
+date: 2026-12-11
+summary: Michigan will rules in plain English: witnesses, handwritten wills, when a notary helps, and whether a living trust makes sense.
+cta: Start your Michigan will free | will.html
+---
+Michigan keeps it pretty simple. Here are the rules for a valid will, in plain English.
+
+## Michigan will rules at a glance
+
+- **Who can make one:** Anyone 18 or older with enough mental capacity
+- **Witnesses:** At least 2, who watch you sign (or hear you say it's your signature) and sign soon after
+- **Notary:** Not required. A notary, or a signed statement under penalty of perjury, makes your will "self-proved"
+- **Handwritten will:** Valid without witnesses if it's dated, signed, and the important parts are in your handwriting
+
+## What "self-proved" means
+
+A self-proving statement, signed by you and your witnesses, lets the court accept your will later without tracking your witnesses down. Tovakin's Michigan will comes with one.
+
+## Will or living trust in Michigan?
+
+A will goes through probate court after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Your pets
+
+Michigan law lets you set up a trust for the care of your pets. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+## Signing it
+
+Your download comes with step-by-step [signing instructions](signing.html) for Michigan.
+
+Sources: Michigan Compiled Laws [700.2502](https://legislature.mi.gov/Laws/MCL?objectName=MCL-700-2502), [700.2504](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2504) and 700.2722.
+
+=== how-to-make-a-will-in-virginia
+title: How to make a will in Virginia
+category: State guides
+date: 2026-12-11
+summary: Virginia will rules in plain English: two witnesses at the same time, handwritten wills, when a notary helps, and whether a living trust makes sense.
+cta: Start your Virginia will free | will.html
+---
+Virginia has one rule people trip on: both witnesses have to be there at the same time. Here's the rest, in plain English.
+
+## Virginia will rules at a glance
+
+- **Who can make one:** An adult (or emancipated minor) of sound mind
+- **Witnesses:** 2, both present at the same time, who sign in front of you
+- **Notary:** Not required. Adding one makes your will "self-proved"
+- **Handwritten will:** Valid if it's entirely in your handwriting. Later, two people with no stake in it must confirm the handwriting
+
+## What "self-proved" means
+
+You and your witnesses sign a short sworn statement in front of a notary. The court can then accept your will without calling the witnesses in. Tovakin's Virginia will comes with one.
+
+## Will or living trust in Virginia?
+
+A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Your pets
+
+Virginia law lets you set up a trust for the care of your animals. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+## Signing it
+
+Your download comes with step-by-step [signing instructions](signing.html) for Virginia.
+
+Sources: Code of Virginia [64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/), [64.2-452](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-452/) and [64.2-726](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-726/).
+
+=== how-to-make-a-will-in-washington
+title: How to make a will in Washington
+category: State guides
+date: 2026-12-11
+summary: Washington will rules in plain English: two witnesses, no notary required, handwritten wills, community property, and whether a living trust makes sense.
+cta: Start your Washington will free | will.html
+---
+Washington's will rules fit on a napkin. Here they are in plain English.
+
+## Washington will rules at a glance
+
+- **Who can make one:** Anyone 18 or older of sound mind
+- **Witnesses:** 2 or more, who sign at your request while with you (in person, or by video in some cases)
+- **Notary:** Not required to make the will valid
+- **Handwritten will:** No special rule. It still needs 2 witnesses
+
+## Making probate easier
+
+Your witnesses can also sign a sworn statement saying they watched you sign. The court can accept it without calling them in later. Tovakin's Washington will comes with one.
+
+## Will or living trust in Washington?
+
+A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Washington is also a [community property state](learn.html#community-property-states), and married couples here have one more option: a [community property agreement](learn.html#washington-community-property-agreements).
+
+## Your pets
+
+Washington law lets you set up a trust for the care of your animals. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+## Signing it
+
+Your download comes with step-by-step [signing instructions](signing.html) for Washington.
+
+Sources: [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020), [RCW 11.20.020](https://app.leg.wa.gov/RCW/default.aspx?cite=11.20.020) and [chapter 11.118 RCW](https://app.leg.wa.gov/rcw/default.aspx?cite=11.118).
 `;
