@@ -5614,7 +5614,7 @@
     if (kindKey === 'hipaa') {
       if (answers.state && !HIPAA_CACHE[answers.state] && !HIPAA_FAIL[answers.state] && !HIPAA_PENDING[answers.state]) hipaaLoad(answers.state, function () { draw(focusSel); });
     }
-    if (BLANK) { progEl.innerHTML = ''; stepEl.innerHTML = blankPanel(); renderDoc(); return; }
+    if (BLANK) { if (layout) layout.setAttribute('data-step', 'blank'); progEl.innerHTML = ''; stepEl.innerHTML = blankPanel(); renderDoc(); return; }
     /* QUESTIONS FULL WIDTH (8 Dec 2026, Greg): the live document shows only on the last screen (review), where the
        person reads all of it before paying. Every other screen is the question alone, with a small link to the
        blank template at the bottom (css/will.css [data-step="q"]). */
@@ -6359,6 +6359,10 @@
     layout.setAttribute('data-pane', p);
     if (p === 'p' && previewStale) { previewStale = false; renderDoc(); }
     document.querySelectorAll('.pane-tabs button').forEach(function (t) { t.setAttribute('aria-pressed', t.getAttribute('data-pane') === p ? 'true' : 'false'); });
+    /* on the blank template and the review screen the document always shows under the panel (css/will.css,
+       12 Dec 2026), so "View your will" just scrolls down to it */
+    var st = layout.getAttribute('data-step');
+    if (p === 'p' && (st === 'review' || st === 'blank')) { var pv = document.querySelector('.preview'); if (pv) pv.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     if (p === 'p') window.scrollTo(0, 0);
   }
   document.querySelector('.pane-tabs').addEventListener('click', function (e) {
