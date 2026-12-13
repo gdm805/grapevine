@@ -867,35 +867,84 @@ cta: Start your New York will free | will.html
 image: learn-state-new-york
 alt: Tovakin guide to making a will in New York
 ---
-New York is a little pickier than most states about how a will is signed. The good news: the rules are short. Here they are in plain English.
+A New York will is valid without a lawyer if you are 18 or older, of sound mind, and you sign it at the very end in front of two witnesses, tell them it is your will, and they sign within 30 days. New York is a little pickier than most states about these steps, so it pays to get them right.
 
 ## New York will rules at a glance
 
-- **Who can make one:** Anyone 18 or older of sound mind
-- **Where you sign:** At the very end of the will. Anything written below your signature doesn't count
-- **Witnesses:** At least 2. You sign (or tell them it's your signature) in front of each one
-- **Tell them it's your will:** You must tell each witness the document is your will
-- **Timing:** Both witnesses sign within the same 30 days, and add their addresses
-- **Notary:** Not required. Adding one makes probate easier
-- **Handwritten will:** Generally not valid, except for certain service members and mariners
+| Requirement | New York rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound mind and memory | [EPTL 3-1.1](https://www.nysenate.gov/legislation/laws/EPT/3-1.1) |
+| Where you sign | At the very end. Anything written below your signature, other than the witness clause, has no effect | [EPTL 3-2.1](https://www.nysenate.gov/legislation/laws/EPT/3-2.1) |
+| Witnesses | At least two. You sign in front of each one, or tell each one the signature is yours | [EPTL 3-2.1](https://www.nysenate.gov/legislation/laws/EPT/3-2.1) |
+| Telling the witnesses | You must tell each witness the document is your will | [EPTL 3-2.1](https://www.nysenate.gov/legislation/laws/EPT/3-2.1) |
+| Timing | Both witnesses sign within one 30-day period, and add their home addresses | [EPTL 3-2.1](https://www.nysenate.gov/legislation/laws/EPT/3-2.1) |
+| Notary | Not required. Used only for the optional witness affidavit | [SCPA 1406](https://www.nysenate.gov/legislation/laws/SCP/1406) |
+| Handwritten will | Valid only for certain service members during armed conflict and mariners at sea | [EPTL 3-2.2](https://www.nysenate.gov/legislation/laws/EPT/3-2.2) |
+| Gifts to a witness | Void unless two other witnesses who take nothing also signed. The witness keeps up to their no-will share | [EPTL 3-3.2](https://www.nysenate.gov/legislation/laws/EPT/3-3.2) |
+
+## Who can make a will, and who can witness it
+
+You can make a New York will if you are 18 or older and of sound mind and memory.
+
+Sign at the very end of the will. Your witnesses must each see you sign, or hear you say the signature is yours, and you must tell each of them the document is your will. Both witnesses then sign within the same 30-day period. At your request, they also write their home addresses, though a missing address does not void the will.
+
+**Pick witnesses who get nothing under your will.** A gift to a witness is void unless at least two other witnesses who take nothing also signed. Even then, the witness keeps only up to what they would have inherited without a will ([EPTL 3-3.2](https://www.nysenate.gov/legislation/laws/EPT/3-3.2)).
 
 ## What a notary adds
 
-Your witnesses can sign a sworn statement in front of a notary saying they watched you sign. The court can accept it instead of calling them in later. Tovakin's New York will comes with one.
+Your witnesses can sign a sworn affidavit in front of a notary or another officer who can give oaths. It states the facts they would otherwise tell the court: that the will is genuine, was properly signed, and that you were competent and not under pressure. The Surrogate's Court accepts it as if the witnesses had testified, unless someone objects ([SCPA 1406](https://www.nysenate.gov/legislation/laws/SCP/1406)). Tovakin's New York will comes with one.
 
-## Will or living trust in New York?
+**Tip:** Do the affidavit at the signing, while you and both witnesses are in the same room.
 
-A will goes through Surrogate's Court after you die. A funded [living trust](living-trust.html) generally skips that. One New York twist: a living trust has to be signed and notarized (or signed in front of two witnesses) to be valid. Tovakin's New York trust includes the notary section.
+## Handwritten wills in New York
 
-## Your pets
+New York generally does not accept handwritten wills that skip the signing steps above. The exceptions are members of the armed forces serving during a war or armed conflict, people serving with them, and mariners at sea. Those wills expire one year after discharge, or three years after a mariner makes one ([EPTL 3-2.2](https://www.nysenate.gov/legislation/laws/EPT/3-2.2)).
 
-New York law lets you set up a trust for the care of your pets. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+## Probate, small estates and estate tax
 
-## Signing it
+**Small estates.** If personal property is worth $50,000 or less, the Surrogate's Court offers a simpler voluntary administration process, with or without a will ([SCPA 1301](https://www.nysenate.gov/legislation/laws/SCP/1301)).
+
+**Estate tax.** New York has its own estate tax. For deaths in 2026, an estate must file if the federal gross estate plus certain gifts is more than $7,350,000 ([New York Department of Taxation and Finance](https://www.tax.ny.gov/pit/estate/etidx.htm)).
+
+**Will or living trust in New York?** A will goes through Surrogate's Court after you die. A funded [living trust](living-trust.html) generally skips that. One New York twist: a living trust has to be signed and notarized, or signed in front of two witnesses, to be valid ([EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17)). Tovakin's New York trust includes the notary section.
+
+**Your pets.** New York law lets you set up a trust for the care of your pets ([EPTL 7-8.1](https://www.nysenate.gov/legislation/laws/EPT/7-8.1)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+**Keeping your will current.** Divorce or annulment cancels gifts to a former spouse and removes them as executor or trustee, unless the will says otherwise ([EPTL 5-1.4](https://www.nysenate.gov/legislation/laws/EPT/5-1.4)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the witness affidavit, book a notary for the same meeting.
+- Tell your witnesses the document is your will.
+- Sign at the very end, in front of both witnesses.
+- Both witnesses sign and add their home addresses, all on the same day if possible.
+- Your witnesses sign the affidavit in front of the notary.
+- Store the original where your executor can find it.
 
 Your download comes with step-by-step [signing instructions](signing.html) for New York.
 
-Sources: [EPTL 3-2.1](https://www.nysenate.gov/legislation/laws/EPT/3-2.1), [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17), [EPTL 7-8.1](https://www.nysenate.gov/legislation/laws/EPT/7-8.1) and [SCPA 1406](https://www.nysenate.gov/legislation/laws/SCP/1406).
+## Frequently asked questions
+
+**Does a will have to be notarized in New York?** No. A notary is needed only for the optional witness affidavit, which makes probate easier.
+
+**How many witnesses does a New York will need?** At least two, who both sign within one 30-day period after you tell them the document is your will.
+
+**Is a handwritten will valid in New York?** Generally no. Only certain service members and mariners can use one.
+
+**Does New York have an estate tax?** Yes. For deaths in 2026, estates over $7,350,000 must file a New York return.
+
+## Sources
+
+- [EPTL 3-1.1](https://www.nysenate.gov/legislation/laws/EPT/3-1.1): who may make a will
+- [EPTL 3-2.1](https://www.nysenate.gov/legislation/laws/EPT/3-2.1): signing and witnesses
+- [EPTL 3-2.2](https://www.nysenate.gov/legislation/laws/EPT/3-2.2): handwritten and oral wills
+- [EPTL 3-3.2](https://www.nysenate.gov/legislation/laws/EPT/3-3.2): witnesses who are beneficiaries
+- [EPTL 5-1.4](https://www.nysenate.gov/legislation/laws/EPT/5-1.4): effect of divorce
+- [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17) and [EPTL 7-8.1](https://www.nysenate.gov/legislation/laws/EPT/7-8.1): living trusts and pet trusts
+- [SCPA 1301](https://www.nysenate.gov/legislation/laws/SCP/1301) and [SCPA 1406](https://www.nysenate.gov/legislation/laws/SCP/1406): small estates and witness affidavits
+- [New York Department of Taxation and Finance: estate tax](https://www.tax.ny.gov/pit/estate/etidx.htm)
 
 === how-to-make-a-will-in-michigan
 title: How to make a will in Michigan
@@ -906,32 +955,77 @@ cta: Start your Michigan will free | will.html
 image: learn-state-michigan
 alt: Tovakin guide to making a will in Michigan
 ---
-Michigan keeps it pretty simple. Here are the rules for a valid will, in plain English.
+A Michigan will is valid without a lawyer if you are 18 or older with enough mental capacity, and two witnesses each see you sign or acknowledge the will and then sign it. Michigan also accepts a dated handwritten will with no witnesses at all.
 
 ## Michigan will rules at a glance
 
-- **Who can make one:** Anyone 18 or older with enough mental capacity
-- **Witnesses:** At least 2, who watch you sign (or hear you say it's your signature) and sign soon after
-- **Notary:** Not required. A notary, or a signed statement under penalty of perjury, makes your will "self-proved"
-- **Handwritten will:** Valid without witnesses if it's dated, signed, and the important parts are in your handwriting
+| Requirement | Michigan rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older with sufficient mental capacity | [MCL 700.2501](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2501) |
+| Signing | You sign, or someone signs your name in your conscious presence at your direction | [MCL 700.2502](https://legislature.mi.gov/Laws/MCL?objectName=MCL-700-2502) |
+| Witnesses | At least two, each signing within a reasonable time after seeing you sign or acknowledge the will | [MCL 700.2502](https://legislature.mi.gov/Laws/MCL?objectName=MCL-700-2502) |
+| Notary | Not required. A notary, or a statement under penalty of perjury, makes the will self-proved | [MCL 700.2504](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2504) |
+| Handwritten will | Valid without witnesses if it is dated and your signature and the important parts are in your handwriting | [MCL 700.2502](https://legislature.mi.gov/Laws/MCL?objectName=MCL-700-2502) |
+| Gifts to a witness | An interested witness does not make the will or any gift invalid | [MCL 700.2505](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2505) |
+
+## Who can make a will, and who can witness it
+
+You can make a Michigan will if you are 18 or older and have sufficient mental capacity. That means you understand the will gives away your property after death, know roughly what you own, know who your close family is, and understand what signing the will does ([MCL 700.2501](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2501)).
+
+At least two witnesses must each see you sign, or hear you acknowledge your signature or the will, and then sign within a reasonable time. They do not have to sign at the same moment.
+
+**Pick witnesses who get nothing under your will.** Michigan does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
 
 ## What "self-proved" means
 
-A self-proving statement, signed by you and your witnesses, lets the court accept your will later without tracking your witnesses down. Tovakin's Michigan will comes with one.
+A self-proved will is easier to admit to probate because the signing is already documented. Michigan gives you two ways to do it ([MCL 700.2504](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2504)):
 
-## Will or living trust in Michigan?
+- **With a notary:** you acknowledge the will and your two witnesses make sworn statements in front of a notary or another officer who can give oaths, at the signing or later.
+- **Without a notary:** you and your witnesses sign a dated statement that begins "I certify (or declare) under penalty for perjury under the law of the state of Michigan that..."
 
-A will goes through probate court after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+Tovakin's Michigan will comes with a self-proving statement.
 
-## Your pets
+## Handwritten wills in Michigan
 
-Michigan law lets you set up a trust for the care of your pets. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+Michigan accepts a handwritten will, called a holographic will, with or without witnesses, if it is dated and your signature and the will's important parts are in your own handwriting ([MCL 700.2502](https://legislature.mi.gov/Laws/MCL?objectName=MCL-700-2502)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
 
-## Signing it
+## Probate, small estates and living trusts
+
+**Small estates.** If an estate has no real estate and is worth $50,000 or less after liens, an amount adjusted each year for inflation, heirs can collect property with a sworn statement once 28 days have passed since the death ([MCL 700.3983](https://legislature.mi.gov/Laws/MCL?objectName=mcl-700-3983)).
+
+**Will or living trust in Michigan?** A will goes through probate court after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Your pets.** Michigan law lets you set up a trust for the care of your pets (MCL 700.2722). Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+**Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and their relatives, and removes them as executor or trustee, unless the will or a court order says otherwise ([MCL 700.2807](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2807)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- Sign in front of your witnesses, or tell each of them the signature and the will are yours.
+- Each witness signs the will soon afterward.
+- You and your witnesses sign the self-proving statement, under penalty of perjury or in front of a notary.
+- Store the original where your personal representative can find it.
 
 Your download comes with step-by-step [signing instructions](signing.html) for Michigan.
 
-Sources: Michigan Compiled Laws [700.2502](https://legislature.mi.gov/Laws/MCL?objectName=MCL-700-2502), [700.2504](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2504) and 700.2722.
+## Frequently asked questions
+
+**Does a will have to be notarized in Michigan?** No. You can make it self-proved with a notary or with a statement signed under penalty of perjury.
+
+**How many witnesses does a Michigan will need?** At least two, each signing within a reasonable time after seeing you sign or acknowledge the will.
+
+**Is a handwritten will valid in Michigan?** Yes, if it is dated and your signature and the important parts are in your handwriting.
+
+## Sources
+
+- [MCL 700.2501](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2501): who may make a will
+- [MCL 700.2502](https://legislature.mi.gov/Laws/MCL?objectName=MCL-700-2502): signing, witnesses and handwritten wills
+- [MCL 700.2504](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2504): self-proved wills
+- [MCL 700.2505](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2505): who may witness
+- [MCL 700.2807](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-2807): effect of divorce
+- [MCL 700.3983](https://legislature.mi.gov/Laws/MCL?objectName=mcl-700-3983): small estates
 
 === how-to-make-a-will-in-virginia
 title: How to make a will in Virginia
@@ -942,32 +1036,73 @@ cta: Start your Virginia will free | will.html
 image: learn-state-virginia
 alt: Tovakin guide to making a will in Virginia
 ---
-Virginia has one rule people trip on: both witnesses have to be there at the same time. Here's the rest, in plain English.
+A Virginia will is valid without a lawyer if you are an adult of sound mind and you sign it in front of two witnesses who are there at the same time. That last part is the rule people trip on most.
 
 ## Virginia will rules at a glance
 
-- **Who can make one:** An adult (or emancipated minor) of sound mind
-- **Witnesses:** 2, both present at the same time, who sign in front of you
-- **Notary:** Not required. Adding one makes your will "self-proved"
-- **Handwritten will:** Valid if it's entirely in your handwriting. Later, two people with no stake in it must confirm the handwriting
+| Requirement | Virginia rule | Law |
+|---|---|---|
+| Who can make a will | Anyone who is not of unsound mind or an unemancipated minor | [Va. Code 64.2-401](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-401/) |
+| Signing | You sign, or someone signs for you in your presence and at your direction | [64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/) |
+| Witnesses | At least two, present at the same time, who sign in your presence | [64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/) |
+| Notary | Not required. Used only to make the will self-proved | [64.2-452](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-452/) |
+| Handwritten will | Valid if wholly in your handwriting. Two disinterested witnesses must later confirm the handwriting | [64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/) |
+| Witness who inherits | Not disqualified from testifying because of an interest in the will | [64.2-405](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-405/) |
+
+## Who can make a will, and who can witness it
+
+You can make a Virginia will if you are an adult, or an emancipated minor, of sound mind.
+
+Sign the will, or acknowledge it, while both witnesses are present at the same time. Each witness then signs in your presence. They do not have to sign in front of each other, but both must be there when you sign or acknowledge ([64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/)).
+
+**Pick witnesses who get nothing under your will.** Virginia does not disqualify a beneficiary from testifying about the will, but witnesses who receive nothing make it harder to challenge.
 
 ## What "self-proved" means
 
-You and your witnesses sign a short sworn statement in front of a notary. The court can then accept your will without calling the witnesses in. Tovakin's Virginia will comes with one.
+You acknowledge the will and each witness signs an affidavit in front of a notary or another officer who can give oaths. The officer's certificate is attached to the will. The court then accepts the affidavits as if the witnesses had testified in person. You can do this at the signing or any time later ([64.2-452](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-452/)). Tovakin's Virginia will comes with one.
 
-## Will or living trust in Virginia?
+**Tip:** Many banks, UPS stores and law offices have a notary on site. Ask whether they can also provide two witnesses.
 
-A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+## Handwritten wills in Virginia
 
-## Your pets
+Virginia accepts a will wholly in your own handwriting without witnesses at the signing. After your death, at least two disinterested witnesses must prove the will is entirely in your handwriting and signed by you ([64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/)). If your family can't find two such people, the will can fail.
 
-Virginia law lets you set up a trust for the care of your animals. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+## Probate, small estates and living trusts
 
-## Signing it
+**Small estates.** If the personal probate estate is worth $75,000 or less, a successor can collect it by affidavit once 60 days have passed since the death. If there is a will, it must be probated first ([64.2-601](https://law.lis.virginia.gov/vacode/title64.2/chapter6/section64.2-601/)).
+
+**Will or living trust in Virginia?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Your pets.** Virginia law lets you set up a trust for the care of your animals ([64.2-726](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-726/)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- With both witnesses in the room at the same time, sign the will.
+- Each witness signs while you are present.
+- You acknowledge the will and your witnesses sign the affidavit in front of the notary.
+- Store the original where your executor can find it.
 
 Your download comes with step-by-step [signing instructions](signing.html) for Virginia.
 
-Sources: Code of Virginia [64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/), [64.2-452](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-452/) and [64.2-726](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-726/).
+## Frequently asked questions
+
+**Does a will have to be notarized in Virginia?** No. A notary is needed only to make the will self-proved.
+
+**Do my witnesses have to be there at the same time?** Yes. Both must be present when you sign or acknowledge the will, and each signs in your presence.
+
+**Is a handwritten will valid in Virginia?** Yes, if it is wholly in your handwriting and signed. Two disinterested witnesses must later confirm the handwriting.
+
+## Sources
+
+- [Code of Virginia 64.2-401](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-401/): who may make a will
+- [Code of Virginia 64.2-403](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-403/): signing, witnesses and handwritten wills
+- [Code of Virginia 64.2-405](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-405/): witnesses with an interest
+- [Code of Virginia 64.2-452](https://law.lis.virginia.gov/vacode/title64.2/chapter4/section64.2-452/): self-proved wills
+- [Code of Virginia 64.2-601](https://law.lis.virginia.gov/vacode/title64.2/chapter6/section64.2-601/): small estates
+- [Code of Virginia 64.2-726](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-726/): trusts for animals
 
 === how-to-make-a-will-in-washington
 title: How to make a will in Washington
@@ -978,32 +1113,82 @@ cta: Start your Washington will free | will.html
 image: learn-state-washington
 alt: Tovakin guide to making a will in Washington
 ---
-Washington's will rules fit on a napkin. Here they are in plain English.
+A Washington will is valid without a lawyer if you are 18 or older, of sound mind, and two witnesses sign it at your request while with you, in person or by video. No notary is needed.
 
 ## Washington will rules at a glance
 
-- **Who can make one:** Anyone 18 or older of sound mind
-- **Witnesses:** 2 or more, who sign at your request while with you (in person, or by video in some cases)
-- **Notary:** Not required to make the will valid
-- **Handwritten will:** No special rule. It still needs 2 witnesses
+| Requirement | Washington rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind who is 18 or older | [RCW 11.12.010](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.010) |
+| Signing | You sign, or someone signs for you at your direction in your presence or electronic presence | [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020) |
+| Witnesses | Two or more, who sign at your request in your presence or electronic presence | [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020) |
+| Notary | Not required to make the will valid | [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020) |
+| Witness affidavit | Optional sworn statement that lets the court accept the will without witness testimony | [RCW 11.20.020](https://app.leg.wa.gov/RCW/default.aspx?cite=11.20.020) |
+| Handwritten will | No special rule. It still needs two witnesses | [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020) |
+| Gifts to a witness | Presumed improper unless two other disinterested witnesses signed. If not rebutted, the witness keeps only their no-will share | [RCW 11.12.160](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.160) |
+
+## Who can make a will, and who can witness it
+
+You can make a Washington will if you are of sound mind and 18 or older.
+
+Two or more competent witnesses sign at your request while you are present. Washington also allows electronic presence: you and your witnesses can be in different places, connected by live video, and sign in counterparts ([RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020)).
+
+**Pick witnesses who get nothing under your will.** If a witness receives a gift and there are not two other disinterested witnesses, the law presumes the gift came from undue influence. Unless the witness disproves that, they keep only what they would have received without a will ([RCW 11.12.160](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.160)).
 
 ## Making probate easier
 
-Your witnesses can also sign a sworn statement saying they watched you sign. The court can accept it without calling them in later. Tovakin's Washington will comes with one.
+Your witnesses can sign a sworn affidavit in front of a notary or another person who can give oaths, stating the facts they would tell the court. It can be written on the will or attached to it, and the court accepts it as if the witnesses had testified ([RCW 11.20.020](https://app.leg.wa.gov/RCW/default.aspx?cite=11.20.020)). Tovakin's Washington will comes with one.
 
-## Will or living trust in Washington?
+## Handwritten wills in Washington
 
-A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Washington is also a [community property state](learn.html#community-property-states), and married couples here have one more option: a [community property agreement](learn.html#washington-community-property-agreements).
+Washington has no special rule for unwitnessed handwritten wills. A handwritten will needs two witnesses like any other.
 
-## Your pets
+## Community property, probate and taxes
 
-Washington law lets you set up a trust for the care of your animals. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+**Community property.** Washington is a [community property state](learn.html#community-property-states). Property acquired during a marriage or registered domestic partnership generally belongs half to each person, so your will controls only your half. Married couples here have one more option: a [community property agreement](learn.html#washington-community-property-agreements).
 
-## Signing it
+**Small estates.** If the probate estate, minus liens and not counting the surviving spouse's or partner's community share, is $100,000 or less, a successor can collect it by affidavit 40 days after the death, after giving 10 days' notice to the other successors ([RCW 11.62.010](https://app.leg.wa.gov/rcw/default.aspx?cite=11.62.010)).
+
+**Estate tax.** Washington has its own estate tax. For deaths from July 1, 2025 on, the exclusion amount is $3,000,000 ([Washington Department of Revenue](https://dor.wa.gov/taxes-rates/other-taxes/estate-tax-tables)).
+
+**Will or living trust in Washington?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Your pets.** Washington law lets you set up a trust for the care of your animals ([chapter 11.118 RCW](https://app.leg.wa.gov/rcw/default.aspx?cite=11.118)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+**Keeping your will current.** Ending a marriage or domestic partnership revokes gifts to the former spouse or partner, unless the will says otherwise ([RCW 11.12.051](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.051)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the witness affidavit, book a notary for the same meeting.
+- Sign the will with your witnesses present, in person or by live video.
+- Each witness signs at your request while you are present.
+- Your witnesses sign the affidavit in front of the notary.
+- Store the original where your personal representative can find it.
 
 Your download comes with step-by-step [signing instructions](signing.html) for Washington.
 
-Sources: [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020), [RCW 11.20.020](https://app.leg.wa.gov/RCW/default.aspx?cite=11.20.020) and [chapter 11.118 RCW](https://app.leg.wa.gov/rcw/default.aspx?cite=11.118).
+## Frequently asked questions
+
+**Does a will have to be notarized in Washington?** No. A notary is needed only for the optional witness affidavit.
+
+**Can my witnesses sign by video?** Yes. Washington allows witnesses in your electronic presence, signing in counterparts.
+
+**Is a handwritten will valid in Washington?** Only if two people witness it like any other will.
+
+**Does Washington have an estate tax?** Yes. For deaths from July 1, 2025 on, the exclusion amount is $3,000,000.
+
+## Sources
+
+- [RCW 11.12.010](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.010): who may make a will
+- [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020): signing and witnesses
+- [RCW 11.12.051](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.051): effect of divorce
+- [RCW 11.12.160](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.160): witnesses who are beneficiaries
+- [RCW 11.20.020](https://app.leg.wa.gov/RCW/default.aspx?cite=11.20.020): witness affidavits
+- [RCW 11.62.010](https://app.leg.wa.gov/rcw/default.aspx?cite=11.62.010): small estates
+- [Chapter 11.118 RCW](https://app.leg.wa.gov/rcw/default.aspx?cite=11.118): trusts for animals
+- [Washington Department of Revenue: estate tax tables](https://dor.wa.gov/taxes-rates/other-taxes/estate-tax-tables)
 
 === how-to-make-a-will-in-tennessee
 title: How to make a will in Tennessee
