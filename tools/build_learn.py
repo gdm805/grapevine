@@ -25,7 +25,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.tovakin.com/'
 PHOTO_H = {'learn-pets': 1142, 'learn-keys': 1067, 'learn-doctor': 900, 'learn-will': 898, 'learn-will-or-trust': 900,
            'learn-intestate': 1066, 'learn-trust-home': 1096, 'learn-pour-over': 2333, 'learn-executor': 1068,
-           'learn-guardian': 1008, 'learn-poa': 1060}
+           'learn-guardian': 1008, 'learn-poa': 1060,
+           'learn-state-texas': 900, 'learn-state-tennessee': 900, 'learn-state-maryland': 900, 'learn-state-massachusetts': 900, 'learn-state-indiana': 900, 'learn-state-wisconsin': 900, 'learn-state-south-carolina': 900, 'learn-state-new-york': 900, 'learn-state-michigan': 900, 'learn-state-virginia': 900, 'learn-state-washington': 900, 'learn-probate': 900, 'learn-poa-powers': 900, 'learn-money-children': 900, 'learn-life-events': 900, 'learn-community-property': 900, 'learn-wa-cpa': 900, 'learn-trust-differences': 900, 'learn-beneficiaries': 900}
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
           'November', 'December']
 
@@ -87,6 +88,8 @@ def make_inline(published_slugs):
             return label
         if not re.match(r'^(https?://|mailto:|#|/)', u):
             u = '../' + u   # a page on this site, seen from inside the learn folder
+        if re.match(r'^https?://', u):   # another website: open it in a new tab so the article stays open
+            return '<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(u), label)
         return '<a href="%s">%s</a>' % (esc(u), label)
 
     def inline(s):

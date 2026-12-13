@@ -290,6 +290,8 @@ title: What is probate, and why do people try to avoid it?
 category: Trusts
 date: 2026-10-26
 summary: Probate is the court process for settling an estate. Here is what it involves, why it can be slow and public, and the usual ways around it.
+image: learn-probate
+alt: Illustration of a probate court filing
 ---
 Probate is the court-supervised process of settling someone's estate after they die. The court confirms the will is valid (or applies state law if there is no will), appoints the person who will handle the estate, and oversees paying debts and passing property to the people who receive it.
 
@@ -356,6 +358,8 @@ title: What does a power of attorney let someone do?
 category: Incapacity
 date: 2026-11-09
 summary: A durable power of attorney lets someone you trust handle your money and paperwork. Here is what that can include, and its limits.
+image: learn-poa-powers
+alt: Illustration of a durable power of attorney
 ---
 A durable power of attorney lets you name someone, called your agent, to handle your financial and legal affairs. "Durable" means it keeps working if you become unable to make decisions yourself, which is when it is usually needed most.
 
@@ -424,6 +428,8 @@ title: Leaving money to children under 18
 category: Children
 date: 2026-11-23
 summary: Children can't manage an inheritance on their own. Here are the usual ways to leave money to a minor, and what happens if you don't plan for it.
+image: learn-money-children
+alt: Illustration of a will with a parent and child badge
 ---
 Children under 18 generally can't own or manage significant property in their own name. If you leave money directly to a minor and don't plan for who manages it, a court may need to appoint someone to do so, which can be slow and expensive.
 
@@ -468,6 +474,8 @@ title: Life events and your will or trust
 category: Wills
 date: 2026-12-07
 summary: Estate plans can go out of date. Here are life events that can affect yours.
+image: learn-life-events
+alt: Illustration of a will with a calendar
 ---
 A will or trust reflects your life at the moment you sign it. As your family, property and address change, your documents can fall out of step with what you want.
 
@@ -528,6 +536,8 @@ title: Community property states: what it means for your will or trust
 category: Wills
 date: 2026-11-03
 summary: Nine states treat most property a married couple acquires as owned equally by both. Several others let couples opt in. Here is what community property is, where it applies, and how each state handles property passing to the surviving spouse.
+image: learn-community-property
+alt: Illustration of a will with a half-and-half badge
 ---
 In most states, property belongs to whichever spouse owns it, often shown by whose name is on the title. A few states follow a different system called community property.
 
@@ -586,6 +596,8 @@ title: Washington community property agreements
 category: Wills
 date: 2026-10-27
 summary: Washington lets spouses and registered domestic partners sign an agreement about their community property, including what happens to it when one of them dies. Here is what the law provides.
+image: learn-wa-cpa
+alt: Illustration of a community property agreement
 ---
 Washington is a community property state. In general, property that spouses or registered domestic partners acquire during the marriage or partnership is community property, and property owned before it, or received by gift or inheritance, is separate property.
 
@@ -618,6 +630,8 @@ title: Living trust or will: six differences to know
 category: Trusts
 date: 2026-10-25
 summary: Both say who receives your property. They differ on probate, privacy, incapacity, how an inheritance is paid out, and cost. Here are the facts, side by side.
+image: learn-trust-differences
+alt: Illustration of a living trust with a comparison badge
 ---
 A will and a revocable living trust both say who receives your property. They work differently in several ways. Here are six differences, a side-by-side comparison, and what each one does not do.
 
@@ -713,6 +727,8 @@ title: Beneficiary designations: accounts that pass outside your will
 category: Wills
 date: 2026-11-27
 summary: Life insurance, retirement accounts and some bank accounts go to the people named on the account's own form, not to the people named in a will or trust.
+image: learn-beneficiaries
+alt: Illustration of a beneficiary designation form
 ---
 Some property doesn't follow your will at all. Life insurance, retirement accounts and certain bank and investment accounts pass to whoever is named on the account's beneficiary form. This is called a beneficiary designation, and it generally controls even if your will or trust says something different.
 
@@ -755,34 +771,92 @@ title: How to make a will in Texas
 category: State guides
 date: 2026-12-11
 summary: Texas will rules in plain English: who can make one, how many witnesses you need, when a notary helps, and whether a living trust makes sense.
+image: learn-state-texas
+alt: Tovakin guide to making a will in Texas
 cta: Start your Texas will free | will.html
 ---
-A Texas will doesn't need a lawyer's letterhead to be valid. It needs the right signatures. Here are the rules in plain English.
+A Texas will is valid without a lawyer if it is in writing, signed by you, and signed by two witnesses who are at least 14. Add a notarized self-proving affidavit and your family can skip tracking down those witnesses later.
 
 ## Texas will rules at a glance
 
-- **Who can make one:** Anyone of sound mind who is 18 or older, is or has been married, or is serving in the armed forces
-- **Witnesses:** 2, each at least 14 years old, who sign in front of you
-- **Notary:** Not required. Adding one makes your will "self-proving"
-- **Handwritten will:** Valid without witnesses if it's entirely in your own handwriting
+| Requirement | Texas rule | Law |
+|---|---|---|
+| Who can make a will | Sound mind, and 18 or older, married or once married, or serving in the armed forces | [Estates Code 251.001](https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm) |
+| Form | In writing and signed by you, or by someone signing for you in your presence and at your direction | [251.051](https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm) |
+| Witnesses | Two or more credible witnesses, at least 14, who sign in your presence | [251.051](https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm) |
+| Notary | Not required for a valid will. Needed only for the optional self-proving affidavit | [251.104](https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm) |
+| Handwritten will | Valid without witnesses if written wholly in your handwriting | [251.052](https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm) |
+| Gifts to a witness | Can be void unless another disinterested person backs up the witness's testimony | [254.002](https://statutes.capitol.texas.gov/docviewer/?docName=ES.254.htm) |
 
-## What "self-proving" means
+## Who can make a will, and who can witness it
 
-A self-proving affidavit is a short sworn statement that you and your witnesses sign in front of a notary. It lets the court accept your will later without hunting down your witnesses. Tovakin's Texas will comes with one.
+You can make a Texas will if you are of sound mind and meet one of three conditions when you sign: you are 18 or older, you are or have been married, or you serve in the U.S. armed forces, an auxiliary, or the U.S. Maritime Service.
 
-## Will or living trust in Texas?
+Your witnesses must be at least 14 and must sign the will in their own handwriting while you are present. Texas requires at least two.
 
-A will goes through probate court after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Texas is also a [community property state](learn.html#community-property-states), which matters for married couples.
+**Pick witnesses who get nothing under your will.** If a witness is also a beneficiary, their gift can be void unless another disinterested person confirms their testimony. Even then, a witness who would have inherited without a will keeps only up to that inheritance amount.
 
-## Your pets
+- Good witnesses: adult friends, neighbors, coworkers, bank or office staff
+- Avoid: your spouse, children, anyone else who receives a gift, and your executor if they also inherit
 
-Texas law lets you set up a trust for the care of your animals. Tovakin offers a [Companion Animal Trust](pet-trust.html).
+## Self-proving affidavits and notaries
 
-## Signing it
+A self-proving affidavit lets a Texas court accept your will without calling your witnesses to testify. It is optional, but it saves your family time and cost during probate, especially if your witnesses move or pass away.
 
-Sign in front of both witnesses (and the notary, for the self-proving part). Your download comes with step-by-step [signing instructions](signing.html).
+You and your witnesses sign a sworn affidavit in front of a notary or another officer who can give oaths. The officer adds their seal, and the affidavit is attached to the will. You can do this when you sign the will or any time later while you and both witnesses are living. Tovakin's Texas will includes the affidavit, so you can complete it at the same meeting.
 
-Sources: [Texas Estates Code chapter 251](https://statutes.capitol.texas.gov/Docs/ES/htm/ES.251.htm) (sections 251.001, 251.051, 251.052, 251.104) and Texas Property Code section 112.037.
+**Tip:** Many banks, UPS stores and law offices have a notary on site. Call ahead and ask whether they can also provide two witnesses.
+
+## Handwritten wills in Texas
+
+Texas accepts a will written entirely in your own handwriting without any witnesses. Every word has to be in your handwriting: a typed or fill-in-the-blank form you sign does not count. You can make it self-proved during your life by attaching your own sworn affidavit. Without one, your family will usually need people who know your handwriting to confirm it in court.
+
+## Community property, probate and living trusts
+
+**Community property.** Texas is a [community property state](learn.html#community-property-states). Property earned or bought during a marriage is generally owned half by each spouse, so your will controls only your half of community property plus your separate property.
+
+**Probate with a will.** A will still goes through probate, but Texas offers simpler paths than many states:
+
+| Option | What it does | Needs a will? |
+|---|---|---|
+| Independent administration | Your executor settles the estate with little court supervision. Most Texas wills ask for it | Usually requested in the will |
+| Muniment of title | The court accepts the will as proof of who owns property, with no full administration. Used when there are no debts other than mortgages or liens | Yes |
+| Small estate affidavit | Heirs collect property of $75,000 or less, not counting the homestead and exempt property | No: only for estates without a will |
+
+Source: [Texas State Law Library, informal probate methods](https://guides.sll.texas.gov/probate/informal-methods)
+
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Compare them in [Will or living trust: how they differ](learn.html#will-vs-living-trust).
+
+**Pets.** Texas law allows a trust for the care of an animal that is alive during your lifetime ([Property Code 112.037](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two witnesses who are at least 14 and receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign and date the will while both witnesses watch.
+- Each witness signs in their own handwriting while you are present.
+- Sign the self-proving affidavit with your witnesses in front of the notary.
+- Keep the pages together and store the original where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Texas, plus the self-proving affidavit ready for your notary.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Texas?** No. A notary is needed only for the optional self-proving affidavit, which makes probate easier.
+
+**How many witnesses does a Texas will need?** At least two, each 14 or older, who sign in your presence.
+
+**Is a handwritten will valid in Texas?** Yes, if it is written entirely in your own handwriting and signed. It needs no witnesses.
+
+**Do I need a lawyer to make a will in Texas?** No. Texas law sets signing rules, not a lawyer requirement. Talk to an attorney if your situation is complex.
+
+## Sources
+
+- [Texas Estates Code chapter 251](https://statutes.capitol.texas.gov/docviewer/?docName=ES.251.htm): sections 251.001, 251.051, 251.052, 251.103, 251.104 and 251.107
+- [Texas Estates Code chapter 254](https://statutes.capitol.texas.gov/docviewer/?docName=ES.254.htm): section 254.002, gifts to witnesses
+- [Texas Property Code chapter 112](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm): section 112.037, trusts for animals
+- [Texas State Law Library: informal probate methods](https://guides.sll.texas.gov/probate/informal-methods)
 
 === how-to-make-a-will-in-new-york
 title: How to make a will in New York
@@ -790,6 +864,8 @@ category: State guides
 date: 2026-12-11
 summary: New York will rules in plain English: witnesses, the 30-day rule, when a notary helps, and how New York living trusts are signed.
 cta: Start your New York will free | will.html
+image: learn-state-new-york
+alt: Tovakin guide to making a will in New York
 ---
 New York is a little pickier than most states about how a will is signed. The good news: the rules are short. Here they are in plain English.
 
@@ -827,6 +903,8 @@ category: State guides
 date: 2026-12-11
 summary: Michigan will rules in plain English: witnesses, handwritten wills, when a notary helps, and whether a living trust makes sense.
 cta: Start your Michigan will free | will.html
+image: learn-state-michigan
+alt: Tovakin guide to making a will in Michigan
 ---
 Michigan keeps it pretty simple. Here are the rules for a valid will, in plain English.
 
@@ -861,6 +939,8 @@ category: State guides
 date: 2026-12-11
 summary: Virginia will rules in plain English: two witnesses at the same time, handwritten wills, when a notary helps, and whether a living trust makes sense.
 cta: Start your Virginia will free | will.html
+image: learn-state-virginia
+alt: Tovakin guide to making a will in Virginia
 ---
 Virginia has one rule people trip on: both witnesses have to be there at the same time. Here's the rest, in plain English.
 
@@ -895,6 +975,8 @@ category: State guides
 date: 2026-12-11
 summary: Washington will rules in plain English: two witnesses, no notary required, handwritten wills, community property, and whether a living trust makes sense.
 cta: Start your Washington will free | will.html
+image: learn-state-washington
+alt: Tovakin guide to making a will in Washington
 ---
 Washington's will rules fit on a napkin. Here they are in plain English.
 
@@ -922,4 +1004,495 @@ Washington law lets you set up a trust for the care of your animals. Tovakin off
 Your download comes with step-by-step [signing instructions](signing.html) for Washington.
 
 Sources: [RCW 11.12.020](https://app.leg.wa.gov/rcw/default.aspx?cite=11.12.020), [RCW 11.20.020](https://app.leg.wa.gov/RCW/default.aspx?cite=11.20.020) and [chapter 11.118 RCW](https://app.leg.wa.gov/rcw/default.aspx?cite=11.118).
+
+=== how-to-make-a-will-in-tennessee
+title: How to make a will in Tennessee
+category: State guides
+date: 2026-12-13
+summary: Tennessee will rules in plain English: who can make one, why you tell your witnesses it's your will, when a notary helps, and how small estates work.
+image: learn-state-tennessee
+alt: Tovakin guide to making a will in Tennessee
+cta: Start your Tennessee will free | will.html
+---
+A Tennessee will is valid without a lawyer if you are 18 or older, of sound mind, and you sign it in front of two witnesses who then sign in front of you and each other. Tennessee adds one step many states skip: you must tell your witnesses the document is your will.
+
+## Tennessee will rules at a glance
+
+| Requirement | Tennessee rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind who is 18 or older | [Tenn. Code 32-1-102](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-1/) |
+| Signing | You sign, confirm a signature you already made, or have someone sign for you at your direction and in your presence | [32-1-104](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-1/section-32-1-104) |
+| Telling the witnesses | You must tell the witnesses the document is your will | [32-1-104](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-1/section-32-1-104) |
+| Witnesses | At least two, who sign in your presence and in each other's presence | [32-1-104](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-1/section-32-1-104) |
+| Notary | Not required for a valid will. Used only for the optional witness affidavit | [32-2-110](https://law.justia.com/codes/tennessee/2021/title-32/chapter-2/section-32-2-110/) |
+| Handwritten will | No witnesses needed if your signature and all material provisions are in your handwriting. Two people must later prove the handwriting | [32-1-105](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-1/section-32-1-105) |
+| Gifts to a witness | Will stays valid, but the witness loses any amount above their no-will share unless two disinterested witnesses also signed | [32-1-103](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-1/section-32-1-103) |
+
+## Who can make a will, and who can witness it
+
+You can make a Tennessee will if you are 18 or older and of sound mind. Anyone competent to testify in a Tennessee court can be a witness. Adults are the safe choice, because a court may need them to describe the signing years later.
+
+All three of you need to be together. You tell the witnesses the document is your will, then sign while they watch. Each witness then signs while you and the other witness watch.
+
+**Pick witnesses who get nothing under your will.** Tennessee does not throw out a will because a beneficiary witnessed it, but that witness can lose any amount above what they would have inherited without a will, unless two other disinterested witnesses also signed.
+
+## Self-proving affidavits and notaries
+
+Tennessee lets your witnesses sign a sworn affidavit in front of a notary or another officer who can give oaths. The affidavit states the facts they would otherwise tell the court about the signing, and it is written on the will or attached to it. If no one contests the will, the probate court can accept the affidavit instead of live testimony ([32-2-110](https://law.justia.com/codes/tennessee/2021/title-32/chapter-2/section-32-2-110/)). The easiest time to do this is at the signing itself.
+
+**Tip:** Many banks, UPS stores and law offices have a notary on site. Call ahead and ask whether they can also provide two witnesses.
+
+## Handwritten wills in Tennessee
+
+Tennessee accepts a handwritten will without witnesses at the signing. Your signature and all the will's material provisions must be in your own handwriting. After your death, two people must prove to the court that the handwriting is yours, and if your family can't find two such people, the will can fail.
+
+## Probate, small estates and living trusts
+
+**Small estates.** If the personal property passing through probate is $50,000 or less, Tennessee offers a simpler small estate process, with or without a will ([Tenn. Code 30-4-102](https://law.justia.com/codes/tennessee/title-30/chapter-4/section-30-4-102/)). Real estate, joint property with survivorship and accounts with a named beneficiary don't count toward that limit.
+
+**State death taxes.** Tennessee repealed its inheritance tax for deaths in 2016 and later ([Tennessee Department of Revenue](https://revenue.support.tn.gov/hc/en-us/articles/360057124512-IT-1-Inheritance-Tax-Repealed)).
+
+**Married couples.** Tennessee is not a community property state, but its [Community Property Trust Act](https://law.justia.com/codes/tennessee/title-35/chapter-17/) lets married couples opt in through a special trust. See [community property states](learn.html#community-property-states).
+
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+
+**Keeping your will current.** If you both marry and have a child after you sign, your will is revoked ([Tenn. Code 32-1-201](https://law.justia.com/codes/tennessee/2021/title-32/chapter-1/part-2/section-32-1-201/)). Divorce cancels gifts to a former spouse and their role as executor or guardian unless the will says otherwise ([32-1-202](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-2/section-32-1-202)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the witness affidavit, book a notary for the same meeting.
+- With both witnesses in the room, tell them the document is your will.
+- Sign and date the will while both witnesses watch.
+- Each witness signs while you and the other witness watch.
+- Your witnesses sign the affidavit in front of the notary.
+- Store the original where your executor can find it, or deposit it with the probate court.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Tennessee.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Tennessee?** No. A notary is needed only for the optional witness affidavit.
+
+**How many witnesses does a Tennessee will need?** At least two. They sign in your presence and in each other's presence, after you tell them the document is your will.
+
+**Is a handwritten will valid in Tennessee?** Yes, if your signature and all material provisions are in your own handwriting. Two people must later prove the handwriting in court.
+
+**Can I store my will with the court?** Yes. Tennessee lets you deposit your will with a probate court for safekeeping until your death (Tenn. Code 32-1-112).
+
+## Sources
+
+- [Tennessee Code title 32, chapter 1, part 1](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-1/): sections 32-1-102 to 32-1-112
+- [Tennessee Code 32-2-110](https://law.justia.com/codes/tennessee/2021/title-32/chapter-2/section-32-2-110/): witness affidavit
+- [Tennessee Code 32-1-201](https://law.justia.com/codes/tennessee/2021/title-32/chapter-1/part-2/section-32-1-201/) and [32-1-202](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-2/section-32-1-202): revoking a will
+- [Tennessee Code 30-4-102](https://law.justia.com/codes/tennessee/title-30/chapter-4/section-30-4-102/): small estates
+- [Tennessee Department of Revenue: inheritance tax repealed](https://revenue.support.tn.gov/hc/en-us/articles/360057124512-IT-1-Inheritance-Tax-Repealed)
+
+=== how-to-make-a-will-in-maryland
+title: How to make a will in Maryland
+category: State guides
+date: 2026-12-13
+summary: Maryland will rules in plain English: witness rules, why Maryland uses an attestation clause instead of a notary, and remote witnessing.
+image: learn-state-maryland
+alt: Tovakin guide to making a will in Maryland
+cta: Start your Maryland will free | will.html
+---
+A Maryland will is valid without a lawyer if you are 18 or older, legally competent, and you sign it in front of two credible witnesses who also sign. Maryland does not use a notarized self-proving affidavit. Instead, an attestation clause signed by your witnesses does that job.
+
+## Maryland will rules at a glance
+
+| Requirement | Maryland rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older who is legally competent | [Est. & Trusts 4-102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102) |
+| Signing | You sign, or someone signs for you in your physical presence and at your express direction | [4-102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102) |
+| Witnesses | Two or more credible witnesses who sign in your presence | [4-102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102) |
+| Notary | Not required. Maryland has no notarized self-proving affidavit | [5-303](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=5-303) |
+| Proving the signing | An attestation clause signed by the witnesses lets the register of wills presume the will was properly signed | [5-303](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=5-303) |
+| Handwritten will | Valid without witnesses only for members of the armed services who sign outside the U.S. | [4-103](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103) |
+| Remote witnessing | Allowed through a certified will process with strict steps | [4-102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102) |
+
+## Who can make a will, and who can witness it
+
+You can make a Maryland will if you are 18 or older and legally competent. You sign it yourself, or someone signs for you while you are physically present and at your express direction.
+
+At least two credible witnesses must sign the will in your presence. **Pick witnesses who get nothing under your will.** Maryland's signing statute does not list a separate beneficiary rule, but witnesses who receive nothing make the will harder to challenge.
+
+## Attestation clauses instead of self-proving affidavits
+
+Many states let you add a notarized self-proving affidavit. Maryland does not have one, and a notary is not needed to sign a Maryland will.
+
+Maryland gets the same result another way. If your will looks properly signed and includes an **attestation clause**, a short statement your witnesses sign confirming how the will was signed, the register of wills presumes it was signed correctly ([Est. & Trusts 5-303](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=5-303)). Your family usually does not need to find the witnesses. Without a clause, the register can rely on a sworn statement from someone who saw the signing.
+
+**Tip:** Make sure both witnesses sign directly under the attestation clause on the same day you sign.
+
+## Handwritten and remote wills
+
+**Handwritten wills.** Maryland accepts an unwitnessed handwritten will only from a member of the U.S. armed services who signs it outside the United States. It becomes void one year after discharge, unless the person dies first or lacks capacity then ([4-103](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103)). Everyone else needs two witnesses.
+
+**Remote witnessing.** Maryland allows witnesses to join by video if the will follows its certified will process, with either a supervising attorney or a notary-acknowledged certification by the will-maker ([4-102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102)). Most people sign in person.
+
+## Probate, small estates and taxes
+
+**Small estates.** If the property subject to probate in Maryland is worth $50,000 or less, the estate can use a simpler small estate process. The limit is $100,000 when the surviving spouse is the only heir or beneficiary ([5-601](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=5-601)).
+
+**Inheritance tax.** Maryland charges a 10% inheritance tax on property left to people outside the close family, such as nieces, nephews, cousins and friends. Spouses, children, grandchildren, parents, siblings and stepchildren are exempt ([Maryland Register of Wills](https://registers.maryland.gov/main/taxes.html)). Maryland also has a separate estate tax for larger estates.
+
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+
+**Keeping your will current.** If you marry and then have, adopt or legitimate a child after signing, Maryland law revokes the will. Divorce or annulment revokes the parts that benefit your former spouse ([4-105](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-105)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- Sign and date the will while both witnesses watch.
+- Each witness signs in your presence, directly under the attestation clause.
+- Keep the pages together and store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Maryland.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Maryland?** No. An attestation clause signed by your witnesses lets the register of wills presume the will was properly signed.
+
+**How many witnesses does a Maryland will need?** At least two credible witnesses, who sign in your presence.
+
+**Is a handwritten will valid in Maryland?** Only for members of the U.S. armed services who sign it outside the United States, and it expires one year after discharge.
+
+**Can my witnesses join by video?** Yes, through Maryland's certified will process. Signing in person is simpler.
+
+## Sources
+
+- [Maryland Estates and Trusts 4-102](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-102): who may make a will and how it is signed
+- [Maryland Estates and Trusts 4-103](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-103): handwritten wills by members of the armed services
+- [Maryland Estates and Trusts 4-105](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-105): revoking a will
+- [Maryland Estates and Trusts 5-303](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=5-303): presumption of proper signing
+- [Maryland Estates and Trusts 5-601](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=5-601): small estates
+- [Maryland Register of Wills: inheritance tax](https://registers.maryland.gov/main/taxes.html)
+
+=== how-to-make-a-will-in-massachusetts
+title: How to make a will in Massachusetts
+category: State guides
+date: 2026-12-13
+summary: Massachusetts will rules in plain English: witnesses, the optional self-proving affidavit, personal property lists, and the state estate tax.
+image: learn-state-massachusetts
+alt: Tovakin guide to making a will in Massachusetts
+cta: Start your Massachusetts will free | will.html
+---
+A Massachusetts will is valid without a lawyer if you are 18 or older, of sound mind, and two witnesses each see you sign or acknowledge the will and then sign it. Adding a notarized self-proving affidavit lets a court accept the will without your witnesses.
+
+## Massachusetts will rules at a glance
+
+| Requirement | Massachusetts rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older who is of sound mind | [M.G.L. c.190B 2-501](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-501) |
+| Signing | You sign, or someone signs your name in your conscious presence and at your direction | [2-502](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502) |
+| Witnesses | At least two, each of whom saw you sign or saw you acknowledge your signature or the will | [2-502](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502) |
+| Notary | Not required for a valid will. Used only for the optional self-proving affidavit | [2-504](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-504) |
+| Handwritten will | No special rule. A handwritten will needs two witnesses like any other | [2-502](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502) |
+| Gifts to a witness | Void unless two other witnesses who receive nothing also signed, or the witness shows no fraud or undue influence | [2-505](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-505) |
+
+## Who can make a will, and who can witness it
+
+You can make a Massachusetts will if you are 18 or older and of sound mind. You sign it yourself, or someone signs your name in your conscious presence and at your direction.
+
+At least two witnesses must each either watch you sign, or hear you acknowledge your signature or the will. They do not have to sign in front of each other. Each one then signs the will as a witness.
+
+**Pick witnesses who get nothing under your will.** A beneficiary can witness and the will stays valid, but a gift to that witness or their spouse is void unless two other witnesses who receive nothing also signed, or the witness proves the gift was not the result of fraud or undue influence ([2-505](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-505)).
+
+## Self-proving affidavits and notaries
+
+A self-proving affidavit lets a Massachusetts court admit your will without testimony from your witnesses. It is optional.
+
+At the signing, you acknowledge the will and each witness signs a sworn affidavit in front of a notary or another officer who can give oaths. The officer signs a certificate under official seal. You can also make an already-signed will self-proved later by attaching the same affidavit ([2-504](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-504)). The affidavit matters most if someone starts a formal court case over the estate.
+
+**Tip:** Many banks, UPS stores and law offices have a notary on site. Ask whether they can also provide two witnesses so everything happens in one visit.
+
+## Handwritten wills and personal property lists
+
+Massachusetts has no special rule for unwitnessed handwritten wills. A handwritten will must be signed and witnessed by two people, just like a typed one.
+
+Your will can point to a **separate signed list** that says who gets tangible personal property, such as jewelry, furniture or keepsakes. The list cannot cover money. You can write or change it before or after you sign the will, as long as you sign it and describe the items and people clearly ([2-513](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-513)).
+
+## Probate, small estates and estate tax
+
+**Small estates.** If the estate is only personal property worth $25,000 or less, not counting one car, a family member can use voluntary administration once 30 days have passed since the death. It works with or without a will ([Massachusetts Probate and Family Court](https://www.mass.gov/info-details/mupc-estate-administration-procedural-guide-voluntary-administration)).
+
+**Estate tax.** Massachusetts has its own estate tax. For deaths in 2023 and later, an estate must file if the gross estate plus certain lifetime gifts is more than $2,000,000 ([Massachusetts Department of Revenue](https://www.mass.gov/info-details/massachusetts-estate-tax-guide)).
+
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+
+**Keeping your will current.** Divorce or annulment cancels gifts to your former spouse and their relatives, and removes them as executor or guardian, unless your will says otherwise ([2-804](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-804)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign in front of your witnesses, or tell each of them the signature and the will are yours.
+- Each witness signs the will as a witness.
+- You acknowledge the will and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Massachusetts.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Massachusetts?** No. A notary is needed only for the optional self-proving affidavit.
+
+**How many witnesses does a Massachusetts will need?** At least two. Each must see you sign or hear you acknowledge your signature or the will.
+
+**Is a handwritten will valid in Massachusetts?** Only if two people witness it like any other will.
+
+**Can I leave personal items with a separate list?** Yes. Your will can refer to a signed list of tangible personal property. The list cannot cover money.
+
+## Sources
+
+- [M.G.L. c.190B 2-501](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-501): who may make a will
+- [M.G.L. c.190B 2-502](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-502): signing and witnesses
+- [M.G.L. c.190B 2-504](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-504): self-proved wills
+- [M.G.L. c.190B 2-505](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-505): who may witness
+- [M.G.L. c.190B 2-513](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-513): separate list of personal property
+- [M.G.L. c.190B 2-804](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-804): effect of divorce
+- [Massachusetts Probate and Family Court: voluntary administration](https://www.mass.gov/info-details/mupc-estate-administration-procedural-guide-voluntary-administration)
+- [Massachusetts Department of Revenue: estate tax guide](https://www.mass.gov/info-details/massachusetts-estate-tax-guide)
+
+=== how-to-make-a-will-in-indiana
+title: How to make a will in Indiana
+category: State guides
+date: 2026-12-13
+summary: Indiana will rules in plain English: telling your witnesses, the self-proving clause that needs no notary, and small estate affidavits.
+image: learn-state-indiana
+alt: Tovakin guide to making a will in Indiana
+cta: Start your Indiana will free | will.html
+---
+An Indiana will is valid without a lawyer if you are 18 or older and of sound mind, you tell two witnesses the document is your will, and you all sign in front of each other. Indiana's self-proving clause is signed under penalty of perjury, and the statute does not require a notary for it.
+
+## Indiana will rules at a glance
+
+| Requirement | Indiana rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind who is 18 or older, or younger if serving in the armed forces or merchant marine | [Ind. Code 29-1-5-1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-1/) |
+| Telling the witnesses | You must signify to the witnesses that the document is your will | [29-1-5-3](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3/) |
+| Signing | You sign, acknowledge a signature you already made, or have someone sign for you in your presence | [29-1-5-3](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3/) |
+| Witnesses | At least two, who sign in your presence and in each other's presence | [29-1-5-3](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3/) |
+| Self-proving clause | Optional. You and your witnesses sign it under penalty of perjury | [29-1-5-3.1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3-1/) |
+| Handwritten will | No special rule. It needs two witnesses like any other will | [29-1-5-3](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3/) |
+| Gifts to a witness | Can be void for that witness, who still keeps up to their no-will share | [29-1-5-2](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-2/) |
+
+## Who can make a will, and who can witness it
+
+You can make an Indiana will if you are of sound mind and 18 or older. Members of the armed forces or the merchant marine can make one at a younger age.
+
+All three of you need to be together. You tell the two witnesses the document is your will, then sign it, or confirm a signature you already made, while they are present. The witnesses then sign in front of you and each other.
+
+**Pick witnesses who get nothing under your will.** If a witness inherits under the will and their testimony is needed to prove it, the gift to them can be void. They keep only up to what they would have received without a will. Being named executor or trustee does not count as inheriting ([29-1-5-2](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-2/)).
+
+## The self-proving clause
+
+Indiana lets you add a **self-proving clause** so the will is treated as properly signed without anyone having to testify about the signing.
+
+You and at least two witnesses sign the clause, confirming the facts of the signing. The statements are made under penalty of perjury, and Indiana's statute does not call for a notary ([29-1-5-3.1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3-1/)). If you sign the clause at the same time as the will, no other signatures are needed. A will with only a regular attestation clause can be made self-proving later by attaching a self-proving clause signed by you and your witnesses.
+
+**Tip:** Sign the self-proving clause at the same sitting as the will, while everyone is in one room.
+
+## Handwritten wills in Indiana
+
+Indiana has no special rule for unwitnessed handwritten wills. Every will other than a narrow oral-will exception must be in writing and signed by you and two witnesses. A handwritten will follows the same signing steps as a typed one.
+
+## Probate and small estates
+
+**Small estates.** For deaths after June 30, 2022, heirs can collect property with a small estate affidavit if the probate estate, minus liens and reasonable funeral costs, is $100,000 or less. They must wait 45 days after the death, or 5 days for a vehicle or watercraft title ([29-1-8-1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-8/section-29-1-8-1)).
+
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- With both witnesses in the room, tell them the document is your will.
+- Sign the will while both witnesses watch.
+- Each witness signs while you and the other witness watch.
+- You and your witnesses sign the self-proving clause at the same sitting.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Indiana.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Indiana?** No. Indiana's self-proving clause is signed by you and your witnesses under penalty of perjury, and the statute does not require a notary.
+
+**How many witnesses does an Indiana will need?** At least two. They sign in your presence and in each other's presence, after you tell them the document is your will.
+
+**Is a handwritten will valid in Indiana?** Only if it is signed by you and two witnesses like any other will.
+
+## Sources
+
+- [Indiana Code 29-1-5-1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-1/): who may make a will
+- [Indiana Code 29-1-5-2](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-2/): writing and witnesses
+- [Indiana Code 29-1-5-3](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3/): signing requirements
+- [Indiana Code 29-1-5-3.1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-5/section-29-1-5-3-1/): self-proving clause
+- [Indiana Code 29-1-8-1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-8/section-29-1-8-1): small estate affidavit
+
+=== how-to-make-a-will-in-wisconsin
+title: How to make a will in Wisconsin
+category: State guides
+date: 2026-12-13
+summary: Wisconsin will rules in plain English: witnesses, the optional notarized affidavit, marital property, and small estates.
+image: learn-state-wisconsin
+alt: Tovakin guide to making a will in Wisconsin
+cta: Start your Wisconsin will free | will.html
+---
+A Wisconsin will is valid without a lawyer if you are 18 or older, of sound mind, and two witnesses each see you sign or acknowledge the will and then sign it. An optional notarized affidavit lets an uncontested will be admitted to probate without witness testimony.
+
+## Wisconsin will rules at a glance
+
+| Requirement | Wisconsin rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind who is 18 or older | [Wis. Stat. 853.01](https://docs.legis.wisconsin.gov/statutes/statutes/853/01) |
+| Signing | You sign, or someone signs for you in your conscious presence at your direction | [853.03](https://docs.legis.wisconsin.gov/statutes/statutes/853/03) |
+| Witnesses | At least two, each of whom saw you sign or acknowledge the will, signing within a reasonable time | [853.03](https://docs.legis.wisconsin.gov/statutes/statutes/853/03) |
+| Notary | Not required. Used only for the optional affidavit | [853.04](https://docs.legis.wisconsin.gov/statutes/statutes/853/04) |
+| Handwritten will | No special rule. It needs two witnesses like any other will | [853.03](https://docs.legis.wisconsin.gov/statutes/statutes/853/03) |
+| Gifts to a witness | Limited to their no-will share unless two disinterested witnesses also signed | [853.07](https://docs.legis.wisconsin.gov/statutes/statutes/853/07) |
+
+## Who can make a will, and who can witness it
+
+You can make a Wisconsin will if you are of sound mind and 18 or older.
+
+At least two witnesses must each see you sign, or see you acknowledge your signature or the will. Each witness signs within a reasonable time afterward, and the two do not have to be there at the same moment.
+
+**Pick witnesses who get nothing under your will.** A beneficiary can witness and the will stays valid, but their gift is cut down to what they would have received without a will, unless two other disinterested witnesses also signed or there is enough evidence you intended the full gift ([853.07](https://docs.legis.wisconsin.gov/statutes/statutes/853/07)).
+
+## The optional self-proving affidavit
+
+Wisconsin offers an optional affidavit that works like a self-proving affidavit in other states. You and your witnesses swear to the facts of the signing in front of a notary or another officer who can give oaths. You state that you signed willingly, are 18 or older, and are of sound mind, and your witnesses confirm what they saw ([853.04](https://docs.legis.wisconsin.gov/statutes/statutes/853/04)).
+
+You can do this at the signing or any time afterward by attaching the affidavit to the will. In an uncontested probate, a will with this affidavit, or with a proper attestation clause, can be admitted without any witness testimony ([856.15](https://docs.legis.wisconsin.gov/statutes/statutes/856/15)).
+
+**Tip:** Doing the affidavit at the signing is easiest. Many banks and UPS stores have a notary on site.
+
+## Handwritten and remote wills
+
+**Handwritten wills.** Wisconsin has no special rule for unwitnessed handwritten wills. A handwritten will needs two witnesses like any other.
+
+**Remote witnessing.** Wisconsin allows witnessing by live video only under a detailed process supervised by a Wisconsin-licensed attorney, with everyone physically in Wisconsin ([853.03](https://docs.legis.wisconsin.gov/statutes/statutes/853/03)). Most people sign in person.
+
+## Marital property, probate and small estates
+
+**Marital property.** Wisconsin is a marital property state, its version of [community property](learn.html#community-property-states). Property acquired during the marriage generally belongs half to each spouse, so your will controls only your half.
+
+**Small estates.** If the property subject to probate in Wisconsin is worth $50,000 or less, heirs and certain others can collect it with a transfer by affidavit instead of a full probate ([867.03](https://docs.legis.wisconsin.gov/statutes/statutes/867/03)).
+
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+
+**Keeping your will current.** Divorce or annulment revokes gifts to your former spouse and their relatives, and removes them as executor or trustee, unless your will or a court order says otherwise ([854.15](https://docs.legis.wisconsin.gov/statutes/statutes/854/15)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the optional affidavit, book a notary for the same meeting.
+- Sign in front of your witnesses, or tell each of them the signature and the will are yours.
+- Each witness signs the will soon afterward.
+- You and your witnesses sign the affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Wisconsin.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Wisconsin?** No. A notary is needed only for the optional affidavit, which lets an uncontested will be admitted without witness testimony.
+
+**How many witnesses does a Wisconsin will need?** At least two. Each must see you sign or acknowledge the will and sign within a reasonable time.
+
+**Does marital property affect my will?** Yes. Property acquired during the marriage generally belongs half to each spouse, so your will controls only your half.
+
+## Sources
+
+- [Wisconsin Statutes 853.01](https://docs.legis.wisconsin.gov/statutes/statutes/853/01): who may make a will
+- [Wisconsin Statutes 853.03](https://docs.legis.wisconsin.gov/statutes/statutes/853/03): signing and witnesses
+- [Wisconsin Statutes 853.04](https://docs.legis.wisconsin.gov/statutes/statutes/853/04): optional affidavit
+- [Wisconsin Statutes 853.07](https://docs.legis.wisconsin.gov/statutes/statutes/853/07): witnesses
+- [Wisconsin Statutes 854.15](https://docs.legis.wisconsin.gov/statutes/statutes/854/15): effect of divorce
+- [Wisconsin Statutes 856.15](https://docs.legis.wisconsin.gov/statutes/statutes/856/15): proving an uncontested will
+- [Wisconsin Statutes 867.03](https://docs.legis.wisconsin.gov/statutes/statutes/867/03): transfer by affidavit
+
+=== how-to-make-a-will-in-south-carolina
+title: How to make a will in South Carolina
+category: State guides
+date: 2026-12-13
+summary: South Carolina will rules in plain English: witnesses, the optional self-proving affidavit, personal property lists, and small estates.
+image: learn-state-south-carolina
+alt: Tovakin guide to making a will in South Carolina
+cta: Start your South Carolina will free | will.html
+---
+A South Carolina will is valid without a lawyer if you are an adult of sound mind and two witnesses each see you sign or acknowledge the will and then sign it. An optional notarized self-proving affidavit makes probate easier.
+
+## South Carolina will rules at a glance
+
+| Requirement | South Carolina rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind who is not a minor | [S.C. Code 62-2-501](https://www.scstatehouse.gov/code/t62c002.php) |
+| Signing | You sign, or someone signs your name in your presence and at your direction | [62-2-502](https://www.scstatehouse.gov/code/t62c002.php) |
+| Witnesses | At least two, each of whom saw you sign or acknowledge your signature or the will | [62-2-502](https://www.scstatehouse.gov/code/t62c002.php) |
+| Notary | Not required for a valid will. Used only for the optional self-proving affidavit | [62-2-503](https://www.scstatehouse.gov/code/t62c002.php) |
+| Handwritten will | No special rule. It needs two witnesses like any other will | [62-2-502](https://www.scstatehouse.gov/code/t62c002.php) |
+| Gifts to a witness | Valid if two other disinterested witnesses signed. Otherwise cut back to what the witness would get if the will failed | [62-2-504](https://www.scstatehouse.gov/code/t62c002.php) |
+
+## Who can make a will, and who can witness it
+
+You can make a South Carolina will if you are of sound mind and not a minor. The state's self-proving forms describe the will-maker as 18 or older, or married or emancipated if younger.
+
+At least two witnesses must each see you sign, or see you acknowledge your signature or the will, and then sign it themselves.
+
+**Pick witnesses who get nothing under your will.** A beneficiary can still witness. Their gift stands if two other disinterested witnesses also signed. If not, the gift is cut back to what they would have received if the will failed ([62-2-504](https://www.scstatehouse.gov/code/t62c002.php)).
+
+## Self-proving affidavits and notaries
+
+A self-proving affidavit makes it easier to probate your will in South Carolina. It is optional.
+
+You acknowledge the will and at least one witness signs a sworn affidavit, all in front of a notary or another officer who can give oaths. The officer signs a certificate under official seal, and South Carolina's code includes the forms to use ([62-2-503](https://www.scstatehouse.gov/code/t62c002.php)). You can do this at the signing or later by attaching the affidavit to the will. If one of your witnesses is a notary, that witness can notarize the other witness's signature.
+
+**Tip:** Do the affidavit at the signing, while you and your witnesses are together.
+
+## Handwritten wills and personal property lists
+
+South Carolina has no special rule for unwitnessed handwritten wills. A handwritten will needs two witnesses like any other.
+
+Your will can refer to a separate handwritten or signed list that says who gets certain tangible personal property, such as jewelry or furniture. The list cannot cover money or business property ([62-2-512](https://www.scstatehouse.gov/code/t62c002.php)).
+
+## Probate and small estates
+
+**Small estates.** If the entire probate estate, minus liens, is $45,000 or less, a successor can collect personal property by affidavit once 30 days have passed since the death. The limit was raised from $25,000 in 2025, and the process works with or without a will ([62-3-1201](https://www.scstatehouse.gov/code/t62c003.php)).
+
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+
+**Keeping your will current.** Divorce or annulment revokes gifts to your former spouse and removes them as executor or trustee, unless your will or a court order says otherwise ([62-2-507](https://www.scstatehouse.gov/code/t62c002.php)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign in front of your witnesses, or tell each of them the signature and the will are yours.
+- Each witness signs the will.
+- You acknowledge the will and at least one witness signs the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for South Carolina.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in South Carolina?** No. A notary is needed only for the optional self-proving affidavit.
+
+**How many witnesses does a South Carolina will need?** At least two. Each must see you sign or acknowledge your signature or the will.
+
+**Can I leave personal items with a separate list?** Yes. Your will can refer to a handwritten or signed list of tangible personal property, but not money or business property.
+
+## Sources
+
+- [South Carolina Code title 62, chapter 2](https://www.scstatehouse.gov/code/t62c002.php): wills, sections 62-2-501 to 62-2-512
+- [South Carolina Code title 62, chapter 3](https://www.scstatehouse.gov/code/t62c003.php): small estates, section 62-3-1201
 `;
