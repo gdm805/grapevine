@@ -2848,4 +2848,363 @@ Your download comes with step-by-step [signing instructions](signing.html) for N
 
 - [N.D.C.C. chapter 30.1-08](https://ndlegis.gov/cencode/t30-1c08.pdf): wills, sections 30.1-08-01 (who may make a will), 30.1-08-02 (signing, witnesses, notary and handwritten wills), 30.1-08-04 (self-proved wills), 30.1-08-05 (who may witness)
 - [N.D.C.C. chapter 30.1-23](https://ndlegis.gov/cencode/t30-1c23.pdf): small estates, section 30.1-23-01
+
+=== how-to-make-a-will-in-alaska
+title: How to make a will in Alaska
+category: State guides
+date: 2026-12-13
+summary: Alaska will rules in plain English: two witnesses, handwritten wills, self-proved wills and whether a living trust makes sense.
+image: learn-state-alaska
+alt: Tovakin guide to making a will in Alaska
+cta: Start your Alaska will free | will.html
+---
+An Alaska will is valid without a lawyer if you are 18 or older and of sound mind, you sign it, and two witnesses sign within a reasonable time after seeing you sign or acknowledge it. Alaska also accepts handwritten wills.
+
+## Alaska will rules at a glance
+
+| Requirement | Alaska rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound mind | [AS 13.12.501](https://www.akleg.gov/basis/statutes.asp#13.12.501) |
+| Signing | You sign, or someone signs in your conscious presence at your direction | [AS 13.12.502](https://www.akleg.gov/basis/statutes.asp#13.12.502) |
+| Witnesses | At least two, who each sign within a reasonable time after seeing you sign or acknowledge the will | [AS 13.12.502](https://www.akleg.gov/basis/statutes.asp#13.12.502) |
+| Notary | Not required. Used only to make the will self-proved | [AS 13.12.504](https://www.akleg.gov/basis/statutes.asp#13.12.504) |
+| Handwritten will | Valid without witnesses if the signature and main provisions are in your handwriting | [AS 13.12.502](https://www.akleg.gov/basis/statutes.asp#13.12.502) |
+| Gifts to a witness | An interested witness does not make the will or any provision invalid | [AS 13.12.505](https://www.akleg.gov/basis/statutes.asp#13.12.505) |
+
+## Who can make a will, and who can witness it
+
+You can make an Alaska will if you are 18 or older and of sound mind.
+
+Sign the will, or have someone sign for you in your conscious presence and at your direction. At least two witnesses must each see you sign, or hear you acknowledge your signature or the will, and then sign within a reasonable time. Anyone generally competent to be a witness can serve.
+
+**Pick witnesses who get nothing under your will.** Alaska does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can give oaths, who adds a certificate under seal. You can do this at the signing or any time later ([AS 13.12.504](https://www.akleg.gov/basis/statutes.asp#13.12.504)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Alaska
+
+Alaska accepts a holographic will, witnessed or not, if your signature and the will's main provisions are in your own handwriting ([AS 13.12.502](https://www.akleg.gov/basis/statutes.asp#13.12.502)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Will or living trust in Alaska?
+
+A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Alaska.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Alaska?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does an Alaska will need?** At least two.
+
+**Is a handwritten will valid in Alaska?** Yes, if your signature and the main provisions are in your own handwriting.
+
+## Sources
+
+- [AS 13.12.501](https://www.akleg.gov/basis/statutes.asp#13.12.501): who may make a will
+- [AS 13.12.502](https://www.akleg.gov/basis/statutes.asp#13.12.502): signing, witnesses and handwritten wills
+- [AS 13.12.504](https://www.akleg.gov/basis/statutes.asp#13.12.504): self-proved wills
+- [AS 13.12.505](https://www.akleg.gov/basis/statutes.asp#13.12.505): who may witness
+
+=== how-to-make-a-will-in-south-dakota
+title: How to make a will in South Dakota
+category: State guides
+date: 2026-12-13
+summary: South Dakota will rules in plain English: two witnesses, handwritten wills, self-proved wills and small estate affidavits.
+image: learn-state-south-dakota
+alt: Tovakin guide to making a will in South Dakota
+cta: Start your South Dakota will free | will.html
+---
+A South Dakota will is valid without a lawyer if you are 18 or older and of sound mind, you sign it, and two witnesses see you sign or acknowledge it and sign in your presence. South Dakota also accepts handwritten wills.
+
+## South Dakota will rules at a glance
+
+| Requirement | South Dakota rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound mind | [SDCL 29A-2-501](https://sdlegislature.gov/Statutes/29A-2-501) |
+| Signing | You sign, or someone signs your name in your conscious presence at your direction | [29A-2-502](https://sdlegislature.gov/Statutes/29A-2-502) |
+| Witnesses | Two or more, who saw you sign or acknowledge your signature, and sign in your presence | [29A-2-502](https://sdlegislature.gov/Statutes/29A-2-502) |
+| Notary | Not required. Used only to make the will self-proved | [29A-2-504](https://sdlegislature.gov/Statutes/29A-2-504) |
+| Handwritten will | Valid without witnesses if the signature and main provisions are in your handwriting | [29A-2-502](https://sdlegislature.gov/Statutes/29A-2-502) |
+| Gifts to a witness | An interested witness does not make the will or any provision invalid | [29A-2-505](https://sdlegislature.gov/Statutes/29A-2-505) |
+
+## Who can make a will, and who can witness it
+
+You can make a South Dakota will if you are 18 or older and of sound mind.
+
+Sign the will, or have someone sign your name in your conscious presence and at your direction. Two or more witnesses must see you sign or hear you acknowledge your signature, and they sign in your presence. Anyone generally competent to be a witness can serve.
+
+**Pick witnesses who get nothing under your will.** South Dakota does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can give oaths, who adds a certificate under seal. You can do this at the signing or any time later ([29A-2-504](https://sdlegislature.gov/Statutes/29A-2-504)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in South Dakota
+
+South Dakota accepts a holographic will, witnessed or not, if your signature and the will's main provisions are in your own handwriting ([29A-2-502](https://sdlegislature.gov/Statutes/29A-2-502)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate and small estates
+
+**Small estates.** If the estate is worth $100,000 or less after liens, a successor can collect property with an affidavit once 30 days have passed since the death ([29A-3-1201](https://sdlegislature.gov/Statutes/29A-3-1201)).
+
+**Will or living trust in South Dakota?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs while you are present.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for South Dakota.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in South Dakota?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a South Dakota will need?** Two or more, who sign in your presence.
+
+**Is a handwritten will valid in South Dakota?** Yes, if your signature and the main provisions are in your own handwriting.
+
+## Sources
+
+- [SDCL 29A-2-501](https://sdlegislature.gov/Statutes/29A-2-501): who may make a will
+- [SDCL 29A-2-502](https://sdlegislature.gov/Statutes/29A-2-502): signing, witnesses and handwritten wills
+- [SDCL 29A-2-504](https://sdlegislature.gov/Statutes/29A-2-504): self-proved wills
+- [SDCL 29A-2-505](https://sdlegislature.gov/Statutes/29A-2-505): who may witness
+- [SDCL 29A-3-1201](https://sdlegislature.gov/Statutes/29A-3-1201): small estates
+
+=== how-to-make-a-will-in-vermont
+title: How to make a will in Vermont
+category: State guides
+date: 2026-12-13
+summary: Vermont will rules in plain English: witnesses who sign in front of each other, no handwritten-will exception, self-proved wills, small estates and Vermont's estate tax.
+image: learn-state-vermont
+alt: Tovakin guide to making a will in Vermont
+cta: Start your Vermont will free | will.html
+---
+A Vermont will is valid without a lawyer if you are 18 or older (or emancipated by a court) and of sound mind, and you sign it in front of two witnesses who then sign in front of you and each other. Vermont does not accept unwitnessed handwritten wills, and it has its own estate tax.
+
+## Vermont will rules at a glance
+
+| Requirement | Vermont rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older, or emancipated by court order, of sound mind | [14 V.S.A. 1](https://legislature.vermont.gov/statutes/section/14/001/00001) |
+| Signing | You sign, or someone signs your name in your presence at your express direction, in front of the witnesses | [14 V.S.A. 5](https://legislature.vermont.gov/statutes/section/14/001/00005) |
+| Witnesses | Two or more credible witnesses, who sign in your presence and each other's | [14 V.S.A. 5](https://legislature.vermont.gov/statutes/section/14/001/00005) |
+| Notary | Not required. Used only to make the will self-proved | [14 V.S.A. 108](https://legislature.vermont.gov/statutes/section/14/003/00108) |
+| Handwritten will | No special rule. It needs two witnesses | [14 V.S.A. 5](https://legislature.vermont.gov/statutes/section/14/001/00005) |
+| Gifts to a witness | Voidable if the witness or their spouse inherits, unless two other competent witnesses signed | [14 V.S.A. 10](https://legislature.vermont.gov/statutes/section/14/001/00010) |
+
+## Who can make a will, and who can witness it
+
+You can make a Vermont will if you are 18 or older, or emancipated by court order, and of sound mind.
+
+Vermont wants all three of you together. Sign the will in front of at least two credible witnesses, or have someone sign your name in your presence and at your express direction. The witnesses then sign in your presence and in each other's presence ([14 V.S.A. 5](https://legislature.vermont.gov/statutes/section/14/001/00005)).
+
+**Pick witnesses who get nothing under your will.** If a witness or a witness's spouse receives a gift under the will, the gift can be voided unless two other competent witnesses also signed ([14 V.S.A. 10](https://legislature.vermont.gov/statutes/section/14/001/00010)).
+
+## What "self-proved" means
+
+A self-proved will skips the need for witness testimony about the signing. You and your witnesses swear in front of a notary or another official who can give oaths that you signed the will freely in front of both witnesses, that they signed in front of you and each other, and that you appeared to be an adult of sound mind and under no pressure ([14 V.S.A. 108](https://legislature.vermont.gov/statutes/section/14/003/00108)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Vermont
+
+Vermont has no special rule for unwitnessed handwritten wills. A handwritten will needs two witnesses and the same signing steps as a typed one.
+
+## Probate, small estates and estate tax
+
+**Small estates.** An estate made up entirely of personal property worth $45,000 or less can use a simplified probate court process ([14 V.S.A. 1901](https://legislature.vermont.gov/statutes/section/14/081/01901)).
+
+**Estate tax.** Vermont has its own estate tax. For deaths from 2021 on, an estate must file if it is worth more than $5,000,000 ([Vermont Department of Taxes](https://tax.vermont.gov/individuals/estate-tax)).
+
+**Will or living trust in Vermont?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will, and whose spouses receive nothing either.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will while both witnesses watch.
+- Each witness signs while you and the other witness watch.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Vermont.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Vermont?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Vermont will need?** Two or more, who sign in front of you and each other.
+
+**Is a handwritten will valid in Vermont?** Only if two people witness it like any other will.
+
+**Does Vermont have an estate tax?** Yes. Estates worth more than $5,000,000 must file.
+
+## Sources
+
+- [14 V.S.A. 1](https://legislature.vermont.gov/statutes/section/14/001/00001): who may make a will
+- [14 V.S.A. 5](https://legislature.vermont.gov/statutes/section/14/001/00005): signing and witnesses
+- [14 V.S.A. 10](https://legislature.vermont.gov/statutes/section/14/001/00010): witnesses who are beneficiaries
+- [14 V.S.A. 108](https://legislature.vermont.gov/statutes/section/14/003/00108): self-proved wills
+- [14 V.S.A. 1901](https://legislature.vermont.gov/statutes/section/14/081/01901): small estates
+- [Vermont Department of Taxes: estate tax](https://tax.vermont.gov/individuals/estate-tax)
+
+=== how-to-make-a-will-in-wyoming
+title: How to make a will in Wyoming
+category: State guides
+date: 2026-12-13
+summary: Wyoming will rules in plain English: two witnesses in person or by video, handwritten wills, self-proved wills and Wyoming's large small-estate limit.
+image: learn-state-wyoming
+alt: Tovakin guide to making a will in Wyoming
+cta: Start your Wyoming will free | will.html
+---
+A Wyoming will is valid without a lawyer if you are an adult of sound mind, you sign it, and two competent witnesses witness it, in person or by live video. Wyoming also accepts a will written entirely in your own hand, and its small estate process covers estates up to $400,000.
+
+## Wyoming will rules at a glance
+
+| Requirement | Wyoming rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of legal age and sound mind | [W.S. 2-6-101](https://wyoleg.gov/statutes/compress/title02.pdf) |
+| Signing | You sign, or someone signs in your presence at your express direction | [W.S. 2-6-112](https://wyoleg.gov/statutes/compress/title02.pdf) |
+| Witnesses | Two competent witnesses, in person or by real-time audio-video | [W.S. 2-6-112](https://wyoleg.gov/statutes/compress/title02.pdf) |
+| Notary | Not required. Used only to make the will self-proved | [W.S. 2-6-114](https://wyoleg.gov/statutes/compress/title02.pdf) |
+| Handwritten will | Valid without witnesses if entirely in your handwriting and signed by you | [W.S. 2-6-113](https://wyoleg.gov/statutes/compress/title02.pdf) |
+| Gifts to a witness | A witness cannot benefit unless two disinterested witnesses signed. They keep up to their no-will share | [W.S. 2-6-112](https://wyoleg.gov/statutes/compress/title02.pdf) |
+
+## Who can make a will, and who can witness it
+
+You can make a Wyoming will if you are of legal age and sound mind.
+
+Sign the will, or have someone sign for you in your presence and at your express direction, with two competent witnesses. Witnesses can attend by real-time audio-video if they can see and hear you, judge that you are competent and signing freely, and sign securely ([W.S. 2-6-112](https://wyoleg.gov/statutes/compress/title02.pdf)).
+
+**Pick witnesses who get nothing under your will.** A witness cannot benefit from the will unless two other disinterested, competent witnesses signed. A witness who would have inherited without a will keeps up to that amount.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and sworn affidavits in front of a notary or another officer who can give oaths, who attaches a certificate under seal. You can do this at the signing or any time later ([W.S. 2-6-114](https://wyoleg.gov/statutes/compress/title02.pdf)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Wyoming
+
+Wyoming accepts a holographic will that is entirely in your own handwriting and signed by you, with no witnesses ([W.S. 2-6-113](https://wyoleg.gov/statutes/compress/title02.pdf)). Any typed or printed words can cause problems, and handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate and small estates
+
+**Small estates.** If the Wyoming estate is worth $400,000 or less after debts, heirs can collect it with an affidavit or summary distribution once 30 days have passed since the death ([W.S. 2-1-201](https://wyoleg.gov/statutes/compress/title02.pdf), [Wyoming Courts](https://www.wyocourts.gov/legal-help-by-topic/small-estates-summary-distribution/)).
+
+**Will or living trust in Wyoming?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will with both witnesses present, in person or by live video.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Wyoming.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Wyoming?** No. A notary is needed only to make the will self-proved.
+
+**Can my witnesses attend by video?** Yes, if they can see and hear you in real time and sign securely.
+
+**Is a handwritten will valid in Wyoming?** Yes, if it is entirely in your handwriting and signed by you.
+
+## Sources
+
+- [Wyoming Statutes Title 2](https://wyoleg.gov/statutes/compress/title02.pdf): sections 2-6-101 (who may make a will), 2-6-112 (signing and witnesses), 2-6-113 (handwritten wills), 2-6-114 (self-proved wills), 2-1-201 (small estates)
+- [Wyoming Courts: small estates](https://www.wyocourts.gov/legal-help-by-topic/small-estates-summary-distribution/)
+
+=== how-to-make-a-will-in-district-of-columbia
+title: How to make a will in Washington, DC
+category: State guides
+date: 2026-12-13
+summary: DC will rules in plain English: two credible witnesses, no handwritten-will exception, gifts to witnesses and small estates.
+image: learn-state-district-of-columbia
+alt: Tovakin guide to making a will in Washington, DC
+cta: Start your DC will free | will.html
+---
+A District of Columbia will is valid without a lawyer if you are 18 or older and of sound and disposing mind, you sign it, and at least two credible witnesses sign it in your presence. A will that does not follow these steps is void.
+
+## DC will rules at a glance
+
+| Requirement | DC rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound and disposing mind | [D.C. Code 18-102](https://code.dccouncil.gov/us/dc/council/code/sections/18-102) |
+| Signing | You sign, or someone signs for you in your presence at your express direction | [D.C. Code 18-103](https://code.dccouncil.gov/us/dc/council/code/sections/18-103) |
+| Witnesses | At least two credible witnesses, who sign in your presence | [D.C. Code 18-103](https://code.dccouncil.gov/us/dc/council/code/sections/18-103) |
+| Handwritten will | No exception. A will that is not signed and witnessed is void | [D.C. Code 18-103](https://code.dccouncil.gov/us/dc/council/code/sections/18-103) |
+| Gifts to a witness | Void, except the witness keeps up to their no-will share | [D.C. Code 18-104](https://code.dccouncil.gov/us/dc/council/code/sections/18-104) |
+
+## Who can make a will, and who can witness it
+
+You can make a DC will if you are 18 or older and of sound and disposing mind when you sign it.
+
+Sign the will, or have someone sign for you in your presence and at your express direction. At least two credible witnesses then sign it in your presence ([D.C. Code 18-103](https://code.dccouncil.gov/us/dc/council/code/sections/18-103)).
+
+**Pick witnesses who get nothing under your will.** A gift to a witness is void. A witness who would have inherited without a will keeps only up to that amount, though they can still testify about the signing ([D.C. Code 18-104](https://code.dccouncil.gov/us/dc/council/code/sections/18-104)).
+
+## Handwritten wills in DC
+
+DC has no exception for unwitnessed handwritten wills. A handwritten will must be signed and witnessed like any other, or it is void.
+
+## Probate and small estates
+
+**Small estates.** If the property subject to administration in DC is worth $80,000 or less, it can be handled as a small estate ([D.C. Code 20-351](https://code.dccouncil.gov/us/dc/council/code/sections/20-351)).
+
+**Will or living trust in DC?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- Sign the will in front of both witnesses.
+- Each witness signs while you are present.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for DC.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in DC?** No. DC requires two credible witnesses, not a notary.
+
+**How many witnesses does a DC will need?** At least two, who sign in your presence.
+
+**Is a handwritten will valid in DC?** Only if it is signed and witnessed like any other will.
+
+## Sources
+
+- [D.C. Code 18-102](https://code.dccouncil.gov/us/dc/council/code/sections/18-102): who may make a will
+- [D.C. Code 18-103](https://code.dccouncil.gov/us/dc/council/code/sections/18-103): signing and witnesses
+- [D.C. Code 18-104](https://code.dccouncil.gov/us/dc/council/code/sections/18-104): witnesses who are beneficiaries
+- [D.C. Code 20-351](https://code.dccouncil.gov/us/dc/council/code/sections/20-351): small estates
 `;
