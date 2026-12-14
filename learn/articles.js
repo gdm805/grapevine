@@ -1652,7 +1652,7 @@ Your will can refer to a separate handwritten or signed list that says who gets 
 
 **Small estates.** If the entire probate estate, minus liens, is $45,000 or less, a successor can collect personal property by affidavit once 30 days have passed since the death. The limit was raised from $25,000 in 2025, and the process works with or without a will ([62-3-1201](https://www.scstatehouse.gov/code/t62c003.php)).
 
-**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Read [how to make a living trust in South Carolina](learn.html#how-to-make-a-living-trust-in-south-carolina).
 
 **Keeping your will current.** Divorce or annulment revokes gifts to your former spouse and removes them as executor or trustee, unless your will or a court order says otherwise ([62-2-507](https://www.scstatehouse.gov/code/t62c002.php)).
 
@@ -1729,7 +1729,7 @@ Oklahoma accepts a holographic will that is entirely written, dated and signed i
 
 **Small estates.** If the Oklahoma property passing by will or without a will is worth $50,000 or less after liens, a successor can collect it with an affidavit once 10 days have passed since the death, as long as no probate case is pending ([58 O.S. 393](https://oklegislature.gov/OK_Statutes/CompleteTitles/os58.pdf)).
 
-**Will or living trust in Oklahoma?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Oklahoma?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Oklahoma](learn.html#how-to-make-a-living-trust-in-oklahoma).
 
 **Keeping your will current.** Divorce or annulment revokes gifts to a former spouse, who is treated as having died before you, unless you remarry them or sign a new will afterward ([84 O.S. 114](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf)).
 
@@ -1805,7 +1805,7 @@ Oregon has no special rule for unwitnessed handwritten wills, so a handwritten w
 
 **Estate tax.** Oregon has its own estate tax. An estate worth $1 million or more must file an Oregon return ([Oregon Department of Revenue](https://www.oregon.gov/dor/programs/individuals/pages/estate.aspx)).
 
-**Will or living trust in Oregon?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Oregon?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Oregon](learn.html#how-to-make-a-living-trust-in-oregon).
 
 **Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and their appointment as personal representative, unless the will shows you meant otherwise ([ORS 112.315](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html)).
 
@@ -1882,7 +1882,7 @@ Utah accepts a handwritten will, called a holographic will, without witnesses if
 
 **Small estates.** If the estate is worth $100,000 or less after liens, a successor can collect personal property with an affidavit once 30 days have passed since the death, as long as no probate case is pending ([75-3-1201](https://le.utah.gov/xcode/Title75/Chapter3/75-3-S1201.html)).
 
-**Will or living trust in Utah?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Utah?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Utah](learn.html#how-to-make-a-living-trust-in-utah).
 
 **Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and the former spouse's relatives, and removes them as personal representative or trustee, unless the will or a court order says otherwise ([75-2-804](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S804.html)).
 
@@ -1967,7 +1967,7 @@ Each witness can sign a statement, on the will or attached to it, confirming the
 
 **Small estates.** If the estate has no Nevada real estate, heirs can collect property with an affidavit 40 days after the death. The limit is $25,000, or $150,000 when the person collecting is the surviving spouse. The affidavit also requires written notice to others with an equal or better claim ([NRS 146.080](https://www.leg.state.nv.us/NRS/NRS-146.html#NRS146Sec080)).
 
-**Will or living trust in Nevada?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Nevada?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Nevada](learn.html#how-to-make-a-living-trust-in-nevada).
 
 **Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and their appointment as personal representative, unless a court-approved agreement or order says otherwise ([NRS 133.115](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec115)).
 
@@ -3924,4 +3924,334 @@ A will goes through probate after you die. A funded living trust generally skips
 ## Sources
 
 - [Wisconsin Statutes 701.0602](https://docs.legis.wisconsin.gov/document/statutes/701.0602): revoking or amending a revocable trust
+
+=== how-to-make-a-living-trust-in-south-carolina
+title: How to make a living trust in South Carolina
+category: Trust guides
+date: 2026-12-14
+summary: South Carolina living trust rules in plain English: changing your trust, moving your home in, and recording a certification of trust.
+image: learn-trust-south-carolina
+alt: Tovakin guide to making a living trust in South Carolina
+cta: Start your South Carolina living trust | trust.html
+---
+A South Carolina living trust is revocable unless it expressly says otherwise. When your trust holds real estate, South Carolina lets you record a short certification of trust instead of the whole document.
+
+## South Carolina living trust rules at a glance
+
+| Question | South Carolina rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [S.C. Code 62-7-602](https://www.scstatehouse.gov/code/t62c007.php) |
+| How to change it | The way the trust says, a later will that refers to it, or a writing delivered to the trustee | [S.C. Code 62-7-602](https://www.scstatehouse.gov/code/t62c007.php) |
+| Moving your home in | A new deed recorded with the register of deeds or clerk of court | |
+| Proving the trust | A certification of trust, which can be recorded for real estate | [S.C. Code 62-7-1013](https://www.scstatehouse.gov/code/t62c007.php) |
+| State estate tax | None | |
+
+## Signing your South Carolina trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A South Carolina trust is revocable unless its terms expressly say it is irrevocable ([S.C. Code 62-7-602](https://www.scstatehouse.gov/code/t62c007.php)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can use a later will or codicil that expressly refers to the trust, or another written document delivered to the trustee, as long as it clearly shows your intent ([S.C. Code 62-7-602](https://www.scstatehouse.gov/code/t62c007.php)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the register of deeds, or the clerk of court in some counties, where the home is. Check with your county assessor that your legal residence assessment carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. For real estate, it can be signed and acknowledged so it can be recorded with the register of deeds. Someone who demands the whole trust without good faith can be liable for damages ([S.C. Code 62-7-1013](https://www.scstatehouse.gov/code/t62c007.php)).
+
+## Do you need a living trust in South Carolina?
+
+A will goes through probate court after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in South Carolina](learn.html#how-to-make-a-will-in-south-carolina).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust, and check your legal residence assessment.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my South Carolina living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to record my whole trust to hold real estate?** No. A certification of trust can be recorded instead.
+
+**Does South Carolina have an estate tax?** No.
+
+## Sources
+
+- [S.C. Code Title 62, Chapter 7](https://www.scstatehouse.gov/code/t62c007.php): sections 62-7-602 (revoking or amending a trust) and 62-7-1013 (certification of trust)
+
+=== how-to-make-a-living-trust-in-oregon
+title: How to make a living trust in Oregon
+category: Trust guides
+date: 2026-12-14
+summary: Oregon living trust rules in plain English: changing your trust (not by will), certifications of trust, and Oregon's $1 million estate tax.
+image: learn-trust-oregon
+alt: Tovakin guide to making a living trust in Oregon
+cta: Start your Oregon living trust | trust.html
+---
+An Oregon living trust is revocable unless it expressly says otherwise. Two Oregon twists: you can't change your trust through your will, and Oregon's estate tax starts at $1 million, one of the lowest thresholds in the country.
+
+## Oregon living trust rules at a glance
+
+| Question | Oregon rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [ORS 130.505](https://www.oregonlegislature.gov/bills_laws/ors/ors130.html) |
+| How to change it | The way the trust says, or any method other than a will that clearly shows your intent | [ORS 130.505](https://www.oregonlegislature.gov/bills_laws/ors/ors130.html) |
+| Moving your home in | A new deed recorded with the county clerk | |
+| Proving the trust to a bank | A certification of trust signed by all trustees | [ORS 130.860](https://www.oregonlegislature.gov/bills_laws/ors/ors130.html) |
+| State estate tax | Yes, for estates of $1,000,000 or more | [Oregon Department of Revenue](https://www.oregon.gov/dor/programs/individuals/pages/estate.aspx) |
+
+## Signing your Oregon trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. An Oregon trust made on or after January 1, 2006 is revocable unless its terms expressly say it is irrevocable ([ORS 130.505](https://www.oregonlegislature.gov/bills_laws/ors/ors130.html)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no method, you can use any method that shows clear and convincing evidence of your intent, except a will or codicil ([ORS 130.505](https://www.oregonlegislature.gov/bills_laws/ors/ors130.html)). Make changes with a signed amendment, not your will.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Someone dealing with your trustee can ask for a certification of trust, signed by all trustees, instead of the whole trust. They can't demand the full document, only excerpts that show the trustee's authority. People who rely on it in good faith are protected ([ORS 130.860](https://www.oregonlegislature.gov/bills_laws/ors/ors130.html)).
+
+## Estate tax
+
+Oregon has its own estate tax. An estate worth $1 million or more must file an Oregon return ([Oregon Department of Revenue](https://www.oregon.gov/dor/programs/individuals/pages/estate.aspx)). A revocable living trust on its own doesn't reduce estate tax, because you still control the property.
+
+## Do you need a living trust in Oregon?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Oregon](learn.html#how-to-make-a-will-in-oregon).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Oregon trust in my will?** No. Use a signed amendment or the method your trust describes.
+
+**Does a living trust avoid Oregon estate tax?** No. A revocable trust doesn't reduce estate tax on its own.
+
+**Can a bank demand my whole trust?** No. It can ask for a certification of trust and excerpts showing the trustee's authority.
+
+## Sources
+
+- [ORS chapter 130](https://www.oregonlegislature.gov/bills_laws/ors/ors130.html): sections 130.505 (revoking or amending a trust) and 130.860 (certification of trust)
+- [Oregon Department of Revenue: estate tax](https://www.oregon.gov/dor/programs/individuals/pages/estate.aspx)
+
+=== how-to-make-a-living-trust-in-oklahoma
+title: How to make a living trust in Oklahoma
+category: Trust guides
+date: 2026-12-14
+summary: Oklahoma living trust rules in plain English: changing your trust, moving your home in, and filing a memorandum of trust with the county clerk.
+image: learn-trust-oklahoma
+alt: Tovakin guide to making a living trust in Oklahoma
+cta: Start your Oklahoma living trust | trust.html
+---
+An Oklahoma living trust is revocable unless it expressly says otherwise. When your trust takes title to Oklahoma real estate, the trustee files a short memorandum of trust with the county clerk.
+
+## Oklahoma living trust rules at a glance
+
+| Question | Oklahoma rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it is expressly made irrevocable | [60 O.S. 175.41](https://oklegislature.gov/OK_Statutes/CompleteTitles/os60.pdf) |
+| Moving your home in | A new deed recorded with the county clerk | |
+| Memorandum of trust | Filed with the county clerk when real estate goes into the trust, giving the trust's date and trustees | [60 O.S. 175.6a](https://oklegislature.gov/OK_Statutes/CompleteTitles/os60.pdf) |
+| State estate tax | None | |
+
+## Signing your Oklahoma trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. Every Oklahoma trust is revocable by the person who made it unless the trust document expressly makes it irrevocable ([60 O.S. 175.41](https://oklegislature.gov/OK_Statutes/CompleteTitles/os60.pdf)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county where the home is. Check with your county assessor that your homestead exemption carries over after the transfer.
+
+**Memorandum of trust.** When real estate is transferred to the trust, the trustee files a memorandum of trust with the county clerk where the property is. It states the date the trust was created and the trustee's name. People who buy from the trustee in good faith can then rely on the trustee's authority ([60 O.S. 175.6a](https://oklegislature.gov/OK_Statutes/CompleteTitles/os60.pdf)).
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Do you need a living trust in Oklahoma?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Oklahoma](learn.html#how-to-make-a-will-in-oklahoma).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- File a memorandum of trust with the county clerk.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Oklahoma living trust later?** Yes, unless it is expressly made irrevocable.
+
+**Do I have to record my whole trust?** No. Oklahoma uses a short memorandum of trust for real estate.
+
+**Does Oklahoma have an estate tax?** No.
+
+## Sources
+
+- [Oklahoma Statutes Title 60](https://oklegislature.gov/OK_Statutes/CompleteTitles/os60.pdf): sections 175.41 (revoking a trust) and 175.6a (memorandum of trust)
+
+=== how-to-make-a-living-trust-in-utah
+title: How to make a living trust in Utah
+category: Trust guides
+date: 2026-12-14
+summary: Utah living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-utah
+alt: Tovakin guide to making a living trust in Utah
+cta: Start your Utah living trust | trust.html
+---
+A Utah living trust is revocable unless it expressly says otherwise, so you can change it as your life changes. Like any living trust, it only controls property you actually move into it.
+
+## Utah living trust rules at a glance
+
+| Question | Utah rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Utah Code 75-7-605](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S605.html) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [Utah Code 75-7-605](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S605.html) |
+| Moving your home in | A new deed recorded with the county recorder | |
+| Proving the trust to a bank | A certification of trust | [Utah Code 75-7-1013](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S1013.html) |
+| State estate tax | None | |
+
+## Signing your Utah trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Utah trust made on or after May 1, 2004 is revocable unless its terms expressly say it is irrevocable ([Utah Code 75-7-605](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S605.html)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([Utah Code 75-7-605](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S605.html)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Check with your county assessor that your primary residential exemption carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. People who rely on it in good faith are protected, and someone who demands the whole trust without good faith can be liable for costs and damages ([Utah Code 75-7-1013](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S1013.html)).
+
+## Do you need a living trust in Utah?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Utah](learn.html#how-to-make-a-will-in-utah).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Utah living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Utah have an estate tax?** No.
+
+## Sources
+
+- [Utah Code 75-7-605](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S605.html): revoking or amending a revocable trust
+- [Utah Code 75-7-1013](https://le.utah.gov/xcode/Title75/Chapter7/75-7-S1013.html): certification of trust
+
+=== how-to-make-a-living-trust-in-nevada
+title: How to make a living trust in Nevada
+category: Trust guides
+date: 2026-12-14
+summary: Nevada living trust rules in plain English: why it must say "revocable," community property, moving your home in and certifications of trust.
+image: learn-trust-nevada
+alt: Tovakin guide to making a living trust in Nevada
+cta: Start your Nevada living trust | trust.html
+---
+A Nevada living trust must expressly say you can revoke it. Otherwise Nevada treats it as irrevocable. Nevada is also a community property state, which matters for married couples making a joint trust.
+
+## Nevada living trust rules at a glance
+
+| Question | Nevada rule | Law |
+|---|---|---|
+| Can you change or cancel it | Only if the trust expressly reserves your right to revoke | [NRS 163.004](https://www.leg.state.nv.us/NRS/NRS-163.html#NRS163Sec004) |
+| Moving your home in | A new deed recorded with the county recorder | |
+| Proving the trust to a bank | A certification of trust, an affidavit signed and acknowledged by all acting trustees | [NRS 164.400](https://www.leg.state.nv.us/NRS/NRS-164.html#NRS164Sec400) |
+| State estate tax | None | |
+
+## Signing your Nevada trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily.
+
+**Make sure it says "revocable."** In Nevada, a trust is irrevocable unless the person creating it expressly reserves the right to revoke it in the trust document. A power to amend, or a power given to someone else, does not make it revocable ([NRS 163.004](https://www.leg.state.nv.us/NRS/NRS-163.html#NRS163Sec004)).
+
+**Community property.** Nevada is a [community property state](learn.html#community-property-states). Married couples often use a joint trust so both halves of their community property are covered.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Ask the recorder's office about the declaration of value and any transfer tax exemption before you file.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust. In Nevada it is an affidavit signed and acknowledged by all currently acting trustees ([NRS 164.400](https://www.leg.state.nv.us/NRS/NRS-164.html#NRS164Sec400)). It confirms the trust exists and who can act for it, without revealing who inherits, and people who rely on it without knowing it is wrong are protected ([NRS 164.430](https://www.leg.state.nv.us/NRS/NRS-164.html#NRS164Sec430)).
+
+## Do you need a living trust in Nevada?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Nevada](learn.html#how-to-make-a-will-in-nevada).
+
+## Checklist
+
+- Make sure the trust expressly says you can revoke it.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Is a Nevada trust revocable automatically?** No. It must expressly reserve your right to revoke it.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Nevada have an estate tax?** No.
+
+## Sources
+
+- [NRS 163.004](https://www.leg.state.nv.us/NRS/NRS-163.html#NRS163Sec004): trusts are irrevocable unless the right to revoke is reserved
+- [NRS 164.400](https://www.leg.state.nv.us/NRS/NRS-164.html#NRS164Sec400) and [NRS 164.430](https://www.leg.state.nv.us/NRS/NRS-164.html#NRS164Sec430): certification of trust
 `;
