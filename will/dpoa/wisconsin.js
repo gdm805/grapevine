@@ -474,7 +474,7 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 @sub Acknowledgment
 
 // Statutory form, Wis. Stat. § 244.61 (acknowledgment portion, verbatim)
-@line State of Wisconsin
+@line State of ____________________
 @line County of ____________________________
 @line This document was acknowledged before me on ____________________ (date), by {{name}} (name of principal).
 @line (Seal, if any)
