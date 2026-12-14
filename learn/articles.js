@@ -2050,7 +2050,7 @@ Iowa has no special rule for unwitnessed handwritten wills. A handwritten will n
 
 **Inheritance tax.** Iowa repealed its inheritance tax for deaths on or after January 1, 2025 ([Iowa Code 450.98](https://www.legis.iowa.gov/docs/code/450.98.pdf)).
 
-**Will or living trust in Iowa?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Iowa?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Iowa](learn.html#how-to-make-a-living-trust-in-iowa).
 
 **Keeping your will current.** Divorce revokes gifts and appointments to a former spouse and the former spouse's relatives, unless the will says otherwise ([633.271](https://www.legis.iowa.gov/docs/code/633.271.pdf)).
 
@@ -2131,7 +2131,7 @@ Arkansas accepts a will if the entire body and the signature are in your own han
 
 **Small estates.** If the estate is worth $100,000 or less, not counting the homestead and family allowances, a distributee can collect it with an affidavit once 45 days have passed since the death. If real estate is involved, notice must also be published ([28-41-101](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-41/section-28-41-101/)).
 
-**Will or living trust in Arkansas?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Arkansas?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Arkansas](learn.html#how-to-make-a-living-trust-in-arkansas).
 
 ## Signing checklist
 
@@ -2207,7 +2207,7 @@ Kansas has no special rule for unwitnessed handwritten wills. A handwritten will
 
 **Small estates.** If the estate's probate assets are worth $75,000 or less, a successor can collect personal property with an affidavit, without opening probate ([K.S.A. 59-1507b](https://www.ksrevisor.gov/statutes/chapters/ch59/059_015_0007b.html)).
 
-**Will or living trust in Kansas?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Kansas?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Kansas](learn.html#how-to-make-a-living-trust-in-kansas).
 
 **Keeping your will current.** Divorce revokes everything in the will for your former spouse. Kansas also revokes a will if you marry after making it and then have or adopt a child, so make a new will after those changes ([K.S.A. 59-610](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0010.html)).
 
@@ -2287,7 +2287,7 @@ New Mexico has no special rule for unwitnessed handwritten wills. A handwritten 
 
 **Small estates.** If the entire estate is worth $50,000 or less after liens, a successor can collect personal property with an affidavit once 30 days have passed since the death, as long as no probate case is pending. The affidavit can't be used for real estate ([45-3-1201](https://law.justia.com/codes/new-mexico/chapter-45/article-3/part-12/section-45-3-1201/)).
 
-**Will or living trust in New Mexico?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in New Mexico?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in New Mexico](learn.html#how-to-make-a-living-trust-in-new-mexico).
 
 ## Signing checklist
 
@@ -2363,7 +2363,7 @@ Nebraska accepts a holographic will, witnessed or not, if your signature, the ma
 
 **Inheritance tax.** Nebraska counties collect an inheritance tax from the people who inherit. For deaths from 2023 on, close relatives such as children, parents, grandchildren and siblings pay 1% on what they receive above $100,000 each. Property left to a surviving spouse is exempt. Other heirs pay higher rates ([77-2004](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2004)).
 
-**Will or living trust in Nebraska?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private, though it does not avoid the inheritance tax.
+**Will or living trust in Nebraska?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private, though it does not avoid the inheritance tax. Read [how to make a living trust in Nebraska](learn.html#how-to-make-a-living-trust-in-nebraska).
 
 ## Signing checklist
 
@@ -4254,4 +4254,339 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [NRS 163.004](https://www.leg.state.nv.us/NRS/NRS-163.html#NRS163Sec004): trusts are irrevocable unless the right to revoke is reserved
 - [NRS 164.400](https://www.leg.state.nv.us/NRS/NRS-164.html#NRS164Sec400) and [NRS 164.430](https://www.leg.state.nv.us/NRS/NRS-164.html#NRS164Sec430): certification of trust
+
+=== how-to-make-a-living-trust-in-iowa
+title: How to make a living trust in Iowa
+category: Trust guides
+date: 2026-12-14
+summary: Iowa living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-iowa
+alt: Tovakin guide to making a living trust in Iowa
+cta: Start your Iowa living trust | trust.html
+---
+An Iowa living trust is revocable unless it expressly says otherwise. Iowa has one twist worth knowing: if you change your trust by letter instead of the method the trust describes, the signed writing must be delivered to your trustee while you are alive.
+
+## Iowa living trust rules at a glance
+
+| Question | Iowa rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Iowa Code 633A.3102](https://www.legis.iowa.gov/docs/code/633A.3102.pdf) |
+| How to change it | The way the trust says, a signed writing delivered to the trustee, or a later will that refers to the trust | [Iowa Code 633A.3102](https://www.legis.iowa.gov/docs/code/633A.3102.pdf) |
+| Moving your home in | A new deed recorded with the county recorder | |
+| Proving the trust to a bank | A certification of trust, sworn before a notary or signed under penalty of perjury | [Iowa Code 633A.4604](https://www.legis.iowa.gov/docs/code/633A.4604.pdf) |
+| State death tax | Inheritance tax repealed for deaths on or after January 1, 2025 | [Iowa Code 450.98](https://www.legis.iowa.gov/docs/code/450.98.pdf) |
+
+## Signing your Iowa trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. An Iowa trust made on or after July 1, 2000 is revocable unless its terms expressly say it is irrevocable ([Iowa Code 633A.3102](https://www.legis.iowa.gov/docs/code/633A.3102.pdf)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. Unless the trust makes its method exclusive, you can also use a signed writing, other than a will, delivered to the trustee during your lifetime, or a later will or codicil that expressly refers to the trust. In a joint trust, each person can change the part they contributed ([Iowa Code 633A.3102](https://www.legis.iowa.gov/docs/code/633A.3102.pdf)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Check with your county assessor that your homestead credit carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee or the trustee's attorney can give a certification of trust. It names the acting trustees and confirms the trust hasn't been changed, and it is sworn before a notary or signed under penalty of perjury. A bank can take up to ten business days to verify it, and one that unreasonably demands the whole trust can be liable ([Iowa Code 633A.4604](https://www.legis.iowa.gov/docs/code/633A.4604.pdf)).
+
+## Do you need a living trust in Iowa?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Iowa](learn.html#how-to-make-a-will-in-iowa).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Iowa living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Iowa still have an inheritance tax?** Not for deaths on or after January 1, 2025.
+
+## Sources
+
+- [Iowa Code 633A.3102](https://www.legis.iowa.gov/docs/code/633A.3102.pdf): revoking or amending a trust
+- [Iowa Code 633A.4604](https://www.legis.iowa.gov/docs/code/633A.4604.pdf): certification of trust
+- [Iowa Code 450.98](https://www.legis.iowa.gov/docs/code/450.98.pdf): end of the inheritance tax
+
+=== how-to-make-a-living-trust-in-arkansas
+title: How to make a living trust in Arkansas
+category: Trust guides
+date: 2026-12-14
+summary: Arkansas living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-arkansas
+alt: Tovakin guide to making a living trust in Arkansas
+cta: Start your Arkansas living trust | trust.html
+---
+An Arkansas living trust made on or after September 1, 2005 is revocable unless it expressly says otherwise. Like any living trust, it only controls property you actually move into it.
+
+## Arkansas living trust rules at a glance
+
+| Question | Arkansas rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Ark. Code 28-73-602](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-602/) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [Ark. Code 28-73-602](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-602/) |
+| Moving your home in | A new deed recorded in the county where the home is | |
+| Proving the trust to a bank | A certification of trust | [Ark. Code 28-73-1013](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-1013/) |
+| State estate tax | None | |
+
+## Signing your Arkansas trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. An Arkansas trust made on or after September 1, 2005 is revocable unless its terms expressly say it is irrevocable ([Ark. Code 28-73-602](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-602/)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([Ark. Code 28-73-602](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-602/)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it in the county where the home is. Check with your county assessor that your homestead credit carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([Ark. Code 28-73-1013](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-1013/)).
+
+## Do you need a living trust in Arkansas?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Arkansas](learn.html#how-to-make-a-will-in-arkansas).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Arkansas living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Arkansas have an estate tax?** No.
+
+## Sources
+
+- [Arkansas Code 28-73-602](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-602/): revoking or amending a trust
+- [Arkansas Code 28-73-1013](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-73-1013/): certification of trust
+
+=== how-to-make-a-living-trust-in-kansas
+title: How to make a living trust in Kansas
+category: Trust guides
+date: 2026-12-14
+summary: Kansas living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-kansas
+alt: Tovakin guide to making a living trust in Kansas
+cta: Start your Kansas living trust | trust.html
+---
+A Kansas living trust made on or after January 1, 2003 is revocable unless it expressly says otherwise. Like any living trust, it only controls property you actually move into it.
+
+## Kansas living trust rules at a glance
+
+| Question | Kansas rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [K.S.A. 58a-602](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_006_0002.html) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [K.S.A. 58a-602](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_006_0002.html) |
+| Moving your home in | A new deed recorded with the county register of deeds | |
+| Proving the trust to a bank | An acknowledged certification of trust | [K.S.A. 58a-1013](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_010_0013.html) |
+| State estate tax | None | |
+
+## Signing your Kansas trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Kansas trust made on or after January 1, 2003 is revocable unless its terms expressly say it is irrevocable ([K.S.A. 58a-602](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_006_0002.html)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([K.S.A. 58a-602](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_006_0002.html)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give an acknowledged certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([K.S.A. 58a-1013](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_010_0013.html)).
+
+## Do you need a living trust in Kansas?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Kansas](learn.html#how-to-make-a-will-in-kansas).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Kansas living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Kansas have an estate tax?** No.
+
+## Sources
+
+- [K.S.A. 58a-602](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_006_0002.html): revoking or amending a trust
+- [K.S.A. 58a-1013](https://www.ksrevisor.gov/statutes/chapters/ch58a/058a_010_0013.html): certification of trust
+
+=== how-to-make-a-living-trust-in-new-mexico
+title: How to make a living trust in New Mexico
+category: Trust guides
+date: 2026-12-14
+summary: New Mexico living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-new-mexico
+alt: Tovakin guide to making a living trust in New Mexico
+cta: Start your New Mexico living trust | trust.html
+---
+A New Mexico living trust made on or after July 1, 2003 is revocable unless it expressly says otherwise. New Mexico is also a community property state, which matters for married couples making a joint trust.
+
+## New Mexico living trust rules at a glance
+
+| Question | New Mexico rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [NMSA 46A-6-602](https://law.justia.com/codes/new-mexico/chapter-46a/article-6/section-46a-6-602/) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [NMSA 46A-6-602](https://law.justia.com/codes/new-mexico/chapter-46a/article-6/section-46a-6-602/) |
+| Moving your home in | A new deed recorded with the county clerk | |
+| Proving the trust to a bank | A certification of trust, which can be acknowledged for recording | [NMSA 46A-10-1013](https://law.justia.com/codes/new-mexico/chapter-46a/article-10/section-46a-10-1013/) |
+| State estate tax | None | |
+
+## Signing your New Mexico trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A New Mexico trust made on or after July 1, 2003 is revocable unless its terms expressly say it is irrevocable ([NMSA 46A-6-602](https://law.justia.com/codes/new-mexico/chapter-46a/article-6/section-46a-6-602/)).
+
+**Community property.** New Mexico is a [community property state](learn.html#community-property-states). Married couples often use a joint trust so both halves of their community property are covered.
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent. Informal steps aren't enough: a New Mexico court held that filing for divorce did not revoke a trust ([NMSA 46A-6-602](https://law.justia.com/codes/new-mexico/chapter-46a/article-6/section-46a-6-602/)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. For real estate, it can be acknowledged so it can be recorded ([NMSA 46A-10-1013](https://law.justia.com/codes/new-mexico/chapter-46a/article-10/section-46a-10-1013/)).
+
+## Do you need a living trust in New Mexico?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in New Mexico](learn.html#how-to-make-a-will-in-new-mexico).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my New Mexico living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does New Mexico have an estate tax?** No.
+
+## Sources
+
+- [NMSA 46A-6-602](https://law.justia.com/codes/new-mexico/chapter-46a/article-6/section-46a-6-602/): revoking or amending a trust
+- [NMSA 46A-10-1013](https://law.justia.com/codes/new-mexico/chapter-46a/article-10/section-46a-10-1013/): certification of trust
+
+=== how-to-make-a-living-trust-in-nebraska
+title: How to make a living trust in Nebraska
+category: Trust guides
+date: 2026-12-14
+summary: Nebraska living trust rules in plain English: changing your trust, moving your home in, and Nebraska's inheritance tax.
+image: learn-trust-nebraska
+alt: Tovakin guide to making a living trust in Nebraska
+cta: Start your Nebraska living trust | trust.html
+---
+A Nebraska living trust made on or after January 1, 2005 is revocable unless it expressly says otherwise. Nebraska is also one of the few states with an inheritance tax, and a living trust doesn't avoid it.
+
+## Nebraska living trust rules at a glance
+
+| Question | Nebraska rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Neb. Rev. Stat. 30-3854](https://nebraskalegislature.gov/laws/statutes.php?statute=30-3854) |
+| How to change it | The way the trust says, a later will that refers to it, or a signed, dated writing | [Neb. Rev. Stat. 30-3854](https://nebraskalegislature.gov/laws/statutes.php?statute=30-3854) |
+| Moving your home in | A new deed recorded with the county register of deeds | |
+| Inheritance tax | Close relatives pay 1% above $100,000 each; spouses are exempt | [Neb. Rev. Stat. 77-2004](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2004) |
+
+## Signing your Nebraska trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Nebraska trust made on or after January 1, 2005 is revocable unless its terms expressly say it is irrevocable ([Neb. Rev. Stat. 30-3854](https://nebraskalegislature.gov/laws/statutes.php?statute=30-3854)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or a dated written document signed by you, or by someone else in your name at your direction and in your presence ([Neb. Rev. Stat. 30-3854](https://nebraskalegislature.gov/laws/statutes.php?statute=30-3854)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is. Check with your county assessor that any homestead exemption carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Inheritance tax
+
+Nebraska counties collect an inheritance tax from the people who inherit. For deaths from 2023 on, close relatives such as children, parents, grandchildren and siblings pay 1% on what they receive above $100,000 each, and property left to a surviving spouse is exempt ([Neb. Rev. Stat. 77-2004](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2004)). The tax applies to property passing through a living trust too.
+
+## Do you need a living trust in Nebraska?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Nebraska](learn.html#how-to-make-a-will-in-nebraska).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Nebraska living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Does a living trust avoid Nebraska inheritance tax?** No. The tax depends on who receives the property, not whether it passes by will or trust.
+
+## Sources
+
+- [Neb. Rev. Stat. 30-3854](https://nebraskalegislature.gov/laws/statutes.php?statute=30-3854): revoking or amending a trust
+- [Neb. Rev. Stat. 77-2004](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2004): inheritance tax for close relatives
 `;
