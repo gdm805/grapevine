@@ -96,8 +96,13 @@
   }
   /* STATE GUIDES (14 Dec 2026): the "State guides" articles are not listed one by one. The Learn page shows
      one "How to make a will in [state]" picker instead, and the topic chips and list hold everything else. */
-  var STATE_CAT = 'State guides', STATE_PREFIX = 'How to make a will in ';
-  function stateName(a) { return a.title.indexOf(STATE_PREFIX) === 0 ? a.title.slice(STATE_PREFIX.length) : a.title; }
+  var STATE_CAT = 'State guides', TRUST_CAT = 'Trust guides';
+  var GUIDE_PREFIX = { will: 'How to make a will in ', trust: 'How to make a living trust in ' };
+  function isGuide(a) { return a.category === STATE_CAT || a.category === TRUST_CAT; }
+  function stateName(a) {
+    var p = a.category === TRUST_CAT ? GUIDE_PREFIX.trust : GUIDE_PREFIX.will;
+    return a.title.indexOf(p) === 0 ? a.title.slice(p.length) : a.title;
+  }
   /* every state and DC is in the picker. A state with a guide opens it. A state Tovakin does not serve yet
      (NOT_SERVED) shows a "not available yet" message; a served state still waiting for its guide shows "coming soon". */
   var ALL_PLACES = ['Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware', 'Florida', 'Georgia',
@@ -107,25 +112,25 @@
     'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'Washington, DC', 'West Virginia', 'Wisconsin', 'Wyoming'];
   var NOT_SERVED = ['Alabama', 'Arizona', 'California', 'Colorado', 'Connecticut', 'Florida', 'Georgia', 'Illinois', 'Kentucky', 'Louisiana',
     'Minnesota', 'Mississippi', 'Missouri', 'New Hampshire', 'New Jersey', 'North Carolina', 'Ohio', 'Pennsylvania', 'Rhode Island'];
-  function statePicker(states) {
-    if (!states.length) return '';
-    var byName = {};
-    states.forEach(function (a) { byName[stateName(a)] = link(a); });
+  var GUIDES = { will: {}, trust: {} };
+  function statePicker() {
+    GUIDES = { will: {}, trust: {} };
+    articles.forEach(function (a) {
+      if (a.category === STATE_CAT) GUIDES.will[stateName(a)] = link(a);
+      if (a.category === TRUST_CAT) GUIDES.trust[stateName(a)] = link(a);
+    });
+    if (!Object.keys(GUIDES.will).length) return '';
     return '<form class="state-pick" data-state-pick><div class="sp-text"><span class="post-cat">State guides</span>' +
-      '<label for="state-pick" class="sp-title">How to make a will in</label>' +
-      '<p>Witnesses, notaries, handwritten wills and small estates, explained for your state.</p></div>' +
+      '<p class="sp-title"><label for="doc-pick">How to make a</label> <span class="sp-inline"><select id="doc-pick" name="doc">' +
+      '<option value="will">will</option><option value="trust">living trust</option></select> <label for="state-pick">in</label></span></p>' +
+      '<p>Signing rules, witnesses, notaries and what to do next, explained for your state.</p></div>' +
       '<div class="sp-row"><select id="state-pick" name="state"><option value="">Choose your state</option>' +
-      ALL_PLACES.map(function (n) {
-        var v = byName[n] || (NOT_SERVED.indexOf(n) > -1 ? 'not-served' : 'coming-soon');
-        return '<option value="' + esc(v) + '" data-name="' + esc(n) + '">' + esc(n) + '</option>';
-      }).join('') +
+      ALL_PLACES.map(function (n) { return '<option value="' + esc(n) + '">' + esc(n) + '</option>'; }).join('') +
       '</select><button type="submit" class="btn btn-primary">Read the guide <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>' +
       '<p class="sp-msg" role="status" aria-live="polite"></p></form>';
   }
   function listView() {
-    var states = articles.filter(function (a) { return a.category === STATE_CAT; })
-      .sort(function (x, y) { return stateName(x).localeCompare(stateName(y)); });
-    var topics = articles.filter(function (a) { return a.category !== STATE_CAT; });
+    var topics = articles.filter(function (a) { return !isGuide(a); });
     var cats = ['All'].concat(topics.map(function (a) { return a.category; }).filter(function (c, i, arr) { return arr.indexOf(c) === i; }));
     if (cats.indexOf(filter) < 0) filter = 'All';
     var shown = topics.filter(function (a) { return filter === 'All' || a.category === filter; });
@@ -133,7 +138,7 @@
     return '<section class="learn-hero hero-center"><div class="container"><h1>Estate planning, <em>explained plainly.</em></h1>' +
       '<p class="lead">Short, clear guides to wills, trusts and the paperwork that protects your family. General information, written for people doing this for the first time.</p></div></section>' +
       '<section class="learn-body"><div class="container">' +
-      statePicker(states) +
+      statePicker() +
       '<div class="filters" role="group" aria-label="Filter by topic">' + cats.map(function (c) {
         return '<button type="button" class="chip" data-filter="' + esc(c) + '" aria-pressed="' + (c === filter ? 'true' : 'false') + '">' + esc(c) + '</button>';
       }).join('') + '</div>' +
@@ -144,7 +149,7 @@
   }
   /* an article's photo (optional "image:" and "alt:" lines; the files are in images/photos, see CREDITS.txt there) */
   var PHOTO_H = { 'learn-pets': 1142, 'learn-keys': 1067, 'learn-doctor': 900, 'learn-will': 898, 'learn-will-or-trust': 900, 'learn-intestate': 1066,
-    'learn-trust-home': 1096, 'learn-pour-over': 2333, 'learn-executor': 1068, 'learn-guardian': 1008, 'learn-poa': 1060 , 'learn-state-texas': 900, 'learn-state-tennessee': 900, 'learn-state-maryland': 900, 'learn-state-massachusetts': 900, 'learn-state-indiana': 900, 'learn-state-wisconsin': 900, 'learn-state-south-carolina': 900, 'learn-state-new-york': 900, 'learn-state-michigan': 900, 'learn-state-virginia': 900, 'learn-state-washington': 900, 'learn-probate': 900, 'learn-poa-powers': 900, 'learn-money-children': 900, 'learn-life-events': 900, 'learn-community-property': 900, 'learn-wa-cpa': 900, 'learn-trust-differences': 900, 'learn-beneficiaries': 900, 'learn-state-oklahoma': 900, 'learn-state-oregon': 900, 'learn-state-utah': 900, 'learn-state-nevada': 900, 'learn-state-iowa': 900, 'learn-state-arkansas': 900, 'learn-state-kansas': 900, 'learn-state-new-mexico': 900, 'learn-state-nebraska': 900, 'learn-state-west-virginia': 900, 'learn-state-idaho': 900, 'learn-state-maine': 900, 'learn-state-montana': 900, 'learn-state-delaware': 900, 'learn-state-north-dakota': 900, 'learn-state-alaska': 900, 'learn-state-south-dakota': 900, 'learn-state-vermont': 900, 'learn-state-wyoming': 900, 'learn-state-district-of-columbia': 900};
+    'learn-trust-home': 1096, 'learn-pour-over': 2333, 'learn-executor': 1068, 'learn-guardian': 1008, 'learn-poa': 1060 , 'learn-state-texas': 900, 'learn-state-tennessee': 900, 'learn-state-maryland': 900, 'learn-state-massachusetts': 900, 'learn-state-indiana': 900, 'learn-state-wisconsin': 900, 'learn-state-south-carolina': 900, 'learn-state-new-york': 900, 'learn-state-michigan': 900, 'learn-state-virginia': 900, 'learn-state-washington': 900, 'learn-probate': 900, 'learn-poa-powers': 900, 'learn-money-children': 900, 'learn-life-events': 900, 'learn-community-property': 900, 'learn-wa-cpa': 900, 'learn-trust-differences': 900, 'learn-beneficiaries': 900, 'learn-state-oklahoma': 900, 'learn-state-oregon': 900, 'learn-state-utah': 900, 'learn-state-nevada': 900, 'learn-state-iowa': 900, 'learn-state-arkansas': 900, 'learn-state-kansas': 900, 'learn-state-new-mexico': 900, 'learn-state-nebraska': 900, 'learn-state-west-virginia': 900, 'learn-state-idaho': 900, 'learn-state-maine': 900, 'learn-state-montana': 900, 'learn-state-delaware': 900, 'learn-state-north-dakota': 900, 'learn-state-alaska': 900, 'learn-state-south-dakota': 900, 'learn-state-vermont': 900, 'learn-state-wyoming': 900, 'learn-state-district-of-columbia': 900, 'learn-trust-texas': 900, 'learn-trust-new-york': 900, 'learn-trust-michigan': 900, 'learn-trust-virginia': 900, 'learn-trust-washington': 900};
   function photo(a, sizes) {
     if (!a.image) return '';
     var v = (document.querySelector('script[src*="js/learn.js"]') || {}).src, q = v && v.indexOf('?v=') > -1 ? v.slice(v.indexOf('?v=')) : '';
@@ -153,7 +158,7 @@
       '<img src="' + esc(base) + '-1600.jpg' + q + '" alt="' + esc(a.alt) + '" width="1600" height="' + (PHOTO_H[a.image] || 1000) + '" decoding="async"></picture></figure>';
   }
   function articleView(a) {
-    var related = a.category === STATE_CAT ? articles.filter(function (x) { return x.category !== STATE_CAT; }).slice(0, 2)
+    var related = isGuide(a) ? articles.filter(function (x) { return !isGuide(x); }).slice(0, 2)
       : articles.filter(function (x) { return x.slug !== a.slug && x.category === a.category; }).slice(0, 2);
     if (related.length < 2) related = related.concat(articles.filter(function (x) { return x.slug !== a.slug && related.indexOf(x) < 0; })).slice(0, 2);
     return '<article class="article"><div class="container narrow">' +
@@ -184,19 +189,23 @@
     window.scrollTo(0, 0);
   }
   /* the state picker: choosing a state opens its guide; the button does the same (and works for keyboard users) */
-  function goState(sel) {
-    if (!sel || !sel.value) return;
-    var msg = sel.form.querySelector('.sp-msg'), name = sel.options[sel.selectedIndex].getAttribute('data-name');
-    if (sel.value === 'not-served') {
+  function goState(form) {
+    var sel = form.querySelector('#state-pick'), doc = form.querySelector('#doc-pick').value, name = sel.value;
+    var msg = form.querySelector('.sp-msg'), what = doc === 'trust' ? 'living trust' : 'will', page = doc === 'trust' ? 'trust.html' : 'will.html';
+    if (!name) { msg.innerHTML = ''; return; }
+    if (GUIDES[doc][name]) { msg.innerHTML = ''; location.href = GUIDES[doc][name]; return; }
+    if (NOT_SERVED.indexOf(name) > -1) {
       msg.innerHTML = '<strong>Tovakin isn&rsquo;t available in ' + esc(name) + ' yet.</strong> We&rsquo;re working on bringing our wills and trusts to your state.';
-    } else if (sel.value === 'coming-soon') {
-      msg.innerHTML = '<strong>Our ' + esc(name) + ' guide is coming soon.</strong> Tovakin already serves ' + esc(name) + ', so you can <a href="will.html">start your will now</a>.';
-    } else { msg.innerHTML = ''; location.href = sel.value; }
+    } else {
+      msg.innerHTML = '<strong>Our ' + esc(name) + ' ' + what + ' guide is coming soon.</strong> Tovakin already serves ' + esc(name) + ', so you can <a href="' + page + '">start your ' + what + ' now</a>.';
+    }
   }
-  app.addEventListener('change', function (e) { if (e.target.id === 'state-pick') goState(e.target); });
+  app.addEventListener('change', function (e) {
+    if (e.target.id === 'state-pick' || e.target.id === 'doc-pick') goState(e.target.form);
+  });
   app.addEventListener('submit', function (e) {
     var f = e.target.closest('[data-state-pick]');
-    if (f) { e.preventDefault(); goState(f.querySelector('select')); }
+    if (f) { e.preventDefault(); goState(f); }
   });
   app.addEventListener('click', function (e) {
     var b = e.target.closest('[data-filter]');

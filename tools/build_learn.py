@@ -26,7 +26,7 @@ SITE = 'https://www.tovakin.com/'
 PHOTO_H = {'learn-pets': 1142, 'learn-keys': 1067, 'learn-doctor': 900, 'learn-will': 898, 'learn-will-or-trust': 900,
            'learn-intestate': 1066, 'learn-trust-home': 1096, 'learn-pour-over': 2333, 'learn-executor': 1068,
            'learn-guardian': 1008, 'learn-poa': 1060,
-           'learn-state-texas': 900, 'learn-state-tennessee': 900, 'learn-state-maryland': 900, 'learn-state-massachusetts': 900, 'learn-state-indiana': 900, 'learn-state-wisconsin': 900, 'learn-state-south-carolina': 900, 'learn-state-new-york': 900, 'learn-state-michigan': 900, 'learn-state-virginia': 900, 'learn-state-washington': 900, 'learn-probate': 900, 'learn-poa-powers': 900, 'learn-money-children': 900, 'learn-life-events': 900, 'learn-community-property': 900, 'learn-wa-cpa': 900, 'learn-trust-differences': 900, 'learn-beneficiaries': 900, 'learn-state-oklahoma': 900, 'learn-state-oregon': 900, 'learn-state-utah': 900, 'learn-state-nevada': 900, 'learn-state-iowa': 900, 'learn-state-arkansas': 900, 'learn-state-kansas': 900, 'learn-state-new-mexico': 900, 'learn-state-nebraska': 900, 'learn-state-west-virginia': 900, 'learn-state-idaho': 900, 'learn-state-maine': 900, 'learn-state-montana': 900, 'learn-state-delaware': 900, 'learn-state-north-dakota': 900, 'learn-state-alaska': 900, 'learn-state-south-dakota': 900, 'learn-state-vermont': 900, 'learn-state-wyoming': 900, 'learn-state-district-of-columbia': 900}
+           'learn-state-texas': 900, 'learn-state-tennessee': 900, 'learn-state-maryland': 900, 'learn-state-massachusetts': 900, 'learn-state-indiana': 900, 'learn-state-wisconsin': 900, 'learn-state-south-carolina': 900, 'learn-state-new-york': 900, 'learn-state-michigan': 900, 'learn-state-virginia': 900, 'learn-state-washington': 900, 'learn-probate': 900, 'learn-poa-powers': 900, 'learn-money-children': 900, 'learn-life-events': 900, 'learn-community-property': 900, 'learn-wa-cpa': 900, 'learn-trust-differences': 900, 'learn-beneficiaries': 900, 'learn-state-oklahoma': 900, 'learn-state-oregon': 900, 'learn-state-utah': 900, 'learn-state-nevada': 900, 'learn-state-iowa': 900, 'learn-state-arkansas': 900, 'learn-state-kansas': 900, 'learn-state-new-mexico': 900, 'learn-state-nebraska': 900, 'learn-state-west-virginia': 900, 'learn-state-idaho': 900, 'learn-state-maine': 900, 'learn-state-montana': 900, 'learn-state-delaware': 900, 'learn-state-north-dakota': 900, 'learn-state-alaska': 900, 'learn-state-south-dakota': 900, 'learn-state-vermont': 900, 'learn-state-wyoming': 900, 'learn-state-district-of-columbia': 900, 'learn-trust-texas': 900, 'learn-trust-new-york': 900, 'learn-trust-michigan': 900, 'learn-trust-virginia': 900, 'learn-trust-washington': 900}
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
           'November', 'December']
 
@@ -167,8 +167,9 @@ def article_html(a, published, inline, version):
     cta = (('Free to answer and read. Pay only when you download.', esc(c[1]), esc(c[0])) if len(c) == 2 and re.match(r'^[\w\-./#?=&]+$', c[1])
            else ('See what each document does, then answer a few plain questions to make yours.', 'index.html#finder', 'Compare the documents'))
     # a state guide's "Keep reading" shows topic articles, not two other states' guides
-    if a['category'] == 'State guides':
-        related = [x for x in published if x['category'] != 'State guides'][:2]
+    guides = ('State guides', 'Trust guides')
+    if a['category'] in guides:
+        related = [x for x in published if x['category'] not in guides][:2]
     else:
         related = [x for x in published if x['slug'] != a['slug'] and x['category'] == a['category']][:2]
     if len(related) < 2:

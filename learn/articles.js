@@ -825,7 +825,7 @@ Texas accepts a will written entirely in your own handwriting without any witnes
 
 Source: [Texas State Law Library, informal probate methods](https://guides.sll.texas.gov/probate/informal-methods)
 
-**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Compare them in [Will or living trust: how they differ](learn.html#will-vs-living-trust).
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Compare them in [Will or living trust: how they differ](learn.html#will-vs-living-trust). Read [how to make a living trust in Texas](learn.html#how-to-make-a-living-trust-in-texas).
 
 **Pets.** Texas law allows a trust for the care of an animal that is alive during your lifetime ([Property Code 112.037](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
 
@@ -906,7 +906,7 @@ New York generally does not accept handwritten wills that skip the signing steps
 
 **Estate tax.** New York has its own estate tax. For deaths in 2026, an estate must file if the federal gross estate plus certain gifts is more than $7,350,000 ([New York Department of Taxation and Finance](https://www.tax.ny.gov/pit/estate/etidx.htm)).
 
-**Will or living trust in New York?** A will goes through Surrogate's Court after you die. A funded [living trust](living-trust.html) generally skips that. One New York twist: a living trust has to be signed and notarized, or signed in front of two witnesses, to be valid ([EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17)). Tovakin's New York trust includes the notary section.
+**Will or living trust in New York?** A will goes through Surrogate's Court after you die. A funded [living trust](living-trust.html) generally skips that. One New York twist: a living trust has to be signed and notarized, or signed in front of two witnesses, to be valid ([EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17)). Tovakin's New York trust includes the notary section. Read [how to make a living trust in New York](learn.html#how-to-make-a-living-trust-in-new-york).
 
 **Your pets.** New York law lets you set up a trust for the care of your pets ([EPTL 7-8.1](https://www.nysenate.gov/legislation/laws/EPT/7-8.1)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
 
@@ -993,7 +993,7 @@ Michigan accepts a handwritten will, called a holographic will, with or without 
 
 **Small estates.** If an estate has no real estate and is worth $50,000 or less after liens, an amount adjusted each year for inflation, heirs can collect property with a sworn statement once 28 days have passed since the death ([MCL 700.3983](https://legislature.mi.gov/Laws/MCL?objectName=mcl-700-3983)).
 
-**Will or living trust in Michigan?** A will goes through probate court after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Michigan?** A will goes through probate court after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Michigan](learn.html#how-to-make-a-living-trust-in-michigan).
 
 **Your pets.** Michigan law lets you set up a trust for the care of your pets (MCL 700.2722). Tovakin offers a [Companion Animal Trust](pet-trust.html).
 
@@ -1071,7 +1071,7 @@ Virginia accepts a will wholly in your own handwriting without witnesses at the 
 
 **Small estates.** If the personal probate estate is worth $75,000 or less, a successor can collect it by affidavit once 60 days have passed since the death. If there is a will, it must be probated first ([64.2-601](https://law.lis.virginia.gov/vacode/title64.2/chapter6/section64.2-601/)).
 
-**Will or living trust in Virginia?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Virginia?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Virginia](learn.html#how-to-make-a-living-trust-in-virginia).
 
 **Your pets.** Virginia law lets you set up a trust for the care of your animals ([64.2-726](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-726/)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
 
@@ -1151,7 +1151,7 @@ Washington has no special rule for unwitnessed handwritten wills. A handwritten 
 
 **Estate tax.** Washington has its own estate tax. For deaths from July 1, 2025 on, the exclusion amount is $3,000,000 ([Washington Department of Revenue](https://dor.wa.gov/taxes-rates/other-taxes/estate-tax-tables)).
 
-**Will or living trust in Washington?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Washington?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Washington](learn.html#how-to-make-a-living-trust-in-washington).
 
 **Your pets.** Washington law lets you set up a trust for the care of your animals ([chapter 11.118 RCW](https://app.leg.wa.gov/rcw/default.aspx?cite=11.118)). Tovakin offers a [Companion Animal Trust](pet-trust.html).
 
@@ -3207,4 +3207,378 @@ Your download comes with step-by-step [signing instructions](signing.html) for D
 - [D.C. Code 18-103](https://code.dccouncil.gov/us/dc/council/code/sections/18-103): signing and witnesses
 - [D.C. Code 18-104](https://code.dccouncil.gov/us/dc/council/code/sections/18-104): witnesses who are beneficiaries
 - [D.C. Code 20-351](https://code.dccouncil.gov/us/dc/council/code/sections/20-351): small estates
+
+=== how-to-make-a-living-trust-in-texas
+title: How to make a living trust in Texas
+category: Trust guides
+date: 2026-12-14
+summary: Texas living trust rules in plain English: signing, moving your home in, keeping your homestead exemption, and showing banks your trust.
+image: learn-trust-texas
+alt: Tovakin guide to making a living trust in Texas
+cta: Start your Texas living trust | trust.html
+---
+A Texas living trust is valid if its terms are in writing and signed by you. Texas law does not require the trust document to be notarized or witnessed. The deed that moves your home into the trust does need a notary, and it must be recorded with the county.
+
+## Texas living trust rules at a glance
+
+| Question | Texas rule | Law |
+|---|---|---|
+| What makes it valid | Written terms signed by you, the person creating the trust | [Prop. Code 112.004](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm) |
+| Notary or witnesses for the trust | Not required by Texas law | [Prop. Code 112.004](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm) |
+| Can you change or cancel it | Yes, unless the trust says it is irrevocable | [Prop. Code 112.051](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm) |
+| Moving your home in | A new deed, notarized and recorded with the county clerk | [Prop. Code 12.001](https://statutes.capitol.texas.gov/docviewer/?docName=PR.12.htm) |
+| Homestead exemption | Kept if the trust gives you the right to live in the home | [Tax Code 11.13(j)](https://statutes.capitol.texas.gov/docviewer/?docName=TX.11.htm) |
+| Proving the trust to a bank | A short certification of trust instead of the whole document | [Prop. Code 114.086](https://statutes.capitol.texas.gov/docviewer/?docName=PR.114.htm) |
+| State estate tax | None | |
+
+## Signing your Texas trust
+
+Texas enforces a trust of real estate or personal property when there is written evidence of its terms bearing your signature ([Prop. Code 112.004](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm)). No notary or witnesses are required for the trust itself. Many people sign in front of a notary anyway, because banks and title companies are used to seeing a notarized trust.
+
+A Texas trust can be revoked by the person who created it unless the trust says it is irrevocable ([Prop. Code 112.051](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm)). A revocable living trust lets you change it as your life changes.
+
+## Moving your home into the trust
+
+A trust only controls property that is actually in it. To move your Texas home in, you sign a new deed from yourself to yourself as trustee. The deed must be acknowledged before a notary to be recorded ([Prop. Code 12.001](https://statutes.capitol.texas.gov/docviewer/?docName=PR.12.htm)), and then recorded with the county clerk where the home is. Texas has no real estate transfer tax.
+
+**Your homestead exemption.** A home held in a trust can keep its residence homestead exemption when the trust is a qualifying trust. That means the trust document gives you the right to live in the home as your principal residence rent-free, apart from taxes and certain costs, and the trust acquired the home by a recorded deed ([Tax Code 11.13(j)](https://statutes.capitol.texas.gov/docviewer/?docName=TX.11.htm)).
+
+**Community property.** Texas is a [community property state](learn.html#community-property-states). Married couples often use a joint trust so both halves of their community property are covered.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings such as furniture and jewelry are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust) for each kind of property.
+
+## Showing banks your trust
+
+You don't have to hand over your whole trust. Texas lets a trustee give a short certification of trust that confirms the trust exists and who can act for it, without revealing who inherits ([Prop. Code 114.086](https://statutes.capitol.texas.gov/docviewer/?docName=PR.114.htm)).
+
+## Do you need a living trust in Texas?
+
+Texas probate is simpler than in many states, especially with an independent executor. A funded living trust can still skip probate entirely, keep your plan out of the public court file, let someone you chose step in if you can't manage your affairs, and avoid a second probate for property in another state. If a will is enough for you, see [how to make a will in Texas](learn.html#how-to-make-a-will-in-texas).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust. A notary is optional in Texas but often helpful.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Does a living trust have to be notarized in Texas?** No. Texas requires written terms signed by you. The deed for your home does need a notary.
+
+**Will I lose my homestead exemption if I put my house in a trust?** Not if the trust is a qualifying trust that gives you the right to live in the home.
+
+**Can I change my Texas living trust later?** Yes, unless the trust says it is irrevocable.
+
+**Does Texas have an estate tax?** No.
+
+## Sources
+
+- [Texas Property Code chapter 112](https://statutes.capitol.texas.gov/docviewer/?docName=PR.112.htm): sections 112.004 (written terms) and 112.051 (revoking a trust)
+- [Texas Property Code chapter 114](https://statutes.capitol.texas.gov/docviewer/?docName=PR.114.htm): section 114.086 (certification of trust)
+- [Texas Property Code chapter 12](https://statutes.capitol.texas.gov/docviewer/?docName=PR.12.htm): section 12.001 (recording deeds)
+- [Texas Tax Code chapter 11](https://statutes.capitol.texas.gov/docviewer/?docName=TX.11.htm): section 11.13(j) (homestead held in a trust)
+
+=== how-to-make-a-living-trust-in-new-york
+title: How to make a living trust in New York
+category: Trust guides
+date: 2026-12-14
+summary: New York living trust rules in plain English: signing with a notary or two witnesses, why it must say "revocable," funding rules and estate tax.
+image: learn-trust-new-york
+alt: Tovakin guide to making a living trust in New York
+cta: Start your New York living trust | trust.html
+---
+A New York living trust must be in writing and either notarized or signed in front of two witnesses. New York has two rules that catch people out: a trust is irrevocable unless it says it is revocable, and it only covers property actually transferred into it.
+
+## New York living trust rules at a glance
+
+| Question | New York rule | Law |
+|---|---|---|
+| Writing | Every lifetime trust must be in writing | [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17) |
+| Signing | Signed and acknowledged (notarized) by you and at least one trustee, or signed in front of two witnesses | [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17) |
+| Can you change or cancel it | Only if the trust expressly says it is revocable | [EPTL 7-1.16](https://www.nysenate.gov/legislation/laws/EPT/7-1.16) |
+| Changes later | In writing, signed with the same formalities unless the trust says otherwise | [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17) |
+| What it covers | Only assets actually transferred to it | [EPTL 7-1.18](https://www.nysenate.gov/legislation/laws/EPT/7-1.18) |
+| State estate tax | Yes, for estates over $7,350,000 for deaths in 2026 | [NY Tax Department](https://www.tax.ny.gov/pit/estate/etidx.htm) |
+
+## Signing your New York trust
+
+Every lifetime trust in New York must be in writing. You sign it and acknowledge it before a notary, the same way a deed is acknowledged for recording. If you are not the only trustee, at least one trustee also signs and acknowledges it. Instead of a notary, you can sign in front of two witnesses who also sign ([EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17)).
+
+**Make sure it says "revocable."** In New York, a lifetime trust is irrevocable unless it expressly says it is revocable ([EPTL 7-1.16](https://www.nysenate.gov/legislation/laws/EPT/7-1.16)). Tovakin's New York living trust includes the notary section.
+
+## Changing or revoking the trust
+
+A change or revocation must be in writing, signed by the person the trust authorizes, and acknowledged or witnessed the same way as the original, unless the trust says otherwise. If you are not the sole trustee, give written notice to another trustee ([EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17)). New York also lets you change a revocable trust through your will, if the will expressly refers to the trust ([EPTL 7-1.16](https://www.nysenate.gov/legislation/laws/EPT/7-1.16)).
+
+## Funding: New York's strict rule
+
+A New York trust is valid only as to the assets transferred into it. Simply listing an asset in the trust document is not enough ([EPTL 7-1.18](https://www.nysenate.gov/legislation/laws/EPT/7-1.18)):
+
+- **Real estate:** record a new deed into the trust with the county clerk (in New York City, the City Register).
+- **Bank, brokerage, stocks and bonds:** re-register them in the trust's or trustee's name.
+- **Other property:** sign a written assignment that describes each item specifically.
+
+See [how to fund a living trust](learn.html#how-to-fund-a-living-trust) for each kind of property.
+
+## Estate tax
+
+New York has its own estate tax. For deaths in 2026, an estate must file if the federal gross estate plus certain gifts is more than $7,350,000 ([NY Tax Department](https://www.tax.ny.gov/pit/estate/etidx.htm)). A revocable living trust on its own does not reduce estate tax, because you still control the property.
+
+## Do you need a living trust in New York?
+
+A will goes through Surrogate's Court after you die. A funded living trust generally skips that, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. It also avoids a second probate for property in another state. If a will is enough for you, see [how to make a will in New York](learn.html#how-to-make-a-will-in-new-york).
+
+## Checklist
+
+- Make sure the trust says it is revocable.
+- Sign it in front of a notary, or in front of two witnesses who also sign.
+- Record a deed for any New York real estate.
+- Re-register accounts in the trust's name.
+- Sign a written assignment that describes your other property.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Does a living trust have to be notarized in New York?** It must be notarized or signed in front of two witnesses.
+
+**Is a New York trust revocable automatically?** No. It is irrevocable unless it expressly says it is revocable.
+
+**Is listing my house in the trust enough?** No. New York requires a recorded deed into the trust.
+
+**Does a living trust avoid New York estate tax?** No. A revocable trust doesn't reduce estate tax on its own.
+
+## Sources
+
+- [EPTL 7-1.16](https://www.nysenate.gov/legislation/laws/EPT/7-1.16): trusts are irrevocable unless they say otherwise
+- [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17): signing, changing and revoking a lifetime trust
+- [EPTL 7-1.18](https://www.nysenate.gov/legislation/laws/EPT/7-1.18): funding a lifetime trust
+- [New York Department of Taxation and Finance: estate tax](https://www.tax.ny.gov/pit/estate/etidx.htm)
+
+=== how-to-make-a-living-trust-in-michigan
+title: How to make a living trust in Michigan
+category: Trust guides
+date: 2026-12-14
+summary: Michigan living trust rules in plain English: capacity, changing your trust, moving your home in without uncapping its taxable value, and certificates of trust.
+image: learn-trust-michigan
+alt: Tovakin guide to making a living trust in Michigan
+cta: Start your Michigan living trust | trust.html
+---
+A Michigan living trust needs the same mental capacity as a will, and it is revocable unless it says otherwise. Moving your home into a trust for yourself or your spouse generally doesn't uncap its taxable value, which is one of the most common worries people have.
+
+## Michigan living trust rules at a glance
+
+| Question | Michigan rule | Law |
+|---|---|---|
+| Capacity | The same capacity needed to make a will | [MCL 700.7601](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7601) |
+| What makes it valid | Intent, a definite beneficiary, and a trustee with duties | [MCL 700.7402](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7402) |
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [MCL 700.7602](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7602) |
+| Moving your home in | Not a transfer of ownership when you or your spouse are the only current beneficiaries | [MCL 211.27a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-27a) |
+| Proving the trust to a bank | A certificate of trust, signed as an affidavit | [MCL 700.7913](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7913) |
+| State estate tax | None | |
+
+## Creating your Michigan trust
+
+You need the same mental capacity to create or change a revocable trust as to make a will ([MCL 700.7601](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7601)). A trust is created when you show the intent to create it, it has a definite beneficiary, and the trustee has duties to perform. The same person cannot be both the sole trustee and the sole beneficiary ([MCL 700.7402](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7402)). Most people sign in front of a notary so banks and title companies accept it easily.
+
+## Changing or revoking the trust
+
+A Michigan trust made on or after April 1, 2010 is revocable unless it expressly says it is irrevocable. You can change or revoke it the way the trust says, or, if it names no exclusive method, with another writing that clearly shows your intent ([MCL 700.7602](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7602)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the county register of deeds.
+
+**Your taxable value.** Michigan caps how fast a home's taxable value can rise until it changes hands. A deed into a trust is not a transfer of ownership when you, your spouse or both make the transfer and the trust's only current beneficiaries are you, your spouse or both. That means the move does not uncap your taxable value ([MCL 211.27a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-27a)).
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of a copy of your trust, a trustee can give a certificate of trust in the form of an affidavit. It names the trust and trustees and confirms their powers without revealing who inherits. Someone who demands the whole trust anyway, when no law requires it, can be made to pay damages and legal fees ([MCL 700.7913](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7913)).
+
+## Do you need a living trust in Michigan?
+
+A will goes through probate court after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Michigan](learn.html#how-to-make-a-will-in-michigan).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Will putting my house in a trust uncap my property taxes in Michigan?** Not when you or your spouse are the trust's only current beneficiaries.
+
+**Can I change my Michigan living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certificate of trust is enough in most cases.
+
+**Does Michigan have an estate tax?** No.
+
+## Sources
+
+- [MCL 700.7402](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7402): requirements for creating a trust
+- [MCL 700.7601](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7601): capacity for a revocable trust
+- [MCL 700.7602](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7602): revoking or amending a trust
+- [MCL 700.7913](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-700-7913): certificate of trust
+- [MCL 211.27a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-27a): transfers that don't uncap taxable value
+
+=== how-to-make-a-living-trust-in-virginia
+title: How to make a living trust in Virginia
+category: Trust guides
+date: 2026-12-14
+summary: Virginia living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-virginia
+alt: Tovakin guide to making a living trust in Virginia
+cta: Start your Virginia living trust | trust.html
+---
+A Virginia living trust is revocable unless it expressly says otherwise, so you can change it as your life changes. Like any living trust, it only controls property you actually move into it.
+
+## Virginia living trust rules at a glance
+
+| Question | Virginia rule | Law |
+|---|---|---|
+| How a trust is created | By transferring property to a trustee, or declaring that you hold it as trustee | [Va. Code 64.2-719](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-719/) |
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Va. Code 64.2-751](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-751/) |
+| How to change it | The way the trust says, or any method that clearly shows your intent | [Va. Code 64.2-751](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-751/) |
+| Moving your home in | A new deed recorded with the circuit court clerk | |
+| Proving the trust to a bank | A certification of trust | [Va. Code 64.2-804](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-804/) |
+| State estate tax | None | |
+
+## Creating your Virginia trust
+
+A trust can be created by transferring property to a trustee, or by declaring that you hold your own property as trustee ([Va. Code 64.2-719](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-719/)). A revocable living trust usually does the second: you are the first trustee and keep managing your property. Most people sign in front of a notary so banks and title companies accept it easily.
+
+## Changing or revoking the trust
+
+A Virginia trust can be revoked or amended unless its terms expressly say it is irrevocable. You change it the way the trust says, or, if it names no method, by any method that shows clear and convincing evidence of your intent ([Va. Code 64.2-751](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-751/)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee, and record it with the clerk of the circuit court for the city or county where the home is. Ask the clerk's office about any recording fees and forms before you file.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists and who can act for it, without revealing who inherits ([Va. Code 64.2-804](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-804/)).
+
+## Do you need a living trust in Virginia?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. It also avoids a second probate for property in another state. If a will is enough for you, see [how to make a will in Virginia](learn.html#how-to-make-a-will-in-virginia).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Virginia living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Virginia have an estate tax?** No.
+
+## Sources
+
+- [Code of Virginia 64.2-719](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-719/): how a trust is created
+- [Code of Virginia 64.2-751](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-751/): revoking or amending a revocable trust
+- [Code of Virginia 64.2-804](https://law.lis.virginia.gov/vacode/title64.2/chapter7/section64.2-804/): certification of trust
+
+=== how-to-make-a-living-trust-in-washington
+title: How to make a living trust in Washington
+category: Trust guides
+date: 2026-12-14
+summary: Washington living trust rules in plain English: why it must say "revocable," moving your home in without excise tax, community property and estate tax.
+image: learn-trust-washington
+alt: Tovakin guide to making a living trust in Washington
+cta: Start your Washington living trust | trust.html
+---
+A Washington living trust must expressly say it is revocable, or you can't change or cancel it. Moving your home into a revocable trust is exempt from real estate excise tax, and Washington's own estate tax applies to estates over $3 million.
+
+## Washington living trust rules at a glance
+
+| Question | Washington rule | Law |
+|---|---|---|
+| How a trust is created | By transferring property to a trustee, or declaring that you hold it as trustee | [RCW 11.98.008](https://app.leg.wa.gov/rcw/default.aspx?cite=11.98.008) |
+| Can you change or cancel it | Only if the trust expressly says it is revocable | [RCW 11.103.030](https://app.leg.wa.gov/rcw/default.aspx?cite=11.103.030) |
+| How to change it | The way the trust says, a later will that refers to it, or a signed writing | [RCW 11.103.030](https://app.leg.wa.gov/rcw/default.aspx?cite=11.103.030) |
+| Moving your home in | Exempt from real estate excise tax | [WAC 458-61A-211](https://app.leg.wa.gov/wac/default.aspx?cite=458-61A-211) |
+| Proving the trust to a bank | A certification of trust | [RCW 11.98.075](https://app.leg.wa.gov/rcw/default.aspx?cite=11.98.075) |
+| State estate tax | Yes, for estates over $3,000,000 for deaths from July 1, 2025 | [WA Department of Revenue](https://dor.wa.gov/taxes-rates/other-taxes/estate-tax-tables) |
+
+## Creating your Washington trust
+
+A trust can be created by transferring property to a trustee, or by declaring that you hold your own property as trustee ([RCW 11.98.008](https://app.leg.wa.gov/rcw/default.aspx?cite=11.98.008)). Most people sign in front of a notary so banks and title companies accept it easily.
+
+**Make sure it says "revocable."** In Washington, you can't revoke or amend a trust unless its terms expressly say it is revocable ([RCW 11.103.030](https://app.leg.wa.gov/rcw/default.aspx?cite=11.103.030)).
+
+## Changing or revoking the trust
+
+You can change or revoke a revocable trust the way the trust says. If the trust names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or a written document you sign that shows your intent ([RCW 11.103.030](https://app.leg.wa.gov/rcw/default.aspx?cite=11.103.030)).
+
+**Joint trusts and community property.** Washington is a [community property state](learn.html#community-property-states). In a joint trust, either spouse or domestic partner can revoke as to community property, but changes need both. Married couples here also have another tool, the [community property agreement](learn.html#washington-community-property-agreements).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the county auditor. A transfer into any revocable trust is a change in form only, so it is exempt from real estate excise tax ([WAC 458-61A-211](https://app.leg.wa.gov/wac/default.aspx?cite=458-61A-211)). You still file the excise tax affidavit claiming the exemption.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee or the trust's attorney can give a certification of trust. It confirms the trust exists, who the trustee is and whether it is revocable, without revealing who inherits. Someone who demands the full trust in bad faith can be liable for damages and attorney fees ([RCW 11.98.075](https://app.leg.wa.gov/rcw/default.aspx?cite=11.98.075)).
+
+## Estate tax
+
+Washington has its own estate tax. For deaths from July 1, 2025 on, the exclusion amount is $3,000,000 ([Washington Department of Revenue](https://dor.wa.gov/taxes-rates/other-taxes/estate-tax-tables)). A revocable living trust on its own does not reduce estate tax, because you still control the property.
+
+## Do you need a living trust in Washington?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Washington](learn.html#how-to-make-a-will-in-washington).
+
+## Checklist
+
+- Make sure the trust says it is revocable.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust, with the excise tax affidavit.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Is a Washington trust revocable automatically?** No. It must expressly say it is revocable.
+
+**Do I pay excise tax to put my house in a trust?** No. A transfer into a revocable trust is exempt.
+
+**Does a living trust avoid Washington estate tax?** No. A revocable trust doesn't reduce estate tax on its own.
+
+## Sources
+
+- [RCW 11.98.008](https://app.leg.wa.gov/rcw/default.aspx?cite=11.98.008): how a trust is created
+- [RCW 11.98.075](https://app.leg.wa.gov/rcw/default.aspx?cite=11.98.075): certification of trust
+- [RCW 11.103.030](https://app.leg.wa.gov/rcw/default.aspx?cite=11.103.030): revoking or amending a trust
+- [WAC 458-61A-211](https://app.leg.wa.gov/wac/default.aspx?cite=458-61A-211): transfers into a revocable trust
+- [Washington Department of Revenue: estate tax tables](https://dor.wa.gov/taxes-rates/other-taxes/estate-tax-tables)
 `;
