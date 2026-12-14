@@ -2441,7 +2441,7 @@ West Virginia accepts a will that is wholly in your own handwriting and signed b
 
 **Small estates.** If the probate estate has no real estate and its personal property is worth $50,000 or less, a successor can file a small estate affidavit with the county clerk. The wait is 30 days after the death if the successor is named as executor in the will, and 60 days otherwise ([44-1A-2](https://code.wvlegislature.gov/44-1A-2/)).
 
-**Will or living trust in West Virginia?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in West Virginia?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in West Virginia](learn.html#how-to-make-a-living-trust-in-west-virginia).
 
 **Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and removes them as executor, trustee or guardian, unless the will says otherwise ([41-1-6](https://code.wvlegislature.gov/41-1-6/)).
 
@@ -2597,7 +2597,7 @@ Maine accepts a holographic will, witnessed or not, if your signature and the wi
 
 **Estate tax.** Maine has its own estate tax. For deaths in 2025, the exclusion amount is $7,000,000, and it is adjusted each year ([Maine Revenue Services](https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me)).
 
-**Will or living trust in Maine?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Maine?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Maine](learn.html#how-to-make-a-living-trust-in-maine).
 
 ## Signing checklist
 
@@ -2674,7 +2674,7 @@ Montana accepts a holographic will, witnessed or not, if your signature and the 
 
 **Small estates.** If the probate estate is worth $100,000 or less after liens, a successor can collect property with an affidavit once 30 days have passed since the death ([72-3-1101](https://mca.legmt.gov/bills/mca/title_0720/chapter_0030/part_0110/section_0010/0720-0030-0110-0010.html)).
 
-**Will or living trust in Montana?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Montana?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Montana](learn.html#how-to-make-a-living-trust-in-montana).
 
 ## Signing checklist
 
@@ -2748,7 +2748,7 @@ Delaware has no exception for unwitnessed handwritten wills. A will that is not 
 
 **Small estates.** If the person owned no Delaware real estate and the personal estate is worth $50,000 or less, not counting certain jointly owned property, a successor can use the small estate process once 30 days have passed since the death ([12 Del. C. 2306](https://delcode.delaware.gov/title12/c023/sc01/index.html)).
 
-**Will or living trust in Delaware?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Delaware?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Delaware](learn.html#how-to-make-a-living-trust-in-delaware).
 
 ## Signing checklist
 
@@ -3040,7 +3040,7 @@ Vermont has no special rule for unwitnessed handwritten wills. A handwritten wil
 
 **Estate tax.** Vermont has its own estate tax. For deaths from 2021 on, an estate must file if it is worth more than $5,000,000 ([Vermont Department of Taxes](https://tax.vermont.gov/individuals/estate-tax)).
 
-**Will or living trust in Vermont?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Vermont?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Vermont](learn.html#how-to-make-a-living-trust-in-vermont).
 
 ## Signing checklist
 
@@ -4589,4 +4589,346 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [Neb. Rev. Stat. 30-3854](https://nebraskalegislature.gov/laws/statutes.php?statute=30-3854): revoking or amending a trust
 - [Neb. Rev. Stat. 77-2004](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2004): inheritance tax for close relatives
+
+=== how-to-make-a-living-trust-in-west-virginia
+title: How to make a living trust in West Virginia
+category: Trust guides
+date: 2026-12-14
+summary: West Virginia living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-west-virginia
+alt: Tovakin guide to making a living trust in West Virginia
+cta: Start your West Virginia living trust | trust.html
+---
+A West Virginia living trust is revocable unless it expressly says otherwise, so you can change it as your life changes. Like any living trust, it only controls property you actually move into it.
+
+## West Virginia living trust rules at a glance
+
+| Question | West Virginia rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [W. Va. Code 44D-6-602](https://code.wvlegislature.gov/44D-6-602/) |
+| How to change it | The way the trust says, or any method that clearly shows your intent | [W. Va. Code 44D-6-602](https://code.wvlegislature.gov/44D-6-602/) |
+| Moving your home in | A new deed recorded with the county clerk | |
+| Proving the trust to a bank | A certification of trust | [W. Va. Code 44D-10-1013](https://code.wvlegislature.gov/44D-10-1013/) |
+| State estate tax | None | |
+
+## Signing your West Virginia trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. West Virginia law calls the person creating the trust the grantor. A trust is revocable unless its terms expressly say it is irrevocable ([W. Va. Code 44D-6-602](https://code.wvlegislature.gov/44D-6-602/)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no method, you can use any other method that shows clear and convincing evidence of your intent ([W. Va. Code 44D-6-602](https://code.wvlegislature.gov/44D-6-602/)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county commission where the home is. Check with your county assessor that your homestead exemption carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([W. Va. Code 44D-10-1013](https://code.wvlegislature.gov/44D-10-1013/)).
+
+## Do you need a living trust in West Virginia?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in West Virginia](learn.html#how-to-make-a-will-in-west-virginia).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my West Virginia living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does West Virginia have an estate tax?** No.
+
+## Sources
+
+- [W. Va. Code 44D-6-602](https://code.wvlegislature.gov/44D-6-602/): revoking or amending a trust
+- [W. Va. Code 44D-10-1013](https://code.wvlegislature.gov/44D-10-1013/): certification of trust
+
+=== how-to-make-a-living-trust-in-maine
+title: How to make a living trust in Maine
+category: Trust guides
+date: 2026-12-14
+summary: Maine living trust rules in plain English: changing your trust, moving your home in, certifications of trust and Maine's estate tax.
+image: learn-trust-maine
+alt: Tovakin guide to making a living trust in Maine
+cta: Start your Maine living trust | trust.html
+---
+A Maine living trust made on or after July 1, 2005 is revocable unless it expressly says otherwise. Maine also has its own estate tax, so it helps to know what a trust does and doesn't change.
+
+## Maine living trust rules at a glance
+
+| Question | Maine rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [18-B M.R.S. 602](https://legislature.maine.gov/statutes/18-B/title18-Bsec602.html) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [18-B M.R.S. 602](https://legislature.maine.gov/statutes/18-B/title18-Bsec602.html) |
+| Moving your home in | A new deed recorded at the county registry of deeds | |
+| Proving the trust to a bank | A certification of trust | [18-B M.R.S. 1013](https://legislature.maine.gov/statutes/18-B/title18-Bsec1013.html) |
+| State estate tax | Yes, $7,000,000 exclusion for deaths in 2025, adjusted yearly | [Maine Revenue Services](https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me) |
+
+## Signing your Maine trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Maine trust made on or after July 1, 2005 is revocable unless its terms expressly say it is irrevocable ([18-B M.R.S. 602](https://legislature.maine.gov/statutes/18-B/title18-Bsec602.html)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([18-B M.R.S. 602](https://legislature.maine.gov/statutes/18-B/title18-Bsec602.html)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it at the registry of deeds for the county where the home is. Check with your town assessor that your homestead exemption carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust in bad faith can be liable for damages ([18-B M.R.S. 1013](https://legislature.maine.gov/statutes/18-B/title18-Bsec1013.html)).
+
+## Estate tax
+
+Maine has its own estate tax. For deaths in 2025, the exclusion amount is $7,000,000, and it is adjusted each year ([Maine Revenue Services](https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me)). A revocable living trust doesn't reduce estate tax on its own, because you still control the property.
+
+## Do you need a living trust in Maine?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Maine](learn.html#how-to-make-a-will-in-maine).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Maine living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does a living trust avoid Maine estate tax?** No. A revocable trust doesn't reduce estate tax on its own.
+
+## Sources
+
+- [18-B M.R.S. 602](https://legislature.maine.gov/statutes/18-B/title18-Bsec602.html): revoking or amending a trust
+- [18-B M.R.S. 1013](https://legislature.maine.gov/statutes/18-B/title18-Bsec1013.html): certification of trust
+- [Maine Revenue Services: estate tax](https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me)
+
+=== how-to-make-a-living-trust-in-montana
+title: How to make a living trust in Montana
+category: Trust guides
+date: 2026-12-14
+summary: Montana living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-montana
+alt: Tovakin guide to making a living trust in Montana
+cta: Start your Montana living trust | trust.html
+---
+A Montana living trust is revocable unless it expressly says otherwise. One Montana twist: if your trust doesn't say how to change it, you change it with a writing delivered to your trustee.
+
+## Montana living trust rules at a glance
+
+| Question | Montana rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [MCA 72-38-602](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0060/section_0020/0720-0380-0060-0020.html) |
+| How to change it | The way the trust says, or a writing delivered to the trustee that clearly shows your intent | [MCA 72-38-602](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0060/section_0020/0720-0380-0060-0020.html) |
+| Moving your home in | A new deed recorded with the county clerk and recorder | |
+| Proving the trust to a bank | A certification of trust | [MCA 72-38-1013](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0100/section_0130/0720-0380-0100-0130.html) |
+| State estate tax | None | |
+
+## Signing your Montana trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Montana trust made on or after October 1, 1989 is revocable unless its terms expressly say it is irrevocable ([MCA 72-38-602](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0060/section_0020/0720-0380-0060-0020.html)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no method, you deliver a writing to the trustee that shows clear and convincing evidence of your intent ([MCA 72-38-602](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0060/section_0020/0720-0380-0060-0020.html)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the clerk and recorder of the county where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([MCA 72-38-1013](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0100/section_0130/0720-0380-0100-0130.html)).
+
+## Do you need a living trust in Montana?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Montana](learn.html#how-to-make-a-will-in-montana).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Montana living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Montana have an estate tax?** No.
+
+## Sources
+
+- [MCA 72-38-602](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0060/section_0020/0720-0380-0060-0020.html): revoking or amending a trust
+- [MCA 72-38-1013](https://mca.legmt.gov/bills/mca/title_0720/chapter_0380/part_0100/section_0130/0720-0380-0100-0130.html): certification of trust
+
+=== how-to-make-a-living-trust-in-delaware
+title: How to make a living trust in Delaware
+category: Trust guides
+date: 2026-12-14
+summary: Delaware living trust rules in plain English: the witness requirement, changing your trust, moving your home in and whether you need one.
+image: learn-trust-delaware
+alt: Tovakin guide to making a living trust in Delaware
+cta: Start your Delaware living trust | trust.html
+---
+Delaware has its own signing rule for living trusts: the trust must be signed in front of at least one disinterested witness or two credible witnesses. A notary can serve as the witness.
+
+## Delaware living trust rules at a glance
+
+| Question | Delaware rule | Law |
+|---|---|---|
+| Signing | A writing you sign, witnessed by one disinterested person or two credible people | [12 Del. C. 3545](https://delcode.delaware.gov/title12/c035/sc03/index.html) |
+| Who can witness | A notary can serve as the witness | [12 Del. C. 3545](https://delcode.delaware.gov/title12/c035/sc03/index.html) |
+| Changing or revoking | In writing, with the same signing and witness rules | [12 Del. C. 3545](https://delcode.delaware.gov/title12/c035/sc03/index.html) |
+| Moving your home in | A new deed recorded with the county recorder of deeds | |
+| State estate tax | None | |
+
+## Signing your Delaware trust
+
+In Delaware, a trust that leaves property to someone after you die must be a writing you sign, witnessed in your presence by at least one disinterested person or two credible people. A disinterested person is someone whose interest in the trust wouldn't be affected. A notary can be that witness ([12 Del. C. 3545](https://delcode.delaware.gov/title12/c035/sc03/index.html)).
+
+**Make sure it says "revocable."** Your trust should state expressly that you can revoke it.
+
+## Changing or revoking the trust
+
+Changes and revocations follow the same rule: a writing you sign, witnessed by one disinterested person or two credible people ([12 Del. C. 3545](https://delcode.delaware.gov/title12/c035/sc03/index.html)). Have a notary witness every amendment.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the recorder of deeds in the county where the home is. Ask the recorder's office about transfer tax forms before you file.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Do you need a living trust in Delaware?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Delaware](learn.html#how-to-make-a-will-in-delaware).
+
+## Checklist
+
+- Make sure the trust expressly says it is revocable.
+- Sign your trust in front of a notary or other disinterested witness.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Does a Delaware living trust need a witness?** Yes. It needs one disinterested witness or two credible witnesses, and a notary can be the witness.
+
+**How do I change it?** With a signed writing that has the same kind of witness.
+
+**Does Delaware have an estate tax?** No.
+
+## Sources
+
+- [12 Del. C. chapter 35, subchapter III](https://delcode.delaware.gov/title12/c035/sc03/index.html): section 3545 (signing, witnesses, changes and revocation)
+
+=== how-to-make-a-living-trust-in-vermont
+title: How to make a living trust in Vermont
+category: Trust guides
+date: 2026-12-14
+summary: Vermont living trust rules in plain English: changing your trust, moving your home in, certificates of trust and Vermont's estate tax.
+image: learn-trust-vermont
+alt: Tovakin guide to making a living trust in Vermont
+cta: Start your Vermont living trust | trust.html
+---
+A Vermont living trust is revocable unless it expressly says otherwise. Vermont also has its own estate tax, and a certificate of trust here is signed under oath before a notary.
+
+## Vermont living trust rules at a glance
+
+| Question | Vermont rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [14A V.S.A. 602](https://legislature.vermont.gov/statutes/section/14A/006/00602) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [14A V.S.A. 602](https://legislature.vermont.gov/statutes/section/14A/006/00602) |
+| Moving your home in | A new deed recorded with the town clerk | |
+| Proving the trust to a bank | A certificate of trust, signed under oath before a notary | [14A V.S.A. 1013](https://legislature.vermont.gov/statutes/section/14A/010/01013) |
+| State estate tax | Yes, for estates over $5,000,000 | [Vermont Department of Taxes](https://tax.vermont.gov/individuals/estate-tax) |
+
+## Signing your Vermont trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Vermont trust is revocable unless its terms expressly say it is irrevocable ([14A V.S.A. 602](https://legislature.vermont.gov/statutes/section/14A/006/00602)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([14A V.S.A. 602](https://legislature.vermont.gov/statutes/section/14A/006/00602)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the clerk of the town where the home is. Ask the town clerk about the property transfer tax return and any exemption before you file.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certificate of trust, signed under oath before a notary. It summarizes the trust and the trustee's authority to sell, lease or mortgage trust property, and people can rely on it unless they know otherwise ([14A V.S.A. 1013](https://legislature.vermont.gov/statutes/section/14A/010/01013)).
+
+## Estate tax
+
+Vermont has its own estate tax for estates worth more than $5,000,000 ([Vermont Department of Taxes](https://tax.vermont.gov/individuals/estate-tax)). A revocable living trust doesn't reduce estate tax on its own, because you still control the property.
+
+## Do you need a living trust in Vermont?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Vermont](learn.html#how-to-make-a-will-in-vermont).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Vermont living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certificate of trust is usually enough.
+
+**Does a living trust avoid Vermont estate tax?** No. A revocable trust doesn't reduce estate tax on its own.
+
+## Sources
+
+- [14A V.S.A. 602](https://legislature.vermont.gov/statutes/section/14A/006/00602): revoking or amending a trust
+- [14A V.S.A. 1013](https://legislature.vermont.gov/statutes/section/14A/010/01013): certificate of trust
+- [Vermont Department of Taxes: estate tax](https://tax.vermont.gov/individuals/estate-tax)
 `;
