@@ -60,3 +60,21 @@
 .art-table thead th { background: var(--grape-tint, #eef3fd); font-weight: 700; }
 .art-table tbody th { font-weight: 600; width: 30%; }
 .art-table tbody tr:last-child th, .art-table tbody tr:last-child td { border-bottom: 0; }
+
+/* state picker (14 Dec 2026): one "How to make a will in [state]" box on the Learn page instead of 31 list rows */
+.state-pick { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px 40px; align-items: end; background: var(--grape-tint); border-radius: var(--r-xl); padding: clamp(24px, 3.6vw, 44px); margin: 0 0 28px; }
+.sp-text { display: grid; gap: 10px; }
+.sp-title { font: 500 clamp(28px, 3.6vw, 44px)/1.08 var(--serif); letter-spacing: -0.015em; color: var(--ink); }
+.sp-text p { font-size: 17px; color: var(--ink-soft); max-width: 52ch; margin: 0; }
+.sp-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.state-pick select { min-height: 52px; min-width: 240px; padding: 0 44px 0 18px; font: 500 17px/1 var(--sans); color: var(--ink); background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%2317181c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 18px center; border: 1px solid var(--field-line); border-radius: var(--r-md); -webkit-appearance: none; appearance: none; cursor: pointer; }
+.state-pick select:focus-visible { outline: 3px solid var(--grape); outline-offset: 2px; }
+.state-pick .btn { min-height: 52px; }
+@media (max-width: 760px) {
+  .state-pick { grid-template-columns: minmax(0, 1fr); }
+  .sp-row, .state-pick select, .state-pick .btn { width: 100%; }
+}
+.sp-msg { grid-column: 1 / -1; margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--ink-soft); }
+.sp-msg:empty { display: none; }
+.sp-msg strong { color: var(--ink); }
+.sp-msg a { color: var(--grape); }

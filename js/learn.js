@@ -94,14 +94,46 @@
       '<span class="post-meta">' + esc(fmtDate(a.date)) + ' &middot; ' + a.minutes + ' min read</span></span>' +
       '<svg class="doc-go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>';
   }
+  /* STATE GUIDES (14 Dec 2026): the "State guides" articles are not listed one by one. The Learn page shows
+     one "How to make a will in [state]" picker instead, and the topic chips and list hold everything else. */
+  var STATE_CAT = 'State guides', STATE_PREFIX = 'How to make a will in ';
+  function stateName(a) { return a.title.indexOf(STATE_PREFIX) === 0 ? a.title.slice(STATE_PREFIX.length) : a.title; }
+  /* every state and DC is in the picker. A state with a guide opens it. A state Tovakin does not serve yet
+     (NOT_SERVED) shows a "not available yet" message; a served state still waiting for its guide shows "coming soon". */
+  var ALL_PLACES = ['Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware', 'Florida', 'Georgia',
+    'Hawaii', 'Idaho', 'Illinois', 'Indiana', 'Iowa', 'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland', 'Massachusetts', 'Michigan',
+    'Minnesota', 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire', 'New Jersey', 'New Mexico', 'New York',
+    'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'South Dakota',
+    'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'Washington, DC', 'West Virginia', 'Wisconsin', 'Wyoming'];
+  var NOT_SERVED = ['Alabama', 'Arizona', 'California', 'Colorado', 'Connecticut', 'Florida', 'Georgia', 'Illinois', 'Kentucky', 'Louisiana',
+    'Minnesota', 'Mississippi', 'Missouri', 'New Hampshire', 'New Jersey', 'North Carolina', 'Ohio', 'Pennsylvania', 'Rhode Island'];
+  function statePicker(states) {
+    if (!states.length) return '';
+    var byName = {};
+    states.forEach(function (a) { byName[stateName(a)] = link(a); });
+    return '<form class="state-pick" data-state-pick><div class="sp-text"><span class="post-cat">State guides</span>' +
+      '<label for="state-pick" class="sp-title">How to make a will in</label>' +
+      '<p>Witnesses, notaries, handwritten wills and small estates, explained for your state.</p></div>' +
+      '<div class="sp-row"><select id="state-pick" name="state"><option value="">Choose your state</option>' +
+      ALL_PLACES.map(function (n) {
+        var v = byName[n] || (NOT_SERVED.indexOf(n) > -1 ? 'not-served' : 'coming-soon');
+        return '<option value="' + esc(v) + '" data-name="' + esc(n) + '">' + esc(n) + '</option>';
+      }).join('') +
+      '</select><button type="submit" class="btn btn-primary">Read the guide <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>' +
+      '<p class="sp-msg" role="status" aria-live="polite"></p></form>';
+  }
   function listView() {
-    var cats = ['All'].concat(articles.map(function (a) { return a.category; }).filter(function (c, i, arr) { return arr.indexOf(c) === i; }));
+    var states = articles.filter(function (a) { return a.category === STATE_CAT; })
+      .sort(function (x, y) { return stateName(x).localeCompare(stateName(y)); });
+    var topics = articles.filter(function (a) { return a.category !== STATE_CAT; });
+    var cats = ['All'].concat(topics.map(function (a) { return a.category; }).filter(function (c, i, arr) { return arr.indexOf(c) === i; }));
     if (cats.indexOf(filter) < 0) filter = 'All';
-    var shown = articles.filter(function (a) { return filter === 'All' || a.category === filter; });
+    var shown = topics.filter(function (a) { return filter === 'All' || a.category === filter; });
     var feat = shown[0], rest = shown.slice(1);
     return '<section class="learn-hero hero-center"><div class="container"><h1>Estate planning, <em>explained plainly.</em></h1>' +
       '<p class="lead">Short, clear guides to wills, trusts and the paperwork that protects your family. General information, written for people doing this for the first time.</p></div></section>' +
       '<section class="learn-body"><div class="container">' +
+      statePicker(states) +
       '<div class="filters" role="group" aria-label="Filter by topic">' + cats.map(function (c) {
         return '<button type="button" class="chip" data-filter="' + esc(c) + '" aria-pressed="' + (c === filter ? 'true' : 'false') + '">' + esc(c) + '</button>';
       }).join('') + '</div>' +
@@ -121,7 +153,8 @@
       '<img src="' + esc(base) + '-1600.jpg' + q + '" alt="' + esc(a.alt) + '" width="1600" height="' + (PHOTO_H[a.image] || 1000) + '" decoding="async"></picture></figure>';
   }
   function articleView(a) {
-    var related = articles.filter(function (x) { return x.slug !== a.slug && x.category === a.category; }).slice(0, 2);
+    var related = a.category === STATE_CAT ? articles.filter(function (x) { return x.category !== STATE_CAT; }).slice(0, 2)
+      : articles.filter(function (x) { return x.slug !== a.slug && x.category === a.category; }).slice(0, 2);
     if (related.length < 2) related = related.concat(articles.filter(function (x) { return x.slug !== a.slug && related.indexOf(x) < 0; })).slice(0, 2);
     return '<article class="article"><div class="container narrow">' +
       '<a class="back" href="#"><svg class="ico flip" aria-hidden="true"><use href="#i-arrow"/></svg> All articles</a>' +
@@ -150,6 +183,21 @@
     }
     window.scrollTo(0, 0);
   }
+  /* the state picker: choosing a state opens its guide; the button does the same (and works for keyboard users) */
+  function goState(sel) {
+    if (!sel || !sel.value) return;
+    var msg = sel.form.querySelector('.sp-msg'), name = sel.options[sel.selectedIndex].getAttribute('data-name');
+    if (sel.value === 'not-served') {
+      msg.innerHTML = '<strong>Tovakin isn&rsquo;t available in ' + esc(name) + ' yet.</strong> We&rsquo;re working on bringing our wills and trusts to your state.';
+    } else if (sel.value === 'coming-soon') {
+      msg.innerHTML = '<strong>Our ' + esc(name) + ' guide is coming soon.</strong> Tovakin already serves ' + esc(name) + ', so you can <a href="will.html">start your will now</a>.';
+    } else { msg.innerHTML = ''; location.href = sel.value; }
+  }
+  app.addEventListener('change', function (e) { if (e.target.id === 'state-pick') goState(e.target); });
+  app.addEventListener('submit', function (e) {
+    var f = e.target.closest('[data-state-pick]');
+    if (f) { e.preventDefault(); goState(f.querySelector('select')); }
+  });
   app.addEventListener('click', function (e) {
     var b = e.target.closest('[data-filter]');
     if (b) { filter = b.getAttribute('data-filter'); app.innerHTML = listView(); }

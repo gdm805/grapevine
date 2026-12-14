@@ -166,7 +166,11 @@ def article_html(a, published, inline, version):
     c = [x.strip() for x in a['cta'].split('|')] if a['cta'] else []
     cta = (('Free to answer and read. Pay only when you download.', esc(c[1]), esc(c[0])) if len(c) == 2 and re.match(r'^[\w\-./#?=&]+$', c[1])
            else ('See what each document does, then answer a few plain questions to make yours.', 'index.html#finder', 'Compare the documents'))
-    related = [x for x in published if x['slug'] != a['slug'] and x['category'] == a['category']][:2]
+    # a state guide's "Keep reading" shows topic articles, not two other states' guides
+    if a['category'] == 'State guides':
+        related = [x for x in published if x['category'] != 'State guides'][:2]
+    else:
+        related = [x for x in published if x['slug'] != a['slug'] and x['category'] == a['category']][:2]
     if len(related) < 2:
         related = (related + [x for x in published if x['slug'] != a['slug'] and x not in related])[:2]
     return ('<article class="article"><div class="container narrow">'
