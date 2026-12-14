@@ -2520,7 +2520,7 @@ Idaho accepts a holographic will, witnessed or not, if your signature and the wi
 
 **Small estates.** If the probate estate is worth $100,000 or less after liens, a successor can collect it with an affidavit once 30 days have passed since the death ([15-3-1201](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH3/SECT15-3-1201/)).
 
-**Will or living trust in Idaho?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Idaho?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Idaho](learn.html#how-to-make-a-living-trust-in-idaho).
 
 ## Signing checklist
 
@@ -2823,7 +2823,7 @@ North Dakota accepts a holographic will, witnessed or not, if your signature and
 
 **Small estates.** If the estate is worth $100,000 or less after liens, a successor can collect personal property with an affidavit once 30 days have passed since the death ([30.1-23-01](https://ndlegis.gov/cencode/t30-1c23.pdf)).
 
-**Will or living trust in North Dakota?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in North Dakota?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in North Dakota](learn.html#how-to-make-a-living-trust-in-north-dakota).
 
 ## Signing checklist
 
@@ -2891,7 +2891,7 @@ Alaska accepts a holographic will, witnessed or not, if your signature and the w
 
 ## Will or living trust in Alaska?
 
-A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Alaska](learn.html#how-to-make-a-living-trust-in-alaska).
 
 ## Signing checklist
 
@@ -2964,7 +2964,7 @@ South Dakota accepts a holographic will, witnessed or not, if your signature and
 
 **Small estates.** If the estate is worth $100,000 or less after liens, a successor can collect property with an affidavit once 30 days have passed since the death ([29A-3-1201](https://sdlegislature.gov/Statutes/29A-3-1201)).
 
-**Will or living trust in South Dakota?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in South Dakota?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in South Dakota](learn.html#how-to-make-a-living-trust-in-south-dakota).
 
 ## Signing checklist
 
@@ -3117,7 +3117,7 @@ Wyoming accepts a holographic will that is entirely in your own handwriting and 
 
 **Small estates.** If the Wyoming estate is worth $400,000 or less after debts, heirs can collect it with an affidavit or summary distribution once 30 days have passed since the death ([W.S. 2-1-201](https://wyoleg.gov/statutes/compress/title02.pdf), [Wyoming Courts](https://www.wyocourts.gov/legal-help-by-topic/small-estates-summary-distribution/)).
 
-**Will or living trust in Wyoming?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in Wyoming?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Wyoming](learn.html#how-to-make-a-living-trust-in-wyoming).
 
 ## Signing checklist
 
@@ -3181,7 +3181,7 @@ DC has no exception for unwitnessed handwritten wills. A handwritten will must b
 
 **Small estates.** If the property subject to administration in DC is worth $80,000 or less, it can be handled as a small estate ([D.C. Code 20-351](https://code.dccouncil.gov/us/dc/council/code/sections/20-351)).
 
-**Will or living trust in DC?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+**Will or living trust in DC?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in DC](learn.html#how-to-make-a-living-trust-in-district-of-columbia).
 
 ## Signing checklist
 
@@ -4931,4 +4931,402 @@ A will goes through probate after you die. A funded living trust generally skips
 - [14A V.S.A. 602](https://legislature.vermont.gov/statutes/section/14A/006/00602): revoking or amending a trust
 - [14A V.S.A. 1013](https://legislature.vermont.gov/statutes/section/14A/010/01013): certificate of trust
 - [Vermont Department of Taxes: estate tax](https://tax.vermont.gov/individuals/estate-tax)
+
+=== how-to-make-a-living-trust-in-idaho
+title: How to make a living trust in Idaho
+category: Trust guides
+date: 2026-12-14
+summary: Idaho living trust rules in plain English: making it revocable, community property, moving your home in and certifications of trust.
+image: learn-trust-idaho
+alt: Tovakin guide to making a living trust in Idaho
+cta: Start your Idaho living trust | trust.html
+---
+An Idaho living trust lets you keep control of your property during your life and pass it on without probate. Idaho is a community property state, which matters for married couples making a joint trust.
+
+## Idaho living trust rules at a glance
+
+| Question | Idaho rule | Law |
+|---|---|---|
+| Changing or cancelling it | Make sure the trust expressly says it is revocable | |
+| Moving your home in | A new deed recorded with the county recorder | |
+| Proving the trust to a bank | A certification of trust signed by all currently acting trustees | [Idaho Code 68-115](https://legislature.idaho.gov/statutesrules/idstat/Title68/T68CH1/SECT68-115) |
+| Community property | Idaho is a community property state | |
+| State estate tax | None | |
+
+## Signing your Idaho trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily.
+
+**Make sure it says "revocable."** Your trust should state expressly that you can revoke or amend it, and how.
+
+**Community property.** Idaho is a [community property state](learn.html#community-property-states). Married couples often use a joint trust so both halves of their community property are covered.
+
+## Changing or revoking the trust
+
+Follow the method your trust describes for amendments and revocation, and put every change in a signed, dated writing.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Check with your county assessor that your homeowner's exemption carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, the trustees can give a certification of trust. It confirms the trust exists, who the trustees are, their powers and whether the trust can be revoked. It must say the trust hasn't been changed in a way that makes it wrong, and it is signed by all currently acting trustees ([Idaho Code 68-115](https://legislature.idaho.gov/statutesrules/idstat/Title68/T68CH1/SECT68-115)).
+
+## Do you need a living trust in Idaho?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Idaho](learn.html#how-to-make-a-will-in-idaho).
+
+## Checklist
+
+- Make sure the trust expressly says it is revocable.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Does an Idaho living trust need to say it is revocable?** Yes. State it expressly so you can change or cancel it.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Idaho have an estate tax?** No.
+
+## Sources
+
+- [Idaho Code 68-115](https://legislature.idaho.gov/statutesrules/idstat/Title68/T68CH1/SECT68-115): certification of trust
+
+=== how-to-make-a-living-trust-in-north-dakota
+title: How to make a living trust in North Dakota
+category: Trust guides
+date: 2026-12-14
+summary: North Dakota living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-north-dakota
+alt: Tovakin guide to making a living trust in North Dakota
+cta: Start your North Dakota living trust | trust.html
+---
+A North Dakota living trust made on or after August 1, 2007 is revocable unless it expressly says otherwise. Like any living trust, it only controls property you actually move into it.
+
+## North Dakota living trust rules at a glance
+
+| Question | North Dakota rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [N.D.C.C. 59-14-02](https://ndlegis.gov/cencode/t59c14.pdf) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [N.D.C.C. 59-14-02](https://ndlegis.gov/cencode/t59c14.pdf) |
+| Moving your home in | A new deed recorded with the county recorder | |
+| Proving the trust to a bank | A certification of trust | [N.D.C.C. 59-18-13](https://ndlegis.gov/cencode/t59c18.pdf) |
+| State estate tax | None | |
+
+## Signing your North Dakota trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A North Dakota trust made on or after August 1, 2007 is revocable unless its terms expressly say it is irrevocable ([N.D.C.C. 59-14-02](https://ndlegis.gov/cencode/t59c14.pdf)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([N.D.C.C. 59-14-02](https://ndlegis.gov/cencode/t59c14.pdf)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([N.D.C.C. 59-18-13](https://ndlegis.gov/cencode/t59c18.pdf)).
+
+## Do you need a living trust in North Dakota?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in North Dakota](learn.html#how-to-make-a-will-in-north-dakota).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my North Dakota living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does North Dakota have an estate tax?** No.
+
+## Sources
+
+- [N.D.C.C. chapter 59-14](https://ndlegis.gov/cencode/t59c14.pdf): section 59-14-02 (revoking or amending a trust)
+- [N.D.C.C. chapter 59-18](https://ndlegis.gov/cencode/t59c18.pdf): section 59-18-13 (certification of trust)
+
+=== how-to-make-a-living-trust-in-alaska
+title: How to make a living trust in Alaska
+category: Trust guides
+date: 2026-12-14
+summary: Alaska living trust rules in plain English: changing your trust (not by will), moving your home in and whether you need one.
+image: learn-trust-alaska
+alt: Tovakin guide to making a living trust in Alaska
+cta: Start your Alaska living trust | trust.html
+---
+An Alaska living trust is revocable unless it expressly says otherwise. One Alaska twist: you can't change your trust through your will. Use the method in the trust, or a signed writing delivered to your trustee.
+
+## Alaska living trust rules at a glance
+
+| Question | Alaska rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it is expressly made irrevocable | [AS 13.36.338](https://www.akleg.gov/basis/statutes.asp#13.36.338) |
+| How to change it | The way the trust says, or a signed writing (not a will) delivered to the trustee | [AS 13.36.340](https://www.akleg.gov/basis/statutes.asp#13.36.340) |
+| Moving your home in | A new deed recorded with the state recorder's office for your district | |
+| State estate tax | None | |
+
+## Signing your Alaska trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A trust made on or after August 30, 2000 is revocable unless it is expressly made irrevocable, when you live in Alaska, sign the trust there, or choose Alaska law ([AS 13.36.338](https://www.akleg.gov/basis/statutes.asp#13.36.338)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. Unless the trust makes its method exclusive, you can also sign a writing, other than a will, and deliver it to the trustee during your lifetime ([AS 13.36.340](https://www.akleg.gov/basis/statutes.asp#13.36.340)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the state recorder's office for the district where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Do you need a living trust in Alaska?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Alaska](learn.html#how-to-make-a-will-in-alaska).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Alaska trust in my will?** No. Use the trust's method or a signed writing delivered to your trustee.
+
+**Can I change my Alaska living trust later?** Yes, unless it is expressly made irrevocable.
+
+**Does Alaska have an estate tax?** No.
+
+## Sources
+
+- [AS 13.36.338](https://www.akleg.gov/basis/statutes.asp#13.36.338): presumption that a trust is revocable
+- [AS 13.36.340](https://www.akleg.gov/basis/statutes.asp#13.36.340): changing or revoking a revocable trust
+
+=== how-to-make-a-living-trust-in-south-dakota
+title: How to make a living trust in South Dakota
+category: Trust guides
+date: 2026-12-14
+summary: South Dakota living trust rules in plain English: making it revocable, moving your home in and recording a certificate of trust.
+image: learn-trust-south-dakota
+alt: Tovakin guide to making a living trust in South Dakota
+cta: Start your South Dakota living trust | trust.html
+---
+A South Dakota living trust lets you keep control of your property during your life and pass it on without probate. South Dakota also lets your trustee record a sworn certificate of trust for real estate instead of the whole trust.
+
+## South Dakota living trust rules at a glance
+
+| Question | South Dakota rule | Law |
+|---|---|---|
+| Changing or cancelling it | Make sure the trust expressly says it is revocable | |
+| Moving your home in | A new deed recorded with the county register of deeds | |
+| Proving the trust | A sworn, notarized certificate of trust | [SDCL 55-4-51](https://sdlegislature.gov/Statutes/55-4-51) |
+| Recording the certificate | It can be recorded with the register of deeds and is conclusive proof of what it says | [SDCL 55-4-51.1](https://sdlegislature.gov/Statutes/55-4-51.1) |
+| State estate tax | None | |
+
+## Signing your South Dakota trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily.
+
+**Make sure it says "revocable."** Your trust should state expressly that you can revoke or amend it, and how.
+
+## Changing or revoking the trust
+
+Follow the method your trust describes for amendments and revocation, and put every change in a signed, dated writing.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, the trustees can sign a certificate of trust under oath before a notary. It states the trust's name, the settlor, the trustees and their powers, and whether the trust is revocable, without revealing who inherits ([SDCL 55-4-51](https://sdlegislature.gov/Statutes/55-4-51)). It can be recorded with the register of deeds, and until it is amended or revoked it is conclusive proof of what it says, except against someone who knows otherwise ([SDCL 55-4-51.1](https://sdlegislature.gov/Statutes/55-4-51.1)).
+
+## Do you need a living trust in South Dakota?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in South Dakota](learn.html#how-to-make-a-will-in-south-dakota).
+
+## Checklist
+
+- Make sure the trust expressly says it is revocable.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Does a South Dakota living trust need to say it is revocable?** Yes. State it expressly so you can change or cancel it.
+
+**Do I have to record my whole trust?** No. A certificate of trust can be recorded instead.
+
+**Does South Dakota have an estate tax?** No.
+
+## Sources
+
+- [SDCL 55-4-51](https://sdlegislature.gov/Statutes/55-4-51): certificate of trust
+- [SDCL 55-4-51.1](https://sdlegislature.gov/Statutes/55-4-51.1): recording a certificate of trust
+
+=== how-to-make-a-living-trust-in-wyoming
+title: How to make a living trust in Wyoming
+category: Trust guides
+date: 2026-12-14
+summary: Wyoming living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-wyoming
+alt: Tovakin guide to making a living trust in Wyoming
+cta: Start your Wyoming living trust | trust.html
+---
+A Wyoming living trust is revocable unless it expressly says otherwise, so you can change it as your life changes. Like any living trust, it only controls property you actually move into it.
+
+## Wyoming living trust rules at a glance
+
+| Question | Wyoming rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [W.S. 4-10-602](https://wyoleg.gov/statutes/compress/title04.pdf) |
+| How to change it | The way the trust says, a signed writing, your will, or any method that clearly shows your intent | [W.S. 4-10-602](https://wyoleg.gov/statutes/compress/title04.pdf) |
+| Moving your home in | A new deed recorded with the county clerk | |
+| Proving the trust to a bank | A certification or affidavit of trust | [W.S. 4-10-1014](https://wyoleg.gov/statutes/compress/title04.pdf) |
+| State estate tax | None | |
+
+## Signing your Wyoming trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Wyoming trust is revocable unless its terms expressly say it is irrevocable, and a power to revoke includes a power to amend unless the trust says otherwise ([W.S. 4-10-602](https://wyoleg.gov/statutes/compress/title04.pdf)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can use a signed writing that expressly amends or revokes it, your will, or any other method that shows clear and convincing evidence of your intent ([W.S. 4-10-602](https://wyoleg.gov/statutes/compress/title04.pdf)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county where the home is.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification or affidavit of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([W.S. 4-10-1014](https://wyoleg.gov/statutes/compress/title04.pdf)).
+
+## Do you need a living trust in Wyoming?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Wyoming](learn.html#how-to-make-a-will-in-wyoming).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Wyoming living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Wyoming have an estate tax?** No.
+
+## Sources
+
+- [Wyoming Statutes Title 4](https://wyoleg.gov/statutes/compress/title04.pdf): sections 4-10-602 (revoking or amending a trust) and 4-10-1014 (certification of trust)
+
+=== how-to-make-a-living-trust-in-district-of-columbia
+title: How to make a living trust in Washington, DC
+category: Trust guides
+date: 2026-12-14
+summary: DC living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-district-of-columbia
+alt: Tovakin guide to making a living trust in Washington, DC
+cta: Start your DC living trust | trust.html
+---
+A DC living trust made on or after March 10, 2004 is revocable unless it expressly says otherwise. Like any living trust, it only controls property you actually move into it.
+
+## Washington, DC living trust rules at a glance
+
+| Question | Washington, DC rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [D.C. Code 19-1306.02](https://code.dccouncil.gov/us/dc/council/code/sections/19-1306.02) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [D.C. Code 19-1306.02](https://code.dccouncil.gov/us/dc/council/code/sections/19-1306.02) |
+| Moving your home in | A new deed recorded with the DC Recorder of Deeds | |
+| Proving the trust to a bank | A certification of trust | [D.C. Code 19-1310.13](https://code.dccouncil.gov/us/dc/council/code/sections/19-1310.13) |
+
+## Signing your Washington, DC trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A DC trust made on or after March 10, 2004 is revocable unless its terms expressly say it is irrevocable ([D.C. Code 19-1306.02](https://code.dccouncil.gov/us/dc/council/code/sections/19-1306.02)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([D.C. Code 19-1306.02](https://code.dccouncil.gov/us/dc/council/code/sections/19-1306.02)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the DC Recorder of Deeds. Ask the Recorder's office about transfer and recordation tax forms, and check that your homestead deduction carries over.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([D.C. Code 19-1310.13](https://code.dccouncil.gov/us/dc/council/code/sections/19-1310.13)).
+
+## Do you need a living trust in Washington, DC?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in DC](learn.html#how-to-make-a-will-in-district-of-columbia).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my DC living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+## Sources
+
+- [D.C. Code 19-1306.02](https://code.dccouncil.gov/us/dc/council/code/sections/19-1306.02): revoking or amending a trust
+- [D.C. Code 19-1310.13](https://code.dccouncil.gov/us/dc/council/code/sections/19-1310.13): certification of trust
 `;
