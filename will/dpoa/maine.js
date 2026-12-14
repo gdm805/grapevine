@@ -460,13 +460,14 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // Maine short form, 4 M.R.S. 1917(1) (individual capacity); printed name required by 1916(1)(F)
 @line State of Maine
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line Printed name: ________________________________
-@line (Stamp, if any)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp or printed name ____________________
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 @sub Notice to the Agent
 

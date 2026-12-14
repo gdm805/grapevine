@@ -450,10 +450,12 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // North Dakota short form, N.D.C.C. § 44-06.1-19(1) (individual capacity)
 @line State of North Dakota
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp [____________________]
+@line ________________________________________
+@line Title of office
+@line [My commission expires: ____________________.]
 `;

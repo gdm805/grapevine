@@ -357,11 +357,9 @@ window.TRUST_SHARED['trust_execution'] = String.raw`
 @sub Notary Acknowledgment
 
 // M.G.L. c. 222, 15(b) acknowledgment; printed name and expiration per c. 222, 8(a)
-@line Commonwealth of Massachusetts
-@line County of ____________________________
 @line On this ______ day of ____________________, 20____, before me, the undersigned notary public, ____________________________ (name of document signer) personally appeared, proved to me through satisfactory evidence of identification, which were ____________________________, to be the person whose name is signed on the preceding or attached document, and acknowledged to me that (he) (she) signed it voluntarily for its stated purpose.
 @line ________________________________________
-@line Official signature and seal of notary public
+@line (official signature and seal of notary public)
 @line Printed name: ________________________________
 @line My commission expires: ____________________
 @line (Seal)

@@ -82,10 +82,10 @@ Ark. Code § 28-73-1013.
 // Arkansas, adapted from Ark. Code 16-47-107(c) (representative capacity; no trustee form exists); seal and expiration per Ark. Code 21-14-107, 21-14-108
 @line State of Arkansas
 @line County of ____________________________
-@line On this the ______ day of __________________, 20____, before me, ____________________________, the undersigned officer, personally appeared ____________________________, known to me (or satisfactorily proven) to be the person whose name is subscribed as Trustee of {{trust_name}}, and acknowledged that he/she/they executed the same as Trustee of {{trust_name}} for the consideration, uses, and purposes therein contained.
-@line IN TESTIMONY WHEREOF, I have hereunto set my hand and official seal this ______ day of __________________, 20____.
+@line On this ______ day of __________________, 20____, before me, a Notary Public, (or before any officer within this State or without the State now qualified under existing law to take acknowledgments), appeared the within named ____________________________ [and ____________________________], to me personally well known (or satisfactorily proven to be such person), who stated and acknowledged that [he, she, or they] had so signed, executed and delivered said foregoing instrument for the consideration, uses and purposes therein mentioned and set forth.
+@line IN TESTIMONY WHEREOF, I have hereunto set my hand and official seal this ______ day of __________________, 20____
 @line ________________________________________
-@line Notary Public
+@line (Notary Public)
 @line My Commission Expires: ____________________
 @line (Seal)
 
@@ -238,7 +238,7 @@ Haw. Rev. Stat. § 554D-1013.
 // Hawaii, HRS 502-41 (form 6) and 502-42 (representative capacity); certificate elements per HRS 456-21
 @line State of Hawaii
 @line City and County of / County of ____________________________
-@line On ____________________, before me personally appeared ____________________________, to me personally known or proved to me through satisfactory evidence of identity, who, being by me duly sworn or affirmed, did say that such person executed the foregoing instrument as the free act and deed of such person, in the capacity shown, as Trustee of {{trust_name}}, having been duly authorized to execute such instrument in such capacity.
+@line On ____________________ (insert date), before me personally appeared ____________________________, to me personally known, who, being by me duly sworn (or affirmed), did say that such person executed the foregoing instrument as the free act and deed of such person, and if applicable in the capacity shown, having been duly authorized to execute such instrument in such capacity.
 @line ________________________________________
 @line Notary Public, State of Hawaii
 @line Printed Name: ____________________________
@@ -430,11 +430,9 @@ Mass. Gen. Laws ch. 203E, § 1013.
 @sub Notary Acknowledgment
 
 // M.G.L. c. 222, 15(b) acknowledgment in a representative capacity
-@line Commonwealth of Massachusetts
-@line County of ____________________________
 @line On this ______ day of ____________________, 20____, before me, the undersigned notary public, ____________________________ (name of document signer) personally appeared, proved to me through satisfactory evidence of identification, which were ____________________________, to be the person whose name is signed on the preceding or attached document, and acknowledged to me that (he) (she) signed it voluntarily for its stated purpose as Trustee for {{trust_name}}, a trust, as the voluntary act of the trust.
 @line ________________________________________
-@line Official signature and seal of notary public
+@line (official signature and seal of notary public)
 @line Printed name: ________________________________
 @line My commission expires: ____________________
 @line (Seal)
@@ -818,13 +816,13 @@ S.D. Codified Laws §§ 55-4-51 through 55-4-51.3.
 // South Dakota form, SDCL § 18-5-11 (trustee); § 18-5-13
 @line State of South Dakota
 @line County of ____________________________
-@line On this the _____ day of ____________________, 20____, before me, ____________________________, the undersigned officer, personally appeared ____________________________, Trustee of {{trust_name}}, known to me or satisfactorily proven to be the person(s) described in the foregoing instrument, and acknowledged that he, she or they executed the same in the capacity therein stated and for the purposes therein contained.
+@line On this the _____ day of ____________________, 20____, before me, ____________________________, the undersigned officer, personally appeared ____________________________, of the state, county or city as the case may be of ____________________________, known to me or satisfactorily proven to be the person described in the foregoing instrument, and acknowledged that he executed the same in the capacity therein stated and for the purposes therein contained.
 @line In witness whereof I hereunto set my hand and official seal.
 @line ________________________________________
-@line Signature of notary public
+@line ________________________________________
+@line Title of officer.
 @line Printed name: ____________________________
 @line (Seal)
-@line Title of officer: ________________________________
 @line My commission expires: ____________________
 
 
@@ -837,9 +835,9 @@ Tenn. Code Ann. § 35-15-1013.
 @sub Notary Acknowledgment
 
 // Tennessee form, T.C.A. § 66-22-114(a) (person executing in a representative capacity) (verify against official code)
-@line State of Tennessee
-@line County of ____________________________
-@line Personally appeared before me, ____________________________, a Notary Public of said County, ____________________________, with whom I am personally acquainted (or proved to me on the basis of satisfactory evidence), and who acknowledged that such person executed the within instrument for the purposes therein contained, and who further acknowledged that such person is the Trustee of {{trust_name}} and is authorized to execute this instrument as Trustee.
+@line State of Tennessee )
+@line County of ____________________________ )
+@line Personally appeared before me, ____________________________, Notary Public, ____________________________, with whom I am personally acquainted, and who acknowledged that such person executed the within instrument for the purposes therein contained, and who further acknowledged that such person is the Trustee of the maker or a constituent of the maker and is authorized by the maker or by its constituent, the constituent being authorized by the maker, to execute this instrument on behalf of the maker.
 @line Witness my hand, at office, this ______ day of __________________, 20____.
 @line ________________________________________
 @line Notary Public
@@ -876,11 +874,11 @@ Utah Code § 75B-2-1013.
 
 // Utah form, Utah Code § 46-1-6.5(3), with representative capacity as in § 57-2a-7
 @line State of Utah
+@line §
 @line County of ____________________________
-@line On this ______ day of ____________________, in the year ________, before me, ____________________________, a notary public, personally appeared ____________________________, as Trustee of {{trust_name}}, proved on the basis of satisfactory evidence to be the person(s) whose name(s) (is/are) subscribed to in this document, and acknowledged (he/she/they) executed the same as Trustee.
-@line ________________________________________
+@line On this ______ day of ____________________, in the year ________, before me, ____________________________, a notary public, personally appeared ____________________________, proved on the basis of satisfactory evidence to be the person(s) whose name(s) (is/are) subscribed to in this document, and acknowledged (he/she/they) executed the same.
+@line ( Notary's Official Seal) ________________________________________
 @line Notary Signature
-@line (Notary's Official Seal)
 
 
 [[elif signing_state=VERMONT]]

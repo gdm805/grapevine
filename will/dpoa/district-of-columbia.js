@@ -481,12 +481,14 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 
 // District of Columbia short form, D.C. Code 1-1231.15 (individual capacity)
 @line District of Columbia
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Seal)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line [Seal]
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 @sub IMPORTANT INFORMATION FOR AGENT
 

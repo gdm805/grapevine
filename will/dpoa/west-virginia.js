@@ -472,10 +472,13 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 @sub Acknowledgment
 
 // Statutory form, W. Va. Code § 39B-3-101 (acknowledgment portion, verbatim)
-@line State of West Virginia
+@line State of ____________________
 @line County of ____________________________
-@line This document was acknowledged before me on ____________________ (Date) by {{name}} (Name of Principal).
-@line ________________________________________ (Seal, if any)
+@line This document was acknowledged before me on ____________________,
+@line (Date)
+@line by {{name}}.
+@line (Name of Principal)
+@line ________________________________________(Seal, if any)
 @line Signature of Notary
 @line My commission expires: ____________________
 

@@ -602,13 +602,9 @@ The Principal executes this Advance Medical Directive voluntarily.
 
 @sub WITNESSES
 
-The Principal signed this written Advance Directive in our presence.
+The declarant signed the foregoing advance directive in my presence.
 
-@line Witness 1 Signature: ____________________
+@line (Witness) _________________________
 
-@line Date: __________
-
-@line Witness 2 Signature: ____________________
-
-@line Date: __________
+@line (Witness) _________________________
 `;

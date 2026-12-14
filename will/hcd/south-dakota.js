@@ -604,15 +604,13 @@ The Principal executes this Durable Power of Attorney for Health Care and Living
 
 @sub WITNESSES
 
-We witnessed the Principal sign or acknowledge this instrument and are adults qualified to serve under South Dakota law.
+The declarant voluntarily signed this document in my presence.
 
-@line Witness 1 Signature: ____________________
+@line Witness ____________________________________
+@line Address ____________________________________
 
-@line Date: __________
-
-@line Witness 2 Signature: ____________________
-
-@line Date: __________
+@line Witness ____________________________________
+@line Address ____________________________________
 
 [[elif exec_route=NOTARY]]
 
@@ -621,13 +619,13 @@ We witnessed the Principal sign or acknowledge this instrument and are adults qu
 // South Dakota form, SDCL § 18-5-8; notary route under SDCL §§ 59-7-2.1, 34-12D-2; § 18-5-13
 @line State of South Dakota
 @line County of ____________________________
-@line On this the _____ day of ____________________, 20____, before me, ____________________________, the undersigned officer, personally appeared {{name}}, known to me or satisfactorily proven to be the person whose name is subscribed to the within instrument and acknowledged that he or she executed the same for the purposes therein contained.
+@line On this the _____ day of ____________________, 20____, before me, ____________________________, the undersigned officer, personally appeared {{name}}, known to me or satisfactorily proven to be the person whose name ____________________ subscribed to the within instrument and acknowledged that ____________________ executed the same for the purposes therein contained.
 @line In witness whereof I hereunto set my hand and official seal.
 @line ________________________________________
-@line Signature of notary public
+@line ________________________________________
+@line Title of officer
 @line Printed name: ____________________________
 @line (Seal)
-@line Title of officer: ________________________________
 @line My commission expires: ____________________
 
 [[end]]

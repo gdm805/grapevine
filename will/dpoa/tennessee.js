@@ -456,10 +456,9 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 @sub Notary Acknowledgment
 
 // Tennessee form, T.C.A. § 66-22-107 (natural person); § 66-22-114 (verify against official code)
-@line State of Tennessee
-@line County of ____________________________
-@line Personally appeared before me, ____________________________, a Notary Public of said County, {{name}}, with whom I am personally acquainted (or proved to me on the basis of satisfactory evidence), and who acknowledged that such person executed the within instrument for the purposes therein contained.
-@line Witness my hand, at office, this ______ day of __________________, 20____.
+@line State of Tennessee )
+@line County of ____________________________ )
+@line On this ______ day of __________________, 20____, before me personally appeared {{name}}, to me known to be the person (or persons) described in and who executed the foregoing instrument, and acknowledged that such person (or persons) executed the same as such person's (or persons') free act and deed.
 @line ________________________________________
 @line Notary Public
 @line My commission expires: ____________________

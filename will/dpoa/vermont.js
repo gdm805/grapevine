@@ -474,12 +474,13 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 @sub Acknowledgment
 
 // Statutory form, 14 V.S.A. § 4051 (acknowledgment portion, verbatim)
-@line State of: Vermont
-@line County of: ____________________________
-@line This document was acknowledged before me on: (Date) ____________________
-@line by {{name}} (Name of Principal).
-@line (Seal, if any): ________________________________
-@line Signature of Notary: ________________________________
+@line State of ____________________
+@line County of ____________________________
+@line This document was acknowledged before me on ____________________(Date)
+@line by {{name}}.
+@line (Name of Principal)
+@line ________________________________________ (Seal, if any)
+@line Signature of Notary ________________________________________
 @line My commission expires: ____________________
 
 @sub IMPORTANT INFORMATION FOR AGENT

@@ -494,13 +494,13 @@ The Principal signed this Power of Attorney in our presence. Each of us is an ad
 @sub Notary Acknowledgment
 
 // Maryland short form, State Gov't 18-216(b) (individual capacity); acknowledgment required by Est. & Trusts 17-110
-@line State of Maryland
-@line County/City of ____________________________
-@line This record was acknowledged before me on the _____ day of ____________________, 20____ by {{name}}.
+@line State of Maryland.
+@line County of ____________________________.
+@line This record was acknowledged before me on the _____ day of ____________________, 20____ by {{name}}
 @line ________________________________________
 @line Signature of notarial officer
-@line Title of office: ________________________________
-@line (Stamp)
+@line Title of office
+@line Stamp
 @line My commission expires: ____________________
 
 @sub IMPORTANT INFORMATION FOR AGENT

@@ -608,21 +608,11 @@ The Principal declares that the Principal understands the nature and purpose of 
 
 @sub WITNESSES
 
-The declaration governing the withholding or withdrawal of life-sustaining treatment must be signed by the Principal, or another at the Principal's direction, and witnessed by two individuals.
+The declarant voluntarily signed this document in my presence.
 
-@line Witness 1 Signature: __________________________________
+@line Witness________________________________________
+@line Address________________________________________
 
-@line Date: __________________
-
-@line Printed Name: ___________________________________________
-
-@line Address: ________________________________________________
-
-@line Witness 2 Signature: __________________________________
-
-@line Date: __________________
-
-@line Printed Name: ___________________________________________
-
-@line Address: ________________________________________________
+@line Witness________________________________________
+@line Address________________________________________
 `;

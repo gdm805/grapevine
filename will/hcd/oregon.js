@@ -614,17 +614,21 @@ The Principal executes this Oregon Advance Directive voluntarily.
 
 [[if exec_route=WITNESSES]]
 
-@sub WITNESSES
+@sub WITNESS DECLARATION
 
-We witnessed the Principal sign or acknowledge this Advance Directive. Neither of us is the Principal’s attending physician or attending health care provider, or a health care representative or alternate health care representative named in this document. If the Principal is a resident of a long-term care facility, one of us is a person designated by the facility and qualified under the rules of the Oregon Department of Human Services.
+The person completing this form is personally known to me or has provided proof of identity, has signed or acknowledged the person’s signature on the document in my presence and appears to be not under duress and to understand the purpose and effect of this form. In addition, I am not the person’s health care representative or alternative health care representative, and I am not the person’s attending health care provider.
 
-@line Witness 1 Signature: ____________________
+@line Witness Name (print): ________________________________________
 
-@line Date: __________
+@line Signature: ________________________________________
 
-@line Witness 2 Signature: ____________________
+@line Date: ____________________
 
-@line Date: __________
+@line Witness Name (print): ________________________________________
+
+@line Signature: ________________________________________
+
+@line Date: ____________________
 
 [[elif exec_route=NOTARY]]
 
@@ -633,11 +637,10 @@ We witnessed the Principal sign or acknowledge this Advance Directive. Neither o
 // ORS 127.529 statutory form, "A. NOTARY" (signing witnessed by notary); certificate elements, ORS 194.280
 @line State of Oregon
 @line County of ____________________________
-@line Signed or attested before me on ____________________, 20____, by {{name}}.
+@line Signed or attested before me on ____________________,
+@line 2___, by {{name}}.
 @line ________________________________________
 @line Notary Public - State of Oregon
-@line (Stamp)
-@line My commission expires: ____________________
 
 [[end]]
 

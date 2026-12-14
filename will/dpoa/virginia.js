@@ -454,11 +454,15 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 @sub Notary Acknowledgment
 
 // Virginia short form, Va. Code § 55.1-621(1); § 64.2-1603; § 47.1-16
-@line Commonwealth of Virginia
-@line City/County of ____________________________
-@line The foregoing instrument was acknowledged before me this ______ day of __________________, 20____, by {{name}}.
+@line State of Virginia
+@line County or city of ____________________________
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by {{name}} (name of person acknowledged).
 @line ________________________________________
-@line Notary Public
+@line (Signature of Person Taking Acknowledgment)
+@line ________________________________________
+@line (Title or Rank)
+@line ________________________________________
+@line (Serial Number, if any)
 @line Notary registration number: ____________________
 @line My commission expires: ____________________
 @line (Seal)

@@ -646,25 +646,21 @@ I am not directly financially responsible for the principal's medical care. I am
 
 No more than one witness is an employee of a health care facility in which the principal is a patient. I am not appointed as Health Care Agent or Successor Health Care Agent by this document.
 
-@line Witness 1 Signature: ____________________
+@line Witness No. 1
 
-@line Date: __________
+@line Signature: ________________________________________   Date: ____________________
 
-@line Print Name: _____________________________
+@line Print Name: ________________________________________   Telephone: ____________________
 
-@line Telephone: ____________________
+@line Address: ________________________________________
 
-@line Address: ______________________________
+@line Witness No. 2
 
-@line Witness 2 Signature: ____________________
+@line Signature: ________________________________________   Date: ____________________
 
-@line Date: __________
+@line Print Name: ________________________________________   Telephone: ____________________
 
-@line Print Name: _____________________________
-
-@line Telephone: ____________________
-
-@line Address: ______________________________
+@line Address: ________________________________________
 
 [[if sc_optional_notary=YES]]
 
@@ -675,9 +671,10 @@ No more than one witness is an employee of a health care facility in which the p
 // S.C. Code § 62-5-504 statutory notary block kept; venue county left blank (county where the notarization takes place)
 @line COUNTY OF ____________________
 
-@line The foregoing instrument was acknowledged before me by {{name}} on _______________, 20 _________.
+@line The foregoing instrument was acknowledged before me by {{name}} on _______________, 20 _________
 
-@line Notary Public for South Carolina: ______________________________
+@line ______________________________
+@line Notary Public for South Carolina
 
 @line My Commission Expires: ______________________
 

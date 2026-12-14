@@ -612,23 +612,17 @@ The Principal declares that the Principal understands the nature and purpose of 
 
 @sub WITNESSES
 
-Each of us declares that we are at least eighteen (18) years of age; that we are not the Agent; that we are not related to the Principal by blood, marriage or adoption; that we are not entitled to any portion of the Principal's estate; and that we are not financially responsible for the Principal's health care.
+Witnessed by two individuals of lawful age who are not the agent, not related to the principal by blood, marriage or adoption, not entitled to any portion of principal's estate and not financially responsible for principal's health care;
 
-@line Witness 1 Signature: __________________________________
+@line ________________________________________
+@line Witness
+@line ________________________________________
+@line Address
 
-@line Date: __________________
-
-@line Printed Name: ___________________________________________
-
-@line Address: ________________________________________________
-
-@line Witness 2 Signature: __________________________________
-
-@line Date: __________________
-
-@line Printed Name: ___________________________________________
-
-@line Address: ________________________________________________
+@line ________________________________________
+@line Witness
+@line ________________________________________
+@line Address
 
 [[elif exec_route=NOTARY]]
 
@@ -636,13 +630,13 @@ Each of us declares that we are at least eighteen (18) years of age; that we are
 
 // K.S.A. 58-632 statutory form (notary alternative)
 @line STATE OF KANSAS )
-@line ) SS.
-@line COUNTY OF ____________________________ )
-@line This instrument was acknowledged before me on ____________________ by {{name}}.
+@line SS.
+@line COUNTY OF ____________________________)
+@line This instrument was acknowledged before me on ____________________ (date) by {{name}} (name of person) .
 @line ________________________________________
-@line Signature of notary public
+@line (Signature of notary public)
 @line (Seal, if any)
-@line My appointment expires: ____________________
+@line My appointment expires:____________________
 
 [[end]]
 `;

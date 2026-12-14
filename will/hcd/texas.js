@@ -654,7 +654,7 @@ The Principal acknowledges having read and understood the disclosure statement a
 
 @sub PRINCIPAL
 
-@line I sign my name to this Medical Power of Attorney on __________ at ______________________________ (City and State).
+@line I sign my name to this medical power of attorney on __________ day of __________ (month, year) at ______________________________ (City and State).
 
 @line Signature: ______________________________
 
@@ -670,7 +670,7 @@ The Principal acknowledges having read and understood the disclosure statement a
 @line This instrument was acknowledged before me on ____________________ (date) by {{name}} (name of person acknowledging).
 @line ________________________________________
 @line NOTARY PUBLIC, State of Texas
-@line Notary's printed name:
+@line Notary’s printed name:
 @line ________________________________________
 @line My commission expires:
 @line ________________________________________
@@ -681,27 +681,23 @@ The Principal acknowledges having read and understood the disclosure statement a
 
 @sub STATEMENT OF FIRST WITNESS.
 
-I am not the person appointed as agent by this document. I am not related to the principal by blood or marriage. I would not be entitled to any portion of the principal's estate on the principal's death. I am not the attending physician of the principal or an employee of the attending physician. I have no claim against any portion of the principal's estate on the principal's death.
+I am not the person appointed as agent by this document. I am not related to the principal by blood or marriage. I would not be entitled to any portion of the principal’s estate on the principal’s death. I am not the attending physician of the principal or an employee of the attending physician. I have no claim against any portion of the principal’s estate on the principal’s death.
 
 Furthermore, if I am an employee of a health care facility in which the principal is a patient, I am not involved in providing direct patient care to the principal and am not an officer, director, partner, or business office employee of the health care facility or of any parent organization of the health care facility.
 
-@line Signature: ________________________________________________
+@line Signature:________________________________________________
 
-@line Print Name: ___________________________________
+@line Print Name:___________________________________ Date:______
 
-@line Date: ______
-
-@line Address: __________________________________________________
+@line Address:__________________________________________________
 
 @sub SIGNATURE OF SECOND WITNESS.
 
-@line Signature: ________________________________________________
+@line Signature:________________________________________________
 
-@line Print Name: ___________________________________
+@line Print Name:___________________________________ Date:______
 
-@line Date: ______
-
-@line Address: __________________________________________________
+@line Address:__________________________________________________
 
 [[end]]
 `;

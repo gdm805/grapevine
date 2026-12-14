@@ -462,10 +462,12 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // K.S.A. 58-652(a)(3); short form K.A.R. 7-43-17(a)(1) (verify against official code)
 @line State of Kansas
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of person(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Official stamp)
-@line Title of office: ________________________________
+@line [official Stamp]
+@line ________________________________________
+@line Title of office
 @line My commission expires: ____________________
 `;

@@ -642,25 +642,23 @@ The Principal declares that the Principal understands the nature and purpose of 
 
 I swear under penalty of perjury under AS 11.56.200 that the principal is personally known to me, that the principal signed or acknowledged this durable power of attorney for health care in my presence, that the principal appears to be of sound mind and under no duress, fraud, or undue influence, and that I am not (1) a health care provider employed at the health care institution or health care facility where the principal is receiving health care; (2) an employee of the health care provider providing health care to the principal; (3) an employee of the health care institution or health care facility where the principal is receiving health care; (4) the person appointed as agent by this document; (5) related to the principal by blood, marriage, or adoption; or (6) entitled to a portion of the principal’s estate upon the principal’s death under a will or codicil.
 
-@line Date: __________________
+@line ________________________________________
+@line (date) (signature of witness)
+@line ________________________________________
+@line (printed name of witness)
+@line ________________________________________
+@line (address) (city) (state) (zip code)
 
-@line Signature of Witness: _________________________________
+@sub WITNESS WHO MAY BE RELATED TO OR A DEVISEE OF THE PRINCIPAL
 
-@line Printed Name: ___________________________________________
+I swear under penalty of perjury under AS 11.56.200 that the principal is personally known to me, that the principal signed or acknowledged this durable power of attorney for health care in my presence, that the principal appears to be of sound mind and under no duress, fraud, or undue influence, and that I am not (1) a health care provider employed at the health care institution or health care facility where the principal is receiving health care; (2) an employee of the health care provider who is providing health care to the principal; (3) an employee of the health care institution or health care facility where the principal is receiving health care; or (4) the person appointed as agent by this document.
 
-@line Address: ________________________________________________
-
-@sub SECOND WITNESS
-
-I swear under penalty of perjury under AS 11.56.200 that the principal is personally known to me, that the principal signed or acknowledged this durable power of attorney for health care in my presence, that the principal appears to be of sound mind and under no duress, fraud, or undue influence, and that I am not a health care provider or facility employee disqualified by Alaska law or the person appointed as agent by this document.
-
-@line Date: __________________
-
-@line Signature of Witness: _________________________________
-
-@line Printed Name: ___________________________________________
-
-@line Address: ________________________________________________
+@line ________________________________________
+@line (date) (signature of witness)
+@line ________________________________________
+@line (printed name of witness)
+@line ________________________________________
+@line (address) (city) (state) (zip code)
 
 [[elif exec_route=NOTARY]]
 

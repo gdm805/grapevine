@@ -2698,7 +2698,7 @@ We, the undersigned witnesses, declare that {{name}} signed or acknowledged this
 
 @sub Self-Proving Affidavit
 
-@line State of Wisconsin
+@line State of ____________________
 @line County of ____________________
 
 I, {{name}}, the testator, sign my name to this instrument this _____ day of ____________________, and being first duly sworn, declare to the undersigned authority all of the following:
@@ -2711,7 +2711,7 @@ I, {{name}}, the testator, sign my name to this instrument this _____ day of ___
 
 4. I am 18 years of age or older, of sound mind and under no constraint or undue influence.
 
-@sign Testator
+@line Testator: ________________________________________
 
 We, ____________________, ____________________, the witnesses, being first duly sworn, sign our names to this instrument and declare to the undersigned authority all of the following:
 
@@ -2723,9 +2723,9 @@ We, ____________________, ____________________, the witnesses, being first duly 
 
 4. To the best of our knowledge, the testator is 18 years of age or older, of sound mind and under no constraint or undue influence.
 
-@sign Witness
+@line Witness: ________________________________________
 
-@sign Witness
+@line Witness: ________________________________________
 
 Subscribed and sworn to before me by {{name}}, the testator, and by ____________________, and ____________________, witnesses, this _____ day of ____________________, ________.
 
@@ -2733,7 +2733,7 @@ Subscribed and sworn to before me by {{name}}, the testator, and by ____________
 
 @line (Signed): ________________________________________
 
-@sign (Official capacity of officer)
+@line (Official capacity of officer): ________________________________________
 
 @line My commission expires: ____________________
 

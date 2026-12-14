@@ -602,21 +602,13 @@ I declare that I understand the nature and purpose of this Health Care Proxy and
 
 @sub STATEMENT BY WITNESSES
 
-I declare that the person who signed this document is personally known to me and appears to be of sound mind and acting of his or her own free will. The Principal signed, or asked another to sign, this document in my presence. I am not the person appointed as agent by this document.
+I declare that the person who signed or asked another to sign this document is personally known to me and appears to be of sound mind and acting willingly and free from duress. He or she signed (or asked another to sign for him or her) this document in my presence and that person signed in my presence. I am not the person appointed as agent by this document.
 
-@line Witness 1 Signature: ____________________
+@line Witness: ________________________________________
 
-@line Date: __________
+@line Address: ________________________________________
 
-@line Print Name: _____________________________
+@line Witness: ________________________________________
 
-@line Address: ______________________________
-
-@line Witness 2 Signature: ____________________
-
-@line Date: __________
-
-@line Print Name: _____________________________
-
-@line Address: ______________________________
+@line Address: ________________________________________
 `;

@@ -474,11 +474,12 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // Montana short form, MCA 1-5-610(1) (individual capacity)
 @line State of Montana
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on (date) ____________________ by (name(s) of individual(s)) {{name}}
 @line ________________________________________
-@line Signature of notarial officer
-@line (Official stamp)
-@line Printed name and title of officer (if not shown in stamp): ________________________________
+@line (Signature of notarial officer)
+@line (Official Stamp)
+@line ________________________________________
+@line (Printed name and title of officer (if not shown in stamp))
 
 @sub IMPORTANT INFORMATION FOR AGENT
 

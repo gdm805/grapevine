@@ -634,7 +634,7 @@ I declare under penalty of perjury that the principal is personally known to me,
 
 @line Address: ________________________________________________
 
-AT LEAST ONE OF THE ABOVE WITNESSES MUST ALSO SIGN THE FOLLOWING DECLARATION.
+(AT LEAST ONE OF THE ABOVE WITNESSES MUST ALSO SIGN THE FOLLOWING DECLARATION.)
 
 I declare under penalty of perjury that I am not related to the principal by blood, marriage or adoption and that to the best of my knowledge, I am not entitled to any part of the estate of the principal upon the death of the principal under a will now existing or by operation of law.
 
@@ -647,11 +647,12 @@ I declare under penalty of perjury that I am not related to the principal by blo
 // NRS 162A.790(2)(a); short form NRS 240.166
 @line State of Nevada
 @line County of ____________________________
-@line This instrument was acknowledged before me on ____________________ by {{name}}.
+@line This instrument was acknowledged before me on ____________________ (date) by {{name}} (name(s) of person(s)).
 @line ________________________________________
-@line Signature of notarial officer
+@line (Signature of notarial officer)
 @line (Seal, if any)
-@line Title and rank (optional): ________________________________
+@line ________________________________________
+@line (Title and rank (optional))
 
 [[end]]
 `;

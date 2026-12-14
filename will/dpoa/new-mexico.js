@@ -474,11 +474,13 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // New Mexico short form, NMSA 1978 § 14-14A-15(A) (individual capacity)
 @line State of New Mexico
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
+@line Stamp
+@line ________________________________________
+@line Title of office
 @line Commission number: ____________________
 @line My commission expires: ____________________
 

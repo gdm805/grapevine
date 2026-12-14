@@ -608,15 +608,35 @@ The Principal executes this Health Care Directive voluntarily.
 
 @sub STATEMENT OF WITNESSES
 
-We verify the Principal’s signature and declare that we are each at least eighteen years of age. Neither of us is the Agent or alternate Agent; the Principal’s spouse or heir; related to the Principal by blood, marriage, or adoption; entitled to any part of the Principal’s estate or a creditor with a claim against it; directly financially responsible for the Principal’s medical care; or the Principal’s attending physician. At least one of us is not a health care provider giving direct care to the Principal or an employee of such a provider.
+Witness One:
 
-@line Witness 1 Signature: ____________________
+(1) In my presence on ____________________ (date), {{name}} (name of declarant) acknowledged the declarant's signature on this document or acknowledged that the declarant directed the individual signing this document to sign on the declarant's behalf.
 
-@line Date: __________
+(2) I am at least eighteen years of age.
 
-@line Witness 2 Signature: ____________________
+(3) If I am a health care provider or an employee of a health care provider giving direct care to the declarant, I must initial this box: [ ].
 
-@line Date: __________
+I certify that the information in (1) through (3) is true and correct.
+
+@line ________________________________________
+@line (Signature of Witness One)
+@line ________________________________________
+@line (Address)
+
+Witness Two:
+
+(1) In my presence on ____________________ (date), {{name}} (name of declarant) acknowledged the declarant's signature on this document or acknowledged that the declarant directed the individual signing this document to sign on the declarant's behalf.
+
+(2) I am at least eighteen years of age.
+
+(3) If I am a health care provider or an employee of a health care provider giving direct care to the declarant, I must initial this box: [ ].
+
+I certify that the information in (1) through (3) is true and correct.
+
+@line ________________________________________
+@line (Signature of Witness Two)
+@line ________________________________________
+@line (Address)
 
 [[elif exec_route=NOTARY]]
 
@@ -628,12 +648,14 @@ The notary verifies the Principal’s signature and is not the Agent or alternat
 // North Dakota short form, N.D.C.C. § 44-06.1-19(1)
 @line State of North Dakota
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp [____________________]
+@line ________________________________________
+@line Title of office
+@line [My commission expires: ____________________.]
 
 [[end]]
 `;

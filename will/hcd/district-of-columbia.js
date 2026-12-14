@@ -618,23 +618,33 @@ BY MY SIGNATURE I INDICATE THAT I UNDERSTAND THE PURPOSE AND EFFECT OF THIS DOCU
 
 @sub WITNESSES
 
-I declare that the person who signed or acknowledged this document is personally known to me, that the person signed or acknowledged this Durable Power of Attorney for Health Care in my presence, and that the person appears to be of sound mind and under no duress, fraud, or undue influence. I am not the person appointed as the attorney in fact by this document, nor am I the health-care provider of the Principal or an employee of the health-care provider of the Principal.
+I declare that the person who signed or acknowledged this document is personally known to me, that the person signed or acknowledged this durable power of attorney for health care in my presence, and that the person appears to be of sound mind and under no duress, fraud, or undue influence. I am not the person appointed as the attorney in fact by this document, nor am I the health-care provider of the principal or an employee of the health-care provider of the principal.
 
-@line First Witness Signature: ____________________
+@line First Witness
 
-@line Date: __________
-
-@line Home Address: ______________________________
-
-@line Second Witness Signature: ____________________
-
-@line Date: __________
+@line Signature: ______________________________
 
 @line Home Address: ______________________________
 
-@sub ADDITIONAL DECLARATION — AT LEAST ONE WITNESS
+@line Print Name: ______________________________
 
-I further declare that I am not related to the Principal by blood, marriage, or adoption, and, to the best of my knowledge, I am not entitled to any part of the estate of the Principal under a currently existing will or by operation of law.
+@line Date: __________
+
+@line Second Witness
+
+@line Signature: ______________________________
+
+@line Home Address: ______________________________
+
+@line Print Name: ______________________________
+
+@line Date: __________
+
+(AT LEAST 1 OF THE WITNESSES LISTED ABOVE SHALL ALSO SIGN THE FOLLOWING DECLARATION.)
+
+I further declare that I am not related to the principal by blood, marriage or adoption, and, to the best of my knowledge, I am not entitled to any part of the estate of the principal under a currently existing will or by operation of law.
+
+@line Signature: ______________________________
 
 @line Signature: ______________________________
 `;

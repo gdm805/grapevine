@@ -474,12 +474,13 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // Iowa short form, Iowa Code 9B.16(1) (individual capacity)
 @line State of Iowa
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ (Date) by {{name}} (Name(s) of individual(s))
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 @sub IMPORTANT INFORMATION FOR AGENT
 

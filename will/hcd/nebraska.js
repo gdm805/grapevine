@@ -628,27 +628,29 @@ The Principal declares that the Principal understands the nature and purpose of 
 
 We declare that the principal is personally known to us, that the principal signed or acknowledged his or her signature on this power of attorney for health care in our presence, that the principal appears to be of sound mind and not under duress or undue influence, and that neither of us nor the principal's attending physician is the person appointed as attorney in fact by this document.
 
-@line Witness 1 Signature/Date: ______________________________
-
-@line Printed Name: ___________________________________________
-
-@line Witness 2 Signature/Date: ______________________________
-
-@line Printed Name: ___________________________________________
+@line Witnessed By:
+@line ________________________________________
+@line (Signature of Witness/Date)
+@line ________________________________________
+@line (Printed Name of Witness)
+@line ________________________________________
+@line (Signature of Witness/Date)
+@line ________________________________________
+@line (Printed Name of Witness)
 
 [[elif exec_route=NOTARY]]
 
 @sub NOTARIAL ACKNOWLEDGMENT
 
 // Neb. Rev. Stat. 30-3408(1) statutory form (notary alternative); 30-3404
-@line State of Nebraska, )
-@line ) ss.
-@line County of ____________________________ )
-@line On this ____ day of __________________, 20____, before me, ______________________________, a notary public in and for __________________ County, personally came {{name}}, personally to me known to be the identical person whose name is affixed to the above power of attorney for health care as principal, and I declare that he or she appears in sound mind and not under duress or undue influence, that he or she acknowledges the execution of the same to be his or her voluntary act and deed, and that I am not the attorney in fact or successor attorney in fact designated by this power of attorney for health care.
+@line State of Nebraska,)
+@line )
+@line ss.
+@line County of ____________________________ .)
+@line On this ____ day of __________________ 20____, before me, ______________________________, a notary public in and for __________________ County, personally came {{name}}, personally to me known to be the identical person whose name is affixed to the above power of attorney for health care as principal, and I declare that he or she appears in sound mind and not under duress or undue influence, that he or she acknowledges the execution of the same to be his or her voluntary act and deed, and that I am not the attorney in fact or successor attorney in fact designated by this power of attorney for health care.
 @line Witness my hand and notarial seal at ______________________________ in such county the day and year last above written.
 @line ________________________________________
-@line Seal
-@line Signature of Notary Public
+@line Seal       Signature of Notary Public
 
 [[end]]
 `;

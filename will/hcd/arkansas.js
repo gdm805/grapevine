@@ -639,10 +639,10 @@ The Directive above was signed or acknowledged in our presence by {{name}} as th
 // Arkansas, Ark. Code 16-47-107(b) (individual acknowledgment); seal and expiration per Ark. Code 21-14-107, 21-14-108
 @line State of Arkansas
 @line County of ____________________________
-@line On this ______ day of __________________, 20____, before me, a Notary Public, appeared the within named {{name}}, to me personally well known (or satisfactorily proven to be such person), who stated and acknowledged that he/she/they had so signed, executed and delivered said foregoing instrument for the consideration, uses and purposes therein mentioned and set forth.
-@line IN TESTIMONY WHEREOF, I have hereunto set my hand and official seal this ______ day of __________________, 20____.
+@line On this ______ day of __________________, 20____, before me, a Notary Public, (or before any officer within this State or without the State now qualified under existing law to take acknowledgments), appeared the within named {{name}} [and ____________________________], to me personally well known (or satisfactorily proven to be such person), who stated and acknowledged that [he, she, or they] had so signed, executed and delivered said foregoing instrument for the consideration, uses and purposes therein mentioned and set forth.
+@line IN TESTIMONY WHEREOF, I have hereunto set my hand and official seal this ______ day of __________________, 20____
 @line ________________________________________
-@line Notary Public
+@line (Notary Public)
 @line My Commission Expires: ____________________
 @line (Seal)
 

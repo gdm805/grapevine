@@ -667,7 +667,7 @@ I declare under penalty of false swearing pursuant to section 710-1062, Hawaii R
 // Hawaii, HRS 502-41 (form 6) and 502-42 (individual acknowledgment); certificate elements per HRS 456-21
 @line State of Hawaii
 @line City and County of / County of ____________________________
-@line On ____________________, before me personally appeared {{name}}, to me personally known or proved to me through satisfactory evidence of identity, who, being by me duly sworn or affirmed, did say that such person executed the foregoing instrument as the free act and deed of such person.
+@line On ____________________ (insert date), before me personally appeared {{name}}, to me personally known, who, being by me duly sworn (or affirmed), did say that such person executed the foregoing instrument as the free act and deed of such person, and if applicable in the capacity shown, having been duly authorized to execute such instrument in such capacity.
 @line ________________________________________
 @line Notary Public, State of Hawaii
 @line Printed Name: ____________________________

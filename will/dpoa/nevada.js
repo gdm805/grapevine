@@ -480,11 +480,12 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // Nevada short form, NRS 240.166 (individual capacity)
 @line State of Nevada
 @line County of ____________________________
-@line This instrument was acknowledged before me on ____________________ by {{name}}.
+@line This instrument was acknowledged before me on ____________________ (date) by {{name}} (name(s) of person(s)).
 @line ________________________________________
-@line Signature of notarial officer
+@line (Signature of notarial officer)
 @line (Seal, if any)
-@line Title and rank (optional): ________________________________
+@line ________________________________________
+@line (Title and rank (optional))
 
 [[if covered_facility]]
 

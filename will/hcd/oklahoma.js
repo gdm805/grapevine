@@ -602,15 +602,17 @@ The Principal executes this Health Care Power of Attorney and Advance Directive 
 
 @sub WITNESSES
 
-The Principal signed or acknowledged this Directive in our presence. We are each at least eighteen years of age, and neither of us is a legatee, devisee, or heir at law of the Principal.
+This advance directive was signed in my presence.
 
-@line Witness 1 Signature: ____________________
+@line ________________________________________
+@line Witness
+@line ________________________________________
+@line Oklahoma Residence
 
-@line Date: __________
-
-@line Witness 2 Signature: ____________________
-
-@line Date: __________
+@line ________________________________________
+@line Witness
+@line ________________________________________
+@line Oklahoma Residence
 
 This two-witness execution is intended to satisfy the current Oklahoma Advance Directive Act component through June 30, 2027.
 `;

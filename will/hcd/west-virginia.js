@@ -610,25 +610,22 @@ The Principal executes this Combined Medical Power of Attorney and Living Will v
 
 @sub WITNESSES
 
-I did not sign the Principal’s signature above. I am at least 18 years of age and am not related to the Principal by blood or marriage. I am not entitled to any portion of the estate of the Principal or, to the best of my knowledge, under any will or codicil, nor legally responsible for the costs of the Principal’s medical or other care. I am not the Principal’s attending physician, nor am I the representative or successor representative of the Principal.
+I did not sign the principal’s signature above. I am at least 18 years of age and am not related to the principal by blood or marriage. I am not entitled to any portion of the estate of the principal or to the best of my knowledge under any will of the principal or codicil thereto, nor legally responsible for the costs of the principal’s medical or other care. I am not the principal’s attending physician, nor am I the representative or successor representative of the principal.
 
-@line Witness 1 Signature: ____________________
+@line _______________________________ ________________________
+@line Witness: DATE
 
-@line Date: __________
-
-@line Witness 2 Signature: ____________________
-
-@line Date: __________
+@line _______________________________ ________________________
+@line Witness: DATE
 
 @sub NOTARIAL ACKNOWLEDGMENT
 
 // Statutory form, W. Va. Code § 16-30-4(i); stamp required by § 39-4-15(b)
-@line STATE OF WEST VIRGINIA
+@line STATE OF ____________________________
 @line COUNTY OF ____________________________
-@line I, ______________________________, a Notary Public of said county, do certify that {{name}}, as Principal, and ____________________ and ____________________, as witnesses, whose names are signed to the writing above bearing date on the _____ day of ______________, 20___, have this day acknowledged the same before me.
+@line I, ______________________________, a Notary Public of said county, do certify that {{name}}, as principal, and ____________________ and ____________________, as witnesses, whose names are signed to the writing above bearing date on the _____ day of ______________, 20___, have this day acknowledged the same before me.
 @line Given under my hand this _____ day of _________________, 20___.
-@line My commission expires: ______________________________
+@line My commission expires:______________________________
 @line ________________________________________
 @line Signature of Notary Public
-@line (Stamp)
 `;

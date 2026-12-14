@@ -472,12 +472,15 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 @sub Notary Acknowledgment
 
 // Nebraska Statutory Short Form of Acknowledgment, Neb. Rev. Stat. 64-206(1)
-@line State of Nebraska
-@line County of ____________________________
-@line The foregoing instrument was acknowledged before me this ____________________ by {{name}}.
+@line State of Nebraska.
+@line County of ____________________________.
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by {{name}} (name of person acknowledged).
 @line ________________________________________
-@line Signature of notary public
-@line Title or rank: ________________________________
+@line (Signature of Person Taking Acknowledgment)
+@line ________________________________________
+@line (Title or Rank)
+@line ________________________________________
+@line (Serial Number, if any)
 @line (Seal)
 @line My commission expires: ____________________
 

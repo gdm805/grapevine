@@ -472,10 +472,13 @@ The Principal signed or acknowledged this Power of Attorney in my presence, and 
 // South Carolina statutory short form, S.C. Code § 26-3-70(1); required by § 62-8-105(3) via § 30-5-30
 @line State of South Carolina
 @line County of ____________________________
-@line The foregoing instrument was acknowledged before me this ____________________ by {{name}}.
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by {{name}} (name of person acknowledged).
 @line ________________________________________
-@line Signature of notary public
-@line Notary Public for South Carolina
+@line (Signature of Person Taking Acknowledgment)
+@line ________________________________________
+@line (Title or Rank)
+@line ________________________________________
+@line (Serial Number, if any)
 @line Printed name: ____________________________
 @line My commission expires: ____________________
 @line (Seal)

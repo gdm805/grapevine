@@ -135,14 +135,13 @@ Section 5-1511 of the General Obligations Law describes the manner in which you 
 @line {{name}}
 
 @line (acknowledgment)
-@line STATE OF NEW YORK )
-@line ) ss.:
-@line COUNTY OF ______________________ )
+@line State of New York }ss.:
+@line County of ______________________}
 
-On the ______ day of ______________ in the year ______, before me, the undersigned, personally appeared {{name}}, personally known to me or proved to me on the basis of satisfactory evidence to be the individual whose name is subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity, and that by his/her/their signature on the instrument, the individual, or the person upon behalf of which the individual acted, executed the instrument.
+On the ______ day of ______________ in the year ______ before me, the undersigned, personally appeared {{name}}, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
 
 @line __________________________________________
-@line Notary Public
+@line (Signature and office of individual taking acknowledgement.)
 
 (n) **SIGNATURES OF WITNESSES:**
 
@@ -206,14 +205,13 @@ In Witness Whereof I have hereunto signed my name on ________________ 20_____.
 [[end]]
 
 @line (acknowledgment(s))
-@line STATE OF NEW YORK )
-@line ) ss.:
-@line COUNTY OF ______________________ )
+@line State of New York }ss.:
+@line County of ______________________}
 
-On the ______ day of ______________ in the year ______, before me, the undersigned, personally appeared {{agent_names}}, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
+On the ______ day of ______________ in the year ______ before me, the undersigned, personally appeared {{agent_names}}, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
 
 @line __________________________________________
-@line Notary Public
+@line (Signature and office of individual taking acknowledgement.)
 
 [[if has_successors]]
 (q) **SUCCESSOR AGENT'S SIGNATURE AND ACKNOWLEDGMENT OF APPOINTMENT:**
@@ -229,14 +227,13 @@ In Witness Whereof I have hereunto signed my name on ________________ 20_____.
 [[end]]
 
 @line (acknowledgment(s))
-@line STATE OF NEW YORK )
-@line ) ss.:
-@line COUNTY OF ______________________ )
+@line State of New York }ss.:
+@line County of ______________________}
 
-On the ______ day of ______________ in the year ______, before me, the undersigned, personally appeared {{successor_names}}, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
+On the ______ day of ______________ in the year ______ before me, the undersigned, personally appeared {{successor_names}}, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
 
 @line __________________________________________
-@line Notary Public
+@line (Signature and office of individual taking acknowledgement.)
 [[else]]
 (q) **SUCCESSOR AGENT'S SIGNATURE AND ACKNOWLEDGMENT OF APPOINTMENT:** Intentionally Omitted.
 [[end]]

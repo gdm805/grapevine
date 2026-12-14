@@ -610,21 +610,15 @@ The Principal declares that the Principal understands the nature and purpose of 
 
 The Declarant signed or acknowledged signing this document in my presence and, based upon personal observation, appears to be emotionally and mentally competent to make this advance directive.
 
-@line Witness 1 Signature: __________________________________
+@line ________________________________________   ____________________
+@line (Signature of Witness)   (Date)
+@line ________________________________________
+@line Telephone Number(s)
 
-@line Date: __________________
+@line ________________________________________   ____________________
+@line (Signature of Witness)   (Date)
+@line ________________________________________
+@line Telephone Number(s)
 
-@line Printed Name: ___________________________________________
-
-@line Telephone Number(s): ___________________________________
-
-@line Witness 2 Signature: __________________________________
-
-@line Date: __________________
-
-@line Printed Name: ___________________________________________
-
-@line Telephone Number(s): ___________________________________
-
-Anyone selected as a health care agent may not be a witness. At least one witness must be someone who will not knowingly inherit anything from the Principal or otherwise knowingly gain a financial benefit from the Principal's death.
+(Note: Anyone selected as a health care agent in Part I may not be a witness. Also, at least one of the witnesses must be someone who will not knowingly inherit anything from the Declarant or otherwise knowingly gain a financial benefit from the Declarant’s death. Maryland law does not require this document to be notarized.)
 `;

@@ -621,11 +621,12 @@ I declare under penalty of perjury under the laws of Wyoming that the person who
 // W.S. 35-22-403(b); Wyoming short form, W.S. 32-3-115(a)(i); § 32-3-114
 @line State of Wyoming
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ (date) by {{name}} (name(s) of person(s)).
 @line ________________________________________
-@line (Stamp)  Signature of notarial officer
-@line Title (and Rank): ________________________________
-@line My commission expires: ____________________
+@line (Stamp) (Signature of notarial officer)
+@line ________________________________________
+@line Title (and Rank)
+@line [My commission expires: ____________________]
 
 [[end]]
 `;

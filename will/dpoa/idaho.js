@@ -474,7 +474,8 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // Idaho short form, Idaho Code 51-116(1) (individual capacity)
 @line State of Idaho
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notary public
 @line (Stamp)

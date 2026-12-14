@@ -472,9 +472,12 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 @sub Acknowledgment
 
 // Statutory form, Utah Code § 75A-2-301 (acknowledgment portion, verbatim)
-@line State of Utah
+@line State of ____________________
 @line County of ____________________________
-@line This document was acknowledged before me on ____________________ (Date) by {{name}} (Name of Principal).
+@line This document was acknowledged before me on ____________________,
+@line (Date)
+@line by {{name}}.
+@line (Name of Principal)
 @line ________________________________________ (Seal, if any)
 @line Signature of Notary
 @line My commission expires: ____________________

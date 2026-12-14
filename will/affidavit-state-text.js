@@ -367,11 +367,9 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 @line {{affiant_name}}, {{affiant_capacity}} / Affiant
 @sub Jurat
 // M.G.L. c. 222, 15(c) jurat
-@line Commonwealth of Massachusetts
-@line County of ____________________________
 @line On this ______ day of ____________________, 20____, before me, the undersigned notary public, ____________________________ (name of document signer) personally appeared, proved to me through satisfactory evidence of identification, which were ____________________________, to be the person who signed the preceding or attached document in my presence and who swore or affirmed to me that the contents of the document are truthful and accurate to the best of (his) (her) knowledge and belief.
 @line ________________________________________
-@line Official signature and seal of notary public
+@line (official signature and seal of notary public)
 @line Printed name: ________________________________
 @line My commission expires: ____________________
 @line (Seal)

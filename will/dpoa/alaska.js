@@ -130,12 +130,11 @@ A third party who relies on the reasonable representations of an agent as to a m
 IN WITNESS WHEREOF, I have hereunto signed my name this _________ day of _________, _____.
 
 @line ______________________________________________
-@line {{name}}
+@line Signature of Principal
 
 @line Acknowledged before me at ______________________________________________ on ___________________.
 @line ______________________________________________
-@line Notary Public in and for the State of Alaska
-@line My commission expires: ___________________
+@line Signature of Officer or Notary
 
 If a person other than the principal executes the signature for the principal, the person may not be a person who is appointed an agent in the power of attorney, and the following signature line and notary verification must also be completed:
 
@@ -147,4 +146,5 @@ IN WITNESS WHEREOF, I have hereunto signed my name this _________ day of _______
 @line ___________________ Form of identification of person signing
 @line Acknowledged before me at ______________________________________________ on ___________________.
 @line ___________________
+@line Signature of Officer or Notary
 `;

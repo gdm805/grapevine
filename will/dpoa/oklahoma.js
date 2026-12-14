@@ -450,11 +450,12 @@ I declare that I understand the nature and purpose of this Power of Attorney, th
 // Oklahoma short form, 49 O.S. § 119(1) (individual capacity); 49 O.S. § 5(A)
 @line State of Oklahoma
 @line County of ____________________________
-@line This instrument was acknowledged before me on ____________________ by {{name}}.
+@line This instrument was acknowledged before me on ____________________ (date) by {{name}} (name(s) of person(s)).
 @line ________________________________________
-@line Signature of notarial officer
-@line (Seal)
-@line Title (and Rank): ________________________________
+@line (Signature of notarial officer)
+@line (Seal, if any)
+@line ________________________________________
+@line Title (and Rank)
+@line (My commission expires: ____________________)
 @line Commission No.: ____________________
-@line My commission expires: ____________________
 `;
