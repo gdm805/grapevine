@@ -3309,7 +3309,25 @@ A New York living trust must be in writing and either notarized or signed in fro
 
 Every lifetime trust in New York must be in writing. You sign it and acknowledge it before a notary, the same way a deed is acknowledged for recording. If you are not the only trustee, at least one trustee also signs and acknowledges it. Instead of a notary, you can sign in front of two witnesses who also sign ([EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17)).
 
-**Make sure it says "revocable."** In New York, a lifetime trust is irrevocable unless it expressly says it is revocable ([EPTL 7-1.16](https://www.nysenate.gov/legislation/laws/EPT/7-1.16)). Tovakin's New York living trust includes the notary section.
+**Make sure it says "revocable."** In New York, a lifetime trust is irrevocable unless it expressly says it is revocable ([EPTL 7-1.16](https://www.nysenate.gov/legislation/laws/EPT/7-1.16)).
+
+## The New York notary certificate
+
+Because a New York trust is acknowledged the way a deed is, the notary's certificate follows New York's uniform acknowledgment form ([Real Property Law 309-a](https://www.nysenate.gov/legislation/laws/RPP/309-A)). It should read substantially like this:
+
+**State of New York ) ss.: County of ____________ )**
+
+"On the ____ day of ____________ in the year 20____, before me, the undersigned, personally appeared ____________, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument."
+
+Below their signature, the notary must print, type or stamp in black ink ([Executive Law 137](https://www.nysenate.gov/legislation/laws/EXC/137)):
+
+- Their name
+- The words "Notary Public State of New York"
+- The county where they originally qualified
+- The date their commission expires
+- In New York City counties, their official number
+
+Tovakin's New York living trust includes this notary certificate, with blanks the notary fills in at your signing. In Tovakin's trust you are the first trustee yourself, so no separate trustee signature is needed.
 
 ## Changing or revoking the trust
 
@@ -3344,7 +3362,7 @@ A will goes through Surrogate's Court after you die. A funded living trust gener
 
 ## Frequently asked questions
 
-**Does a living trust have to be notarized in New York?** It must be notarized or signed in front of two witnesses.
+**Does a living trust have to be notarized in New York?** It must be notarized or signed in front of two witnesses. A notarized trust uses New York's uniform acknowledgment form.
 
 **Is a New York trust revocable automatically?** No. It is irrevocable unless it expressly says it is revocable.
 
@@ -3357,6 +3375,8 @@ A will goes through Surrogate's Court after you die. A funded living trust gener
 - [EPTL 7-1.16](https://www.nysenate.gov/legislation/laws/EPT/7-1.16): trusts are irrevocable unless they say otherwise
 - [EPTL 7-1.17](https://www.nysenate.gov/legislation/laws/EPT/7-1.17): signing, changing and revoking a lifetime trust
 - [EPTL 7-1.18](https://www.nysenate.gov/legislation/laws/EPT/7-1.18): funding a lifetime trust
+- [New York Real Property Law 309-a](https://www.nysenate.gov/legislation/laws/RPP/309-A): the acknowledgment form
+- [New York Executive Law 137](https://www.nysenate.gov/legislation/laws/EXC/137): what the notary prints or stamps
 - [New York Department of Taxation and Finance: estate tax](https://www.tax.ny.gov/pit/estate/etidx.htm)
 
 === how-to-make-a-living-trust-in-michigan
@@ -6574,4 +6594,992 @@ Read [how to make a will in Iowa](learn.html#how-to-make-a-will-in-iowa) for Iow
 - [Iowa Code 633.211](https://www.legis.iowa.gov/docs/code/633.211.pdf): spouse's share when all children are shared
 - [Iowa Code 633.212](https://www.legis.iowa.gov/docs/code/633.212.pdf): spouse's share with other children
 - [Iowa Code 633.219](https://www.legis.iowa.gov/docs/code/633.219.pdf): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-alaska
+title: What happens if you die without a will in Alaska
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Alaska when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-alaska
+alt: Tovakin guide to what happens without a will in Alaska
+cta: Start your Alaska will free | will.html
+---
+If you die without a will in Alaska, Alaska Statutes 13.12.102 and 13.12.103 decide who inherits. Your spouse inherits everything in many families, but shares with your parents or children in others, starting with a set dollar amount.
+
+## Who inherits in Alaska without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children or parents | Your spouse inherits everything. |
+| Spouse and children who are all also your spouse's, and your spouse has no other children | Your spouse inherits everything. |
+| Spouse and parents, no children | Your spouse gets the first $200,000 plus three-quarters of the rest. Your parents get the remaining quarter. |
+| Spouse has children from another relationship | Your spouse gets the first $150,000 plus half of the rest. Your children share the other half. |
+| You have a child from another relationship | Your spouse gets the first $100,000 plus half of the rest. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+**Alaska Native corporation stock has its own rule.** Settlement common stock passes all to your spouse if you have no descendants, and half to your spouse if you do (AS 13.12.102(b)).
+
+These rules come from [AS 13.12.102](https://www.akleg.gov/basis/statutes.asp#13.12.102). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Alaska law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Alaska](learn.html#how-to-make-a-will-in-alaska) for Alaska's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Alaska?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Alaska?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [AS 13.12.102](https://www.akleg.gov/basis/statutes.asp#13.12.102): the spouse's share
+- [AS 13.12.103](https://www.akleg.gov/basis/statutes.asp#13.12.103): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-arkansas
+title: What happens if you die without a will in Arkansas
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Arkansas when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-arkansas
+alt: Tovakin guide to what happens without a will in Arkansas
+cta: Start your Arkansas will free | will.html
+---
+If you die without a will in Arkansas, Arkansas Code 28-9-214 decides who inherits. Arkansas is unusual: your children inherit ahead of your spouse, and a spouse married to you for less than three years gets only half even when there are no children.
+
+## Who inherits in Arkansas without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse and children | Your children and their descendants inherit your estate. Your spouse keeps dower or curtesy rights: the use of one-third of your land for life and one-third of your personal property. |
+| Spouse, no children, married three years or more | Your spouse inherits everything. |
+| Spouse, no children, married less than three years | Your spouse gets half. The other half goes to your parents, or if none, to your other relatives next in line. |
+| Children, no spouse | Your children and their descendants inherit everything. |
+| No spouse or children | Your parents, then your brothers and sisters and their descendants, then your grandparents, aunts and uncles, half on each side. |
+
+**Dower and curtesy.** Arkansas still gives a surviving spouse dower (for a widow) or curtesy (for a widower) rights, which can add to the shares above ([Arkansas Code 28-11-301](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-11-301/)).
+
+These rules come from [Arkansas Code 28-9-214](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-9-214/). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Arkansas law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Arkansas](learn.html#how-to-make-a-will-in-arkansas) for Arkansas's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Arkansas?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Arkansas?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [Arkansas Code 28-9-214](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-9-214/): who inherits without a will
+- [Arkansas Code 28-11-301](https://codes.findlaw.com/ar/title-28-wills-estates-and-fiduciary-relationships/ar-code-sect-28-11-301/): dower and curtesy
+
+=== what-happens-if-you-die-without-a-will-in-delaware
+title: What happens if you die without a will in Delaware
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Delaware when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-delaware
+alt: Tovakin guide to what happens without a will in Delaware
+cta: Start your Delaware will free | will.html
+---
+If you die without a will in Delaware, Title 12, Chapter 5 of the Delaware Code decides who inherits. Delaware treats your personal property and your real estate differently: your spouse may get only a life estate in your real estate, with your children or parents owning it after your spouse dies.
+
+## Who inherits in Delaware without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children or parents | Your spouse inherits everything. |
+| Spouse and parents, no children | Your spouse gets the first $50,000 of your personal property, half of the rest of it, and a life estate in your real estate. Your parents get the rest. |
+| Spouse and children who are all also your spouse's | Your spouse gets the first $50,000 of your personal property, half of the rest of it, and a life estate in your real estate. Your children get the rest. |
+| Spouse and a child from another relationship | Your spouse gets half of your personal property and a life estate in your real estate. Your children get the rest. |
+| Children, no spouse | Your children and their descendants inherit everything. |
+| No spouse or children | Your parents, then your brothers and sisters and their descendants, then your next of kin. |
+
+**What a life estate means.** Your spouse can live in or use the real estate for the rest of their life, but can't leave it to anyone. When your spouse dies, it passes to your other heirs.
+
+These rules come from [Delaware Code Title 12, Chapter 5](https://delcode.delaware.gov/title12/c005/index.html). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Delaware law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Delaware](learn.html#how-to-make-a-will-in-delaware) for Delaware's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Delaware?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Delaware?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [Delaware Code Title 12, Chapter 5](https://delcode.delaware.gov/title12/c005/index.html): sections 502 and 503 (who inherits)
+
+=== what-happens-if-you-die-without-a-will-in-district-of-columbia
+title: What happens if you die without a will in Washington, DC
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Washington, DC when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-district-of-columbia
+alt: Tovakin guide to what happens without a will in Washington, DC
+cta: Start your Washington, DC will free | will.html
+---
+If you die without a will in Washington, DC, D.C. Code 19-302 decides how much your spouse or domestic partner inherits. Unlike many states, DC gives your spouse a fraction of your estate, not everything, whenever you have children or a parent.
+
+## Who inherits in Washington, DC without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse or partner, no children or parents | Your spouse or domestic partner inherits everything. |
+| Spouse and children who are all also your spouse's, and your spouse has no other children | Your spouse gets two-thirds. Your children share one-third. |
+| Spouse and parents, no children | Your spouse gets three-quarters. Your parents get a quarter. |
+| Spouse has children from another relationship | Your spouse gets half. Your children share the other half. |
+| You have a child from another relationship | Your spouse gets half. Your children share the other half. |
+| No spouse or partner | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+**Domestic partners count.** A registered domestic partner gets the same share as a spouse.
+
+These rules come from [D.C. Code 19-302](https://code.dccouncil.gov/us/dc/council/code/sections/19-302). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Washington, DC law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Washington, DC](learn.html#how-to-make-a-will-in-district-of-columbia) for Washington, DC's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Washington, DC?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Washington, DC?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [D.C. Code 19-302](https://code.dccouncil.gov/us/dc/council/code/sections/19-302): the spouse's or domestic partner's share
+
+=== what-happens-if-you-die-without-a-will-in-hawaii
+title: What happens if you die without a will in Hawaii
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Hawaii when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-hawaii
+alt: Tovakin guide to what happens without a will in Hawaii
+cta: Start your Hawaii will free | will.html
+---
+If you die without a will in Hawaii, Hawaii Revised Statutes 560:2-102 and 560:2-103 decide who inherits. Your spouse inherits everything in many families, but shares with your parents or children in others, starting with a set dollar amount.
+
+## Who inherits in Hawaii without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children or parents | Your spouse inherits everything. |
+| Spouse and children who are all also your spouse's, and your spouse has no other children | Your spouse inherits everything. |
+| Spouse and parents, no children | Your spouse gets the first $400,000 plus three-quarters of the rest. Your parents get the remaining quarter. |
+| Spouse has children from another relationship | Your spouse gets the first $330,000 plus half of the rest. Your children share the other half. |
+| You have a child from another relationship | Your spouse gets the first $220,000 plus half of the rest. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+These rules come from [HRS 560:2-102](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0102.htm). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Hawaii law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Hawaii](learn.html#how-to-make-a-will-in-hawaii) for Hawaii's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Hawaii?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Hawaii?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [HRS 560:2-102](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0102.htm): the spouse's share
+- [HRS 560:2-103](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0103.htm): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-idaho
+title: What happens if you die without a will in Idaho
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Idaho when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-idaho
+alt: Tovakin guide to what happens without a will in Idaho
+cta: Start your Idaho will free | will.html
+---
+If you die without a will in Idaho, Idaho Code 15-2-102 and 15-2-103 decide who inherits. Your spouse gets your half of the community property, but shares your separate property with your children or parents.
+
+## Who inherits in Idaho without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Community property | Your spouse keeps their own half and inherits your half, whoever else survives. |
+| Separate property, spouse and no children or parents | Your spouse inherits all of it. |
+| Separate property, spouse and children | Your spouse gets half. Your children and their descendants get half. |
+| Separate property, spouse and parents, no children | Your spouse gets half. Your parents get half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+**Community property matters.** Idaho is a [community property state](learn.html#community-property-states). Property earned during marriage is usually community property; property owned before marriage or received as a gift or inheritance is usually separate.
+
+These rules come from [Idaho Code 15-2-102](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-102/). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Idaho law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Idaho](learn.html#how-to-make-a-will-in-idaho) for Idaho's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Idaho?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Idaho?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [Idaho Code 15-2-102](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-102/): the spouse's share
+- [Idaho Code 15-2-103](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-103/): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-kansas
+title: What happens if you die without a will in Kansas
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Kansas when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-kansas
+alt: Tovakin guide to what happens without a will in Kansas
+cta: Start your Kansas will free | will.html
+---
+If you die without a will in Kansas, Chapter 59 of the Kansas Statutes decides who inherits. The rule for a spouse is simple: everything if you have no children, and half if you do.
+
+## Who inherits in Kansas without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children | Your spouse inherits everything, even if your parents are alive. |
+| Spouse and children | Your spouse gets half. Your children and the descendants of a deceased child get half. |
+| Children, no spouse | Your children and their descendants inherit everything. |
+| No spouse or children | Your parents, then more distant relatives through your parents. |
+
+These rules come from [K.S.A. 59-504](https://www.ksrevisor.gov/statutes/chapters/ch59/059_005_0004.html). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Kansas law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Kansas](learn.html#how-to-make-a-will-in-kansas) for Kansas's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Kansas?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Kansas?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [K.S.A. 59-504](https://www.ksrevisor.gov/statutes/chapters/ch59/059_005_0004.html): the spouse's share
+- [K.S.A. 59-506](https://www.ksrevisor.gov/statutes/chapters/ch59/059_005_0006.html): the children's share
+
+=== what-happens-if-you-die-without-a-will-in-maine
+title: What happens if you die without a will in Maine
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Maine when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-maine
+alt: Tovakin guide to what happens without a will in Maine
+cta: Start your Maine will free | will.html
+---
+If you die without a will in Maine, the Maine Probate Code decides who inherits. Your spouse inherits everything in many families, but shares with your parents or children in others.
+
+## Who inherits in Maine without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children or parents | Your spouse inherits everything. |
+| Spouse and children who are all also your spouse's, and your spouse has no other children | Your spouse inherits everything. |
+| Spouse and parents, no children | Your spouse gets the first $300,000 plus three-quarters of the rest. Your parents get the remaining quarter. |
+| Spouse has children from another relationship | Your spouse gets the first $100,000 plus half of the rest. Your children share the other half. |
+| You have a child from another relationship | Your spouse gets half. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+These rules come from [18-C M.R.S. 2-102](https://legislature.maine.gov/statutes/18-C/title18-Csec2-102.html). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Maine law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Maine](learn.html#how-to-make-a-will-in-maine) for Maine's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Maine?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Maine?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [18-C M.R.S. 2-102](https://legislature.maine.gov/statutes/18-C/title18-Csec2-102.html): the spouse's share
+- [18-C M.R.S. 2-103](https://legislature.maine.gov/statutes/18-C/title18-Csec2-103.html): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-montana
+title: What happens if you die without a will in Montana
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Montana when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-montana
+alt: Tovakin guide to what happens without a will in Montana
+cta: Start your Montana will free | will.html
+---
+If you die without a will in Montana, Montana Code 72-2-112 and 72-2-113 decide who inherits. Your spouse inherits everything in many families, but shares with your parents or children in others, starting with a set dollar amount.
+
+## Who inherits in Montana without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children or parents | Your spouse inherits everything. |
+| Spouse and children who are all also your spouse's, and your spouse has no other children | Your spouse inherits everything. |
+| Spouse and parents, no children | Your spouse gets the first $300,000 plus three-quarters of the rest. Your parents get the remaining quarter. |
+| Spouse has children from another relationship | Your spouse gets the first $225,000 plus half of the rest. Your children share the other half. |
+| You have a child from another relationship | Your spouse gets the first $150,000 plus half of the rest. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+These rules come from [MCA 72-2-112](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0010/section_0120/0720-0020-0010-0120.html). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Montana law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Montana](learn.html#how-to-make-a-will-in-montana) for Montana's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Montana?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Montana?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [MCA 72-2-112](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0010/section_0120/0720-0020-0010-0120.html): the spouse's share
+- [MCA 72-2-113](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0010/section_0130/0720-0020-0010-0130.html): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-nebraska
+title: What happens if you die without a will in Nebraska
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Nebraska when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-nebraska
+alt: Tovakin guide to what happens without a will in Nebraska
+cta: Start your Nebraska will free | will.html
+---
+If you die without a will in Nebraska, Nebraska Revised Statutes 30-2302 and 30-2303 decide who inherits. Your spouse gets everything only if you leave no children and no parents; otherwise your spouse starts with $150,000.
+
+## Who inherits in Nebraska without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children or parents | Your spouse inherits everything. |
+| Spouse and parents, no children | Your spouse gets the first $150,000 plus half of the rest. Your parents get the other half. |
+| Spouse and children who are all also your spouse's | Your spouse gets the first $150,000 plus half of the rest. Your children share the other half. |
+| Spouse and a child from another relationship | Your spouse gets half. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+These rules come from [Neb. Rev. Stat. 30-2302](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2302). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Nebraska law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Nebraska](learn.html#how-to-make-a-will-in-nebraska) for Nebraska's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Nebraska?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Nebraska?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [Neb. Rev. Stat. 30-2302](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2302): the spouse's share
+- [Neb. Rev. Stat. 30-2303](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2303): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-new-mexico
+title: What happens if you die without a will in New Mexico
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in New Mexico when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-new-mexico
+alt: Tovakin guide to what happens without a will in New Mexico
+cta: Start your New Mexico will free | will.html
+---
+If you die without a will in New Mexico, NMSA 45-2-102 and 45-2-103 decide who inherits. Your spouse gets your half of the community property, but if you have children, your spouse gets only a quarter of your separate property.
+
+## Who inherits in New Mexico without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Community property | Your spouse keeps their own half and inherits your half, whoever else survives. |
+| Separate property, spouse and no children | Your spouse inherits all of it, even if your parents are alive. |
+| Separate property, spouse and children | Your spouse gets a quarter. Your children and their descendants get three-quarters. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+**Community property matters.** New Mexico is a [community property state](learn.html#community-property-states). Property earned during marriage is usually community property; property owned before marriage or received as a gift or inheritance is usually separate.
+
+These rules come from [NMSA 45-2-102](https://codes.findlaw.com/nm/chapter-45-uniform-probate-code/nm-st-sect-45-2-102/). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, New Mexico law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in New Mexico](learn.html#how-to-make-a-will-in-new-mexico) for New Mexico's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in New Mexico?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in New Mexico?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [NMSA 45-2-102](https://codes.findlaw.com/nm/chapter-45-uniform-probate-code/nm-st-sect-45-2-102/): the spouse's share
+- [NMSA 45-2-103](https://codes.findlaw.com/nm/chapter-45-uniform-probate-code/nm-st-sect-45-2-103/): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-north-dakota
+title: What happens if you die without a will in North Dakota
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in North Dakota when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-north-dakota
+alt: Tovakin guide to what happens without a will in North Dakota
+cta: Start your North Dakota will free | will.html
+---
+If you die without a will in North Dakota, the North Dakota Century Code decides who inherits. Your spouse inherits everything in many families, but shares with your parents or children in others, starting with a set dollar amount.
+
+## Who inherits in North Dakota without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children or parents | Your spouse inherits everything. |
+| Spouse and children who are all also your spouse's, and your spouse has no other children | Your spouse inherits everything. |
+| Spouse and parents, no children | Your spouse gets the first $300,000 plus three-quarters of the rest. Your parents get the remaining quarter. |
+| Spouse has children from another relationship | Your spouse gets the first $225,000 plus half of the rest. Your children share the other half. |
+| You have a child from another relationship | Your spouse gets the first $150,000 plus half of the rest. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families, then the descendants of a spouse who died before you. |
+
+These rules come from [N.D.C.C. chapter 30.1-04](https://www.ndlegis.gov/cencode/t30-1c04.pdf). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, North Dakota law doesn't provide for an unmarried partner, friends or charities. Stepchildren you haven't adopted inherit only if none of your own relatives in the order above survive.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in North Dakota](learn.html#how-to-make-a-will-in-north-dakota) for North Dakota's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in North Dakota?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in North Dakota?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [N.D.C.C. chapter 30.1-04](https://www.ndlegis.gov/cencode/t30-1c04.pdf): sections 30.1-04-02 and 30.1-04-03 (who inherits)
+
+=== what-happens-if-you-die-without-a-will-in-south-dakota
+title: What happens if you die without a will in South Dakota
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in South Dakota when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-south-dakota
+alt: Tovakin guide to what happens without a will in South Dakota
+cta: Start your South Dakota will free | will.html
+---
+If you die without a will in South Dakota, South Dakota Codified Laws 29A-2-102 and 29A-2-103 decide who inherits. Your spouse inherits everything unless you have a child who is not also your spouse's, and inherits ahead of your parents.
+
+## Who inherits in South Dakota without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children | Your spouse inherits everything, even if your parents are alive. |
+| Spouse and children who are all also your spouse's | Your spouse inherits everything. |
+| Spouse and a child from another relationship | Your spouse gets the first $100,000 plus half of the rest. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+These rules come from [SDCL 29A-2-102](https://sdlegislature.gov/Statutes/29A-2-102). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, South Dakota law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in South Dakota](learn.html#how-to-make-a-will-in-south-dakota) for South Dakota's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in South Dakota?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in South Dakota?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [SDCL 29A-2-102](https://sdlegislature.gov/Statutes/29A-2-102): the spouse's share
+- [SDCL 29A-2-103](https://sdlegislature.gov/Statutes/29A-2-103): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-vermont
+title: What happens if you die without a will in Vermont
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Vermont when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-vermont
+alt: Tovakin guide to what happens without a will in Vermont
+cta: Start your Vermont will free | will.html
+---
+If you die without a will in Vermont, Title 14 of the Vermont Statutes decides who inherits. Your spouse inherits everything unless you have a child who is not also your spouse's, and inherits ahead of your parents.
+
+## Who inherits in Vermont without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children | Your spouse inherits everything, even if your parents are alive. |
+| Spouse and children who are all also your spouse's | Your spouse inherits everything. |
+| Spouse and a child from another relationship | Your spouse gets half. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+**Debts and expenses come first.** Your spouse's share is figured after debts, funeral costs, allowances and the costs of settling the estate are paid.
+
+These rules come from [14 V.S.A. 311](https://legislature.vermont.gov/statutes/section/14/042/00311). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Vermont law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Vermont](learn.html#how-to-make-a-will-in-vermont) for Vermont's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Vermont?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Vermont?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [14 V.S.A. 311](https://legislature.vermont.gov/statutes/section/14/042/00311): the spouse's share
+- [14 V.S.A. 314](https://legislature.vermont.gov/statutes/section/14/042/00314): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-west-virginia
+title: What happens if you die without a will in West Virginia
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in West Virginia when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-west-virginia
+alt: Tovakin guide to what happens without a will in West Virginia
+cta: Start your West Virginia will free | will.html
+---
+If you die without a will in West Virginia, West Virginia Code 42-1-3 decides how much your spouse inherits. Your spouse inherits everything unless one of you has a child from another relationship.
+
+## Who inherits in West Virginia without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children | Your spouse inherits everything, even if your parents are alive. |
+| Spouse and children who are all also your spouse's, and your spouse has no other children | Your spouse inherits everything. |
+| Spouse has children from another relationship | Your spouse gets three-fifths. Your children share two-fifths. |
+| You have a child from another relationship | Your spouse gets half. Your children share the other half. |
+| No spouse | Your children and their descendants, then your parents, then your brothers and sisters and their descendants, then your grandparents' families. |
+
+These rules come from [W. Va. Code 42-1-3](https://code.wvlegislature.gov/42-1-3/). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, West Virginia law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in West Virginia](learn.html#how-to-make-a-will-in-west-virginia) for West Virginia's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in West Virginia?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in West Virginia?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [W. Va. Code 42-1-3](https://code.wvlegislature.gov/42-1-3/): the spouse's share
+- [W. Va. Code 42-1-3a](https://code.wvlegislature.gov/42-1-3a/): other heirs
+
+=== what-happens-if-you-die-without-a-will-in-wyoming
+title: What happens if you die without a will in Wyoming
+category: No-will guides
+date: 2026-12-14
+summary: Who inherits in Wyoming when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
+image: learn-nowill-wyoming
+alt: Tovakin guide to what happens without a will in Wyoming
+cta: Start your Wyoming will free | will.html
+---
+If you die without a will in Wyoming, Wyoming Statute 2-4-101 decides who inherits. The rule for a spouse is simple: everything if you have no children, and half if you do.
+
+## Who inherits in Wyoming without a will
+
+| Your family when you die | Who inherits |
+|---|---|
+| Spouse, no children | Your spouse inherits everything, even if your parents are alive. |
+| Spouse and children | Your spouse gets half. Your children and the descendants of a deceased child get half. |
+| Children, no spouse | Your children and their descendants inherit everything. |
+| No spouse or children | Your parents, brothers and sisters share equally, with a deceased sibling's descendants taking that sibling's share. Then your grandparents, aunts and uncles and their descendants. |
+
+These rules come from [Wyoming Statutes Title 2](https://wyoleg.gov/statutes/compress/title02.pdf). They cover your probate property only, and they apply after debts, taxes and expenses are paid.
+
+## What these rules don't cover
+
+Some property passes outside the will rules entirely:
+
+- **Joint accounts and property** held with right of survivorship go to the surviving owner.
+- **Accounts with a named beneficiary**, such as life insurance, retirement accounts and payable-on-death bank accounts, go to that beneficiary.
+- **Property in a living trust** goes as the trust says.
+
+## Who is left out
+
+Without a will, Wyoming law doesn't provide for an unmarried partner, friends or charities, and stepchildren you haven't adopted aren't treated as your children. Only relatives in the order above inherit, and if none survive, your property can go to the state.
+
+## Who handles your estate
+
+A court appoints an administrator, usually a close relative, to collect your property, pay debts and distribute what is left. If you have minor children, a court also decides who raises them and who manages their inheritance. A will lets you choose all of these people yourself.
+
+## What a will changes
+
+- You decide who inherits, and how much.
+- You can leave property to a partner, friend, stepchild or charity.
+- You name your executor and a guardian for minor children.
+- You can hold a child's inheritance until a set age.
+
+Read [how to make a will in Wyoming](learn.html#how-to-make-a-will-in-wyoming) for Wyoming's signing rules.
+
+## Frequently asked questions
+
+**Does my spouse automatically get everything in Wyoming?** Not always. See the table above for when your spouse shares with your children, parents or other relatives.
+
+**Do unmarried partners inherit without a will in Wyoming?** No. An unmarried partner inherits only if you leave them property in a will or another document.
+
+**Who raises my children if I die without a will?** A court decides. A will lets you name a guardian.
+
+## Sources
+
+- [Wyoming Statutes Title 2](https://wyoleg.gov/statutes/compress/title02.pdf): section 2-4-101 (who inherits without a will)
 `;
