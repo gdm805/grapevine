@@ -41,12 +41,14 @@ Alaska Stat. § 13.36.079.
 
 // Alaska, AS 09.63.100(a)(6) (trustee acknowledgment); seal and expiration per AS 09.63.100(b)
 @line State of Alaska
-@line ____________________________ Judicial District
-@line The foregoing instrument was acknowledged before me this ______ day of __________________, 20____, by ____________________________, Trustee of {{trust_name}}.
+@line ____________________________ Judicial District (or County of ____________________ or Municipality of ____________________)
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by ____________________________ (name of person who acknowledged), Trustee of {{trust_name}}.
 @line ________________________________________
 @line Signature of Person Taking Acknowledgment
-@line Title or Rank: ____________________________
-@line Serial Number, if any: __________________
+@line ________________________________________
+@line Title or Rank
+@line ________________________________________
+@line Serial Number, if any
 @line My Commission Expires: ____________________
 @line (Seal)
 
@@ -155,12 +157,14 @@ Conn. Gen. Stat. § 45a-499zzz.
 // Delaware short form, 29 Del. C. 4329 (representative capacity)
 @line State of Delaware
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=DISTRICT_COLUMBIA]]
@@ -173,12 +177,14 @@ D.C. Code § 19-1310.13.
 
 // District of Columbia short form, D.C. Code 1-1231.15 (representative capacity)
 @line District of Columbia
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Seal)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line [Seal]
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=FLORIDA]]
@@ -254,7 +260,8 @@ Idaho Code §§ 68-114 to 68-116.
 // Idaho short form, Idaho Code 51-116(2) (representative capacity)
 @line State of Idaho
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notary public
 @line (Stamp)
@@ -310,12 +317,13 @@ Iowa Code § 633A.4604.
 // Iowa short form, Iowa Code 9B.16(2) (representative capacity)
 @line State of Iowa
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ (Date) by ____________________________ (Name(s) of individual(s)) as Trustee of {{trust_name}}
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=KANSAS]]
@@ -329,11 +337,13 @@ K.S.A. § 58a-1013.
 // Kansas short form, K.A.R. 7-43-17(a)(2) (representative capacity); K.S.A. 58a-1013(a) (verify against official code)
 @line State of Kansas
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of person(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Official stamp)
-@line Title of office: ________________________________
+@line [official Stamp]
+@line ________________________________________
+@line Title of office
 @line My commission expires: ____________________
 
 
@@ -382,13 +392,14 @@ La. R.S. § 9:2092.
 // Maine short form, 4 M.R.S. 1917(2) (representative capacity)
 @line State of Maine
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line Printed name: ________________________________
-@line (Stamp, if any)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp or printed name ____________________
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=MARYLAND]]
@@ -400,13 +411,13 @@ Md. Code, Est. & Trusts § 14.5-910.
 @sub Notary Acknowledgment
 
 // Maryland short form, State Gov't 18-216(c) (representative capacity)
-@line State of Maryland
-@line County/City of ____________________________
-@line This record was acknowledged before me on the _____ day of ____________________, 20____ by ____________________________ as Trustee of {{trust_name}}.
+@line State of Maryland.
+@line County of ____________________________.
+@line This record was acknowledged before me on the _____ day of ____________________, 20____ by ____________________________ as Trustee of {{trust_name}}
 @line ________________________________________
 @line Signature of notarial officer
-@line Title of office: ________________________________
-@line (Stamp)
+@line Title of office
+@line Stamp
 @line My commission expires: ____________________
 
 
@@ -509,11 +520,12 @@ Mont. Code § 72-38-1013.
 // Montana short form, MCA 1-5-610(2) (representative capacity); 72-38-1013(2)
 @line State of Montana
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on (date) ____________________ by (name(s) of individual(s)) ____________________________ as Trustee of {{trust_name}}
 @line ________________________________________
-@line Signature of notarial officer
-@line (Official stamp)
-@line Printed name and title of officer (if not shown in stamp): ________________________________
+@line (Signature of notarial officer)
+@line (Official Stamp)
+@line ________________________________________
+@line (Printed name and title of officer (if not shown in stamp))
 
 
 [[elif signing_state=NEBRASKA]]
@@ -525,12 +537,15 @@ Neb. Rev. Stat. §§ 30-38,102 through 30-38,104.
 @sub Notary Acknowledgment
 
 // Neb. Rev. Stat. 30-38,102(b) (affidavit, signed and acknowledged); 64-206(6) (trustee)
-@line State of Nebraska
-@line County of ____________________________
-@line Subscribed and sworn to before me, and the foregoing instrument acknowledged before me, this ____________________ by ____________________________, Trustee of {{trust_name}}.
+@line State of Nebraska.
+@line County of ____________________________.
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by ____________________________ (name of person acknowledged), Trustee of {{trust_name}}.
 @line ________________________________________
-@line Signature of notary public
-@line Title or rank: ________________________________
+@line (Signature of Person Taking Acknowledgment)
+@line ________________________________________
+@line (Title or Rank)
+@line ________________________________________
+@line (Serial Number, if any)
 @line (Seal)
 @line My commission expires: ____________________
 
@@ -546,11 +561,12 @@ Nev. Rev. Stat. §§ 164.400–164.410.
 // NRS 164.400(2) (affidavit, signed and acknowledged); short forms NRS 240.167 and 240.1665
 @line State of Nevada
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) and acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This instrument was acknowledged before me on ____________________ (date) by ____________________________ (name(s) of person(s)) as Trustee of {{trust_name}}.
 @line ________________________________________
-@line Signature of notarial officer
+@line (Signature of notarial officer)
 @line (Seal, if any)
-@line Title and rank (optional): ________________________________
+@line ________________________________________
+@line (Title and rank (optional))
 
 
 [[elif signing_state=NEW_HAMPSHIRE]]
@@ -601,11 +617,13 @@ N.M. Stat. § 46A-10-1013.
 // New Mexico short form, NMSA 1978 § 14-14A-15(B) (representative capacity)
 @line State of New Mexico
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
+@line Stamp
+@line ________________________________________
+@line Title of office
 @line Commission number: ____________________
 @line My commission expires: ____________________
 
@@ -662,12 +680,14 @@ N.D. Cent. Code § 59-18-13.
 // North Dakota short form, N.D.C.C. § 44-06.1-19(2) (representative capacity)
 @line State of North Dakota
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp [____________________]
+@line ________________________________________
+@line Title of office
+@line [My commission expires: ____________________.]
 
 
 [[elif signing_state=OHIO]]
@@ -699,13 +719,14 @@ Okla. Stat. tit. 60, § 1609.7.
 // Oklahoma short form, 49 O.S. § 119(2) (representative capacity); 49 O.S. § 5(A)
 @line State of Oklahoma
 @line County of ____________________________
-@line This instrument was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This instrument was acknowledged before me on ____________________ (date) by ____________________________ (name(s) of person(s)) as Trustee of {{trust_name}}.
 @line ________________________________________
-@line Signature of notarial officer
-@line (Seal)
-@line Title (and Rank): ________________________________
+@line (Signature of notarial officer)
+@line (Seal, if any)
+@line ________________________________________
+@line Title (and Rank)
+@line (My commission expires: ____________________)
 @line Commission No.: ____________________
-@line My commission expires: ____________________
 
 
 [[elif signing_state=OREGON]]
@@ -719,11 +740,10 @@ Or. Rev. Stat. § 130.860.
 // Oregon short form, ORS 194.285(2) (representative capacity); signer must be named, ORS 194.280(1)(d)
 @line State of Oregon
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
-@line ________________________________________
-@line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
+@line This record was acknowledged before me on (date) ____________________ by (name(s) of individual(s)) ____________________________ as Trustee of {{trust_name}}.
+@line Signature of notarial officer: ________________________________________
+@line Stamp (if required):
+@line Title of office: ____________________________
 @line My commission expires: ____________________
 
 
@@ -775,10 +795,13 @@ S.C. Code § 62-7-1013.
 // South Carolina statutory short form, S.C. Code § 26-3-70(5) (trustee); §§ 26-1-60, 26-1-90(B)
 @line State of South Carolina
 @line County of ____________________________
-@line The foregoing instrument was acknowledged before me this ____________________ by ____________________________, Trustee of {{trust_name}}.
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by ____________________________ (name of person acknowledged), Trustee of {{trust_name}}.
 @line ________________________________________
-@line Signature of notary public
-@line Notary Public for South Carolina
+@line (Signature of Person Taking Acknowledgment)
+@line ________________________________________
+@line (Title or Rank)
+@line ________________________________________
+@line (Serial Number, if any)
 @line Printed name: ____________________________
 @line My commission expires: ____________________
 @line (Seal)
@@ -835,10 +858,10 @@ Prop. Code § 114.086.
 // Texas short form, Civ. Prac. & Rem. Code § 121.008(b)(5) (trustee / representative)
 @line State of Texas
 @line County of ____________________________
-@line This instrument was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This instrument was acknowledged before me on ____________________ (date) by ____________________________ (name or names of person or persons acknowledging) as Trustee of {{trust_name}}.
 @line ________________________________________
 @line Notary Public, State of Texas
-@line Notary's printed name: ________________________________
+@line Notary's printed name: ____________________________
 @line My commission expires: ____________________
 @line (Seal)
 
@@ -871,13 +894,14 @@ Utah Code § 75B-2-1013.
 // Vermont short form, 26 V.S.A. § 5368(2) (representative capacity); § 5367
 @line State of Vermont
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notary public
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
-@line Printed name and commission number (if no stamp is affixed): ________________________________
+@line Stamp [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
+@line Printed name and commission number (if no stamp is affixed): ____________________________
 
 
 [[elif signing_state=VIRGINIA]]
@@ -889,11 +913,15 @@ Va. Code § 64.2-804.
 @sub Notary Acknowledgment
 
 // Virginia short form, Va. Code § 55.1-621(5) (trustee); § 47.1-16
-@line Commonwealth of Virginia
-@line City/County of ____________________________
-@line The foregoing instrument was acknowledged before me this ______ day of __________________, 20____, by ____________________________, Trustee of {{trust_name}}.
+@line State of Virginia
+@line County or city of ____________________________
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by ____________________________ (name of person acknowledged), Trustee of {{trust_name}}.
 @line ________________________________________
-@line Notary Public
+@line (Signature of Person Taking Acknowledgment)
+@line ________________________________________
+@line (Title or Rank)
+@line ________________________________________
+@line (Serial Number, if any)
 @line Notary registration number: ____________________
 @line My commission expires: ____________________
 @line (Seal)
@@ -910,12 +938,14 @@ RCW 11.98.075.
 // Washington short form, RCW 42.45.140(2) (representative capacity)
 @line State of Washington
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ (date) by ____________________________ (name(s) of individuals) as Trustee of {{trust_name}}.
 @line ________________________________________
-@line Signature of notary public
+@line (Signature of notary public)
 @line (Stamp)
-@line Title of office: ________________________________
+@line ________________________________________
+@line (Title of office)
 @line My commission expires: ____________________
+@line (date)
 
 
 [[elif signing_state=WEST_VIRGINIA]]
@@ -929,11 +959,12 @@ W. Va. Code § 44D-10-1013.
 // West Virginia short form, W. Va. Code § 39-4-16(2) (representative capacity); § 39-4-15
 @line State of West Virginia
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}
+@line                           [Date]                                  [Name(s) of individual(s)]
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
+@line Stamp
+@line Title of office ____________________________
 @line My commission expires: ____________________
 
 
@@ -948,12 +979,12 @@ Wis. Stat. § 701.1013.
 // Wisconsin short form, Wis. Stat. § 140.16(2) (representative capacity); § 140.15
 @line State of Wisconsin
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ (date) by ____________________________ (name(s) of individual(s)) as Trustee of {{trust_name}}.
 @line ________________________________________
-@line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line (Signature of notarial officer)
+@line ________________________________________
+@line (Title of office)
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=WYOMING]]
@@ -967,11 +998,12 @@ Wyo. Stat. § 4-10-1014.
 // Wyoming short form, W.S. 32-3-115(a)(ii) (representative capacity); § 32-3-114
 @line State of Wyoming
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by ____________________________ as Trustee of {{trust_name}}.
+@line This record was acknowledged before me on ____________________ (date) by ____________________________ (name(s) of person(s)) as Trustee of {{trust_name}}.
 @line ________________________________________
-@line (Stamp)  Signature of notarial officer
-@line Title (and Rank): ________________________________
-@line My commission expires: ____________________
+@line (Stamp) (Signature of notarial officer)
+@line ________________________________________
+@line Title (and Rank)
+@line [My commission expires: ____________________]
 
 [[end]]
 `;
