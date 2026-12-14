@@ -2254,6 +2254,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for A
 
 - [How to make a living trust in Arkansas](learn.html#how-to-make-a-living-trust-in-arkansas)
 - [What happens if you die without a will in Arkansas](learn.html#what-happens-if-you-die-without-a-will-in-arkansas)
+- [How to avoid probate in Arkansas](learn.html#how-to-avoid-probate-in-arkansas)
 
 ## Sources
 
@@ -2338,6 +2339,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for K
 
 - [How to make a living trust in Kansas](learn.html#how-to-make-a-living-trust-in-kansas)
 - [What happens if you die without a will in Kansas](learn.html#what-happens-if-you-die-without-a-will-in-kansas)
+- [How to avoid probate in Kansas](learn.html#how-to-avoid-probate-in-kansas)
 
 ## Sources
 
@@ -2419,6 +2421,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for N
 
 - [How to make a living trust in New Mexico](learn.html#how-to-make-a-living-trust-in-new-mexico)
 - [What happens if you die without a will in New Mexico](learn.html#what-happens-if-you-die-without-a-will-in-new-mexico)
+- [How to avoid probate in New Mexico](learn.html#how-to-avoid-probate-in-new-mexico)
 
 ## Sources
 
@@ -2502,6 +2505,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for N
 
 - [How to make a living trust in Nebraska](learn.html#how-to-make-a-living-trust-in-nebraska)
 - [What happens if you die without a will in Nebraska](learn.html#what-happens-if-you-die-without-a-will-in-nebraska)
+- [How to avoid probate in Nebraska](learn.html#how-to-avoid-probate-in-nebraska)
 
 ## Sources
 
@@ -2585,6 +2589,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for W
 
 - [How to make a living trust in West Virginia](learn.html#how-to-make-a-living-trust-in-west-virginia)
 - [What happens if you die without a will in West Virginia](learn.html#what-happens-if-you-die-without-a-will-in-west-virginia)
+- [How to avoid probate in West Virginia](learn.html#how-to-avoid-probate-in-west-virginia)
 
 ## Sources
 
@@ -2667,6 +2672,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for I
 
 - [How to make a living trust in Idaho](learn.html#how-to-make-a-living-trust-in-idaho)
 - [What happens if you die without a will in Idaho](learn.html#what-happens-if-you-die-without-a-will-in-idaho)
+- [How to avoid probate in Idaho](learn.html#how-to-avoid-probate-in-idaho)
 
 ## Sources
 
@@ -2751,6 +2757,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for M
 
 - [How to make a living trust in Maine](learn.html#how-to-make-a-living-trust-in-maine)
 - [What happens if you die without a will in Maine](learn.html#what-happens-if-you-die-without-a-will-in-maine)
+- [How to avoid probate in Maine](learn.html#how-to-avoid-probate-in-maine)
 
 ## Sources
 
@@ -2831,6 +2838,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for M
 
 - [How to make a living trust in Montana](learn.html#how-to-make-a-living-trust-in-montana)
 - [What happens if you die without a will in Montana](learn.html#what-happens-if-you-die-without-a-will-in-montana)
+- [How to avoid probate in Montana](learn.html#how-to-avoid-probate-in-montana)
 
 ## Sources
 
@@ -2910,6 +2918,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for D
 
 - [How to make a living trust in Delaware](learn.html#how-to-make-a-living-trust-in-delaware)
 - [What happens if you die without a will in Delaware](learn.html#what-happens-if-you-die-without-a-will-in-delaware)
+- [How to avoid probate in Delaware](learn.html#how-to-avoid-probate-in-delaware)
 
 ## Sources
 
@@ -2989,6 +2998,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for N
 
 - [How to make a living trust in North Dakota](learn.html#how-to-make-a-living-trust-in-north-dakota)
 - [What happens if you die without a will in North Dakota](learn.html#what-happens-if-you-die-without-a-will-in-north-dakota)
+- [How to avoid probate in North Dakota](learn.html#how-to-avoid-probate-in-north-dakota)
 
 ## Sources
 
@@ -3063,6 +3073,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for A
 
 - [How to make a living trust in Alaska](learn.html#how-to-make-a-living-trust-in-alaska)
 - [What happens if you die without a will in Alaska](learn.html#what-happens-if-you-die-without-a-will-in-alaska)
+- [How to avoid probate in Alaska](learn.html#how-to-avoid-probate-in-alaska)
 
 ## Sources
 
@@ -3141,6 +3152,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for S
 
 - [How to make a living trust in South Dakota](learn.html#how-to-make-a-living-trust-in-south-dakota)
 - [What happens if you die without a will in South Dakota](learn.html#what-happens-if-you-die-without-a-will-in-south-dakota)
+- [How to avoid probate in South Dakota](learn.html#how-to-avoid-probate-in-south-dakota)
 
 ## Sources
 
@@ -3224,6 +3236,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for V
 
 - [How to make a living trust in Vermont](learn.html#how-to-make-a-living-trust-in-vermont)
 - [What happens if you die without a will in Vermont](learn.html#what-happens-if-you-die-without-a-will-in-vermont)
+- [How to avoid probate in Vermont](learn.html#how-to-avoid-probate-in-vermont)
 
 ## Sources
 
@@ -3304,6 +3317,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for W
 
 - [How to make a living trust in Wyoming](learn.html#how-to-make-a-living-trust-in-wyoming)
 - [What happens if you die without a will in Wyoming](learn.html#what-happens-if-you-die-without-a-will-in-wyoming)
+- [How to avoid probate in Wyoming](learn.html#how-to-avoid-probate-in-wyoming)
 
 ## Sources
 
@@ -3371,6 +3385,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for D
 
 - [How to make a living trust in Washington, DC](learn.html#how-to-make-a-living-trust-in-district-of-columbia)
 - [What happens if you die without a will in Washington, DC](learn.html#what-happens-if-you-die-without-a-will-in-district-of-columbia)
+- [How to avoid probate in Washington, DC](learn.html#how-to-avoid-probate-in-district-of-columbia)
 
 ## Sources
 
@@ -4676,6 +4691,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Arkansas](learn.html#how-to-make-a-will-in-arkansas)
 - [What happens if you die without a will in Arkansas](learn.html#what-happens-if-you-die-without-a-will-in-arkansas)
+- [How to avoid probate in Arkansas](learn.html#how-to-avoid-probate-in-arkansas)
 
 ## Sources
 
@@ -4748,6 +4764,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Kansas](learn.html#how-to-make-a-will-in-kansas)
 - [What happens if you die without a will in Kansas](learn.html#what-happens-if-you-die-without-a-will-in-kansas)
+- [How to avoid probate in Kansas](learn.html#how-to-avoid-probate-in-kansas)
 
 ## Sources
 
@@ -4822,6 +4839,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in New Mexico](learn.html#how-to-make-a-will-in-new-mexico)
 - [What happens if you die without a will in New Mexico](learn.html#what-happens-if-you-die-without-a-will-in-new-mexico)
+- [How to avoid probate in New Mexico](learn.html#how-to-avoid-probate-in-new-mexico)
 
 ## Sources
 
@@ -4891,6 +4909,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Nebraska](learn.html#how-to-make-a-will-in-nebraska)
 - [What happens if you die without a will in Nebraska](learn.html#what-happens-if-you-die-without-a-will-in-nebraska)
+- [How to avoid probate in Nebraska](learn.html#how-to-avoid-probate-in-nebraska)
 
 ## Sources
 
@@ -4963,6 +4982,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in West Virginia](learn.html#how-to-make-a-will-in-west-virginia)
 - [What happens if you die without a will in West Virginia](learn.html#what-happens-if-you-die-without-a-will-in-west-virginia)
+- [How to avoid probate in West Virginia](learn.html#how-to-avoid-probate-in-west-virginia)
 
 ## Sources
 
@@ -5039,6 +5059,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Maine](learn.html#how-to-make-a-will-in-maine)
 - [What happens if you die without a will in Maine](learn.html#what-happens-if-you-die-without-a-will-in-maine)
+- [How to avoid probate in Maine](learn.html#how-to-avoid-probate-in-maine)
 
 ## Sources
 
@@ -5112,6 +5133,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Montana](learn.html#how-to-make-a-will-in-montana)
 - [What happens if you die without a will in Montana](learn.html#what-happens-if-you-die-without-a-will-in-montana)
+- [How to avoid probate in Montana](learn.html#how-to-avoid-probate-in-montana)
 
 ## Sources
 
@@ -5182,6 +5204,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Delaware](learn.html#how-to-make-a-will-in-delaware)
 - [What happens if you die without a will in Delaware](learn.html#what-happens-if-you-die-without-a-will-in-delaware)
+- [How to avoid probate in Delaware](learn.html#how-to-avoid-probate-in-delaware)
 
 ## Sources
 
@@ -5257,6 +5280,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Vermont](learn.html#how-to-make-a-will-in-vermont)
 - [What happens if you die without a will in Vermont](learn.html#what-happens-if-you-die-without-a-will-in-vermont)
+- [How to avoid probate in Vermont](learn.html#how-to-avoid-probate-in-vermont)
 
 ## Sources
 
@@ -5334,6 +5358,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Idaho](learn.html#how-to-make-a-will-in-idaho)
 - [What happens if you die without a will in Idaho](learn.html#what-happens-if-you-die-without-a-will-in-idaho)
+- [How to avoid probate in Idaho](learn.html#how-to-avoid-probate-in-idaho)
 
 ## Sources
 
@@ -5405,6 +5430,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in North Dakota](learn.html#how-to-make-a-will-in-north-dakota)
 - [What happens if you die without a will in North Dakota](learn.html#what-happens-if-you-die-without-a-will-in-north-dakota)
+- [How to avoid probate in North Dakota](learn.html#how-to-avoid-probate-in-north-dakota)
 
 ## Sources
 
@@ -5472,6 +5498,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Alaska](learn.html#how-to-make-a-will-in-alaska)
 - [What happens if you die without a will in Alaska](learn.html#what-happens-if-you-die-without-a-will-in-alaska)
+- [How to avoid probate in Alaska](learn.html#how-to-avoid-probate-in-alaska)
 
 ## Sources
 
@@ -5546,6 +5573,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in South Dakota](learn.html#how-to-make-a-will-in-south-dakota)
 - [What happens if you die without a will in South Dakota](learn.html#what-happens-if-you-die-without-a-will-in-south-dakota)
+- [How to avoid probate in South Dakota](learn.html#how-to-avoid-probate-in-south-dakota)
 
 ## Sources
 
@@ -5618,6 +5646,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Wyoming](learn.html#how-to-make-a-will-in-wyoming)
 - [What happens if you die without a will in Wyoming](learn.html#what-happens-if-you-die-without-a-will-in-wyoming)
+- [How to avoid probate in Wyoming](learn.html#how-to-avoid-probate-in-wyoming)
 
 ## Sources
 
@@ -5686,6 +5715,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Washington, DC](learn.html#how-to-make-a-will-in-district-of-columbia)
 - [What happens if you die without a will in Washington, DC](learn.html#what-happens-if-you-die-without-a-will-in-district-of-columbia)
+- [How to avoid probate in Washington, DC](learn.html#how-to-avoid-probate-in-district-of-columbia)
 
 ## Sources
 
@@ -5766,6 +5796,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for H
 
 - [How to make a living trust in Hawaii](learn.html#how-to-make-a-living-trust-in-hawaii)
 - [What happens if you die without a will in Hawaii](learn.html#what-happens-if-you-die-without-a-will-in-hawaii)
+- [How to avoid probate in Hawaii](learn.html#how-to-avoid-probate-in-hawaii)
 
 ## Sources
 
@@ -5846,6 +5877,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [How to make a will in Hawaii](learn.html#how-to-make-a-will-in-hawaii)
 - [What happens if you die without a will in Hawaii](learn.html#what-happens-if-you-die-without-a-will-in-hawaii)
+- [How to avoid probate in Hawaii](learn.html#how-to-avoid-probate-in-hawaii)
 
 ## Sources
 
@@ -7106,6 +7138,7 @@ Read [how to make a will in Alaska](learn.html#how-to-make-a-will-in-alaska) for
 
 - [How to make a will in Alaska](learn.html#how-to-make-a-will-in-alaska)
 - [How to make a living trust in Alaska](learn.html#how-to-make-a-living-trust-in-alaska)
+- [How to avoid probate in Alaska](learn.html#how-to-avoid-probate-in-alaska)
 
 ## Sources
 
@@ -7174,6 +7207,7 @@ Read [how to make a will in Arkansas](learn.html#how-to-make-a-will-in-arkansas)
 
 - [How to make a will in Arkansas](learn.html#how-to-make-a-will-in-arkansas)
 - [How to make a living trust in Arkansas](learn.html#how-to-make-a-living-trust-in-arkansas)
+- [How to avoid probate in Arkansas](learn.html#how-to-avoid-probate-in-arkansas)
 
 ## Sources
 
@@ -7243,6 +7277,7 @@ Read [how to make a will in Delaware](learn.html#how-to-make-a-will-in-delaware)
 
 - [How to make a will in Delaware](learn.html#how-to-make-a-will-in-delaware)
 - [How to make a living trust in Delaware](learn.html#how-to-make-a-living-trust-in-delaware)
+- [How to avoid probate in Delaware](learn.html#how-to-avoid-probate-in-delaware)
 
 ## Sources
 
@@ -7311,6 +7346,7 @@ Read [how to make a will in Washington, DC](learn.html#how-to-make-a-will-in-dis
 
 - [How to make a will in Washington, DC](learn.html#how-to-make-a-will-in-district-of-columbia)
 - [How to make a living trust in Washington, DC](learn.html#how-to-make-a-living-trust-in-district-of-columbia)
+- [How to avoid probate in Washington, DC](learn.html#how-to-avoid-probate-in-district-of-columbia)
 
 ## Sources
 
@@ -7377,6 +7413,7 @@ Read [how to make a will in Hawaii](learn.html#how-to-make-a-will-in-hawaii) for
 
 - [How to make a will in Hawaii](learn.html#how-to-make-a-will-in-hawaii)
 - [How to make a living trust in Hawaii](learn.html#how-to-make-a-living-trust-in-hawaii)
+- [How to avoid probate in Hawaii](learn.html#how-to-avoid-probate-in-hawaii)
 
 ## Sources
 
@@ -7445,6 +7482,7 @@ Read [how to make a will in Idaho](learn.html#how-to-make-a-will-in-idaho) for I
 
 - [How to make a will in Idaho](learn.html#how-to-make-a-will-in-idaho)
 - [How to make a living trust in Idaho](learn.html#how-to-make-a-living-trust-in-idaho)
+- [How to avoid probate in Idaho](learn.html#how-to-avoid-probate-in-idaho)
 
 ## Sources
 
@@ -7510,6 +7548,7 @@ Read [how to make a will in Kansas](learn.html#how-to-make-a-will-in-kansas) for
 
 - [How to make a will in Kansas](learn.html#how-to-make-a-will-in-kansas)
 - [How to make a living trust in Kansas](learn.html#how-to-make-a-living-trust-in-kansas)
+- [How to avoid probate in Kansas](learn.html#how-to-avoid-probate-in-kansas)
 
 ## Sources
 
@@ -7577,6 +7616,7 @@ Read [how to make a will in Maine](learn.html#how-to-make-a-will-in-maine) for M
 
 - [How to make a will in Maine](learn.html#how-to-make-a-will-in-maine)
 - [How to make a living trust in Maine](learn.html#how-to-make-a-living-trust-in-maine)
+- [How to avoid probate in Maine](learn.html#how-to-avoid-probate-in-maine)
 
 ## Sources
 
@@ -7644,6 +7684,7 @@ Read [how to make a will in Montana](learn.html#how-to-make-a-will-in-montana) f
 
 - [How to make a will in Montana](learn.html#how-to-make-a-will-in-montana)
 - [How to make a living trust in Montana](learn.html#how-to-make-a-living-trust-in-montana)
+- [How to avoid probate in Montana](learn.html#how-to-avoid-probate-in-montana)
 
 ## Sources
 
@@ -7710,6 +7751,7 @@ Read [how to make a will in Nebraska](learn.html#how-to-make-a-will-in-nebraska)
 
 - [How to make a will in Nebraska](learn.html#how-to-make-a-will-in-nebraska)
 - [How to make a living trust in Nebraska](learn.html#how-to-make-a-living-trust-in-nebraska)
+- [How to avoid probate in Nebraska](learn.html#how-to-avoid-probate-in-nebraska)
 
 ## Sources
 
@@ -7777,6 +7819,7 @@ Read [how to make a will in New Mexico](learn.html#how-to-make-a-will-in-new-mex
 
 - [How to make a will in New Mexico](learn.html#how-to-make-a-will-in-new-mexico)
 - [How to make a living trust in New Mexico](learn.html#how-to-make-a-living-trust-in-new-mexico)
+- [How to avoid probate in New Mexico](learn.html#how-to-avoid-probate-in-new-mexico)
 
 ## Sources
 
@@ -7844,6 +7887,7 @@ Read [how to make a will in North Dakota](learn.html#how-to-make-a-will-in-north
 
 - [How to make a will in North Dakota](learn.html#how-to-make-a-will-in-north-dakota)
 - [How to make a living trust in North Dakota](learn.html#how-to-make-a-living-trust-in-north-dakota)
+- [How to avoid probate in North Dakota](learn.html#how-to-avoid-probate-in-north-dakota)
 
 ## Sources
 
@@ -7908,6 +7952,7 @@ Read [how to make a will in South Dakota](learn.html#how-to-make-a-will-in-south
 
 - [How to make a will in South Dakota](learn.html#how-to-make-a-will-in-south-dakota)
 - [How to make a living trust in South Dakota](learn.html#how-to-make-a-living-trust-in-south-dakota)
+- [How to avoid probate in South Dakota](learn.html#how-to-avoid-probate-in-south-dakota)
 
 ## Sources
 
@@ -7975,6 +8020,7 @@ Read [how to make a will in Vermont](learn.html#how-to-make-a-will-in-vermont) f
 
 - [How to make a will in Vermont](learn.html#how-to-make-a-will-in-vermont)
 - [How to make a living trust in Vermont](learn.html#how-to-make-a-living-trust-in-vermont)
+- [How to avoid probate in Vermont](learn.html#how-to-avoid-probate-in-vermont)
 
 ## Sources
 
@@ -8041,6 +8087,7 @@ Read [how to make a will in West Virginia](learn.html#how-to-make-a-will-in-west
 
 - [How to make a will in West Virginia](learn.html#how-to-make-a-will-in-west-virginia)
 - [How to make a living trust in West Virginia](learn.html#how-to-make-a-living-trust-in-west-virginia)
+- [How to avoid probate in West Virginia](learn.html#how-to-avoid-probate-in-west-virginia)
 
 ## Sources
 
@@ -8106,6 +8153,7 @@ Read [how to make a will in Wyoming](learn.html#how-to-make-a-will-in-wyoming) f
 
 - [How to make a will in Wyoming](learn.html#how-to-make-a-will-in-wyoming)
 - [How to make a living trust in Wyoming](learn.html#how-to-make-a-living-trust-in-wyoming)
+- [How to avoid probate in Wyoming](learn.html#how-to-avoid-probate-in-wyoming)
 
 ## Sources
 
@@ -9175,4 +9223,1063 @@ A funded living trust is the most complete way to avoid probate in Iowa. You kee
 ## Sources
 
 - [Iowa Code 633.356](https://www.legis.iowa.gov/docs/code/633.356.pdf): small estate affidavit
+
+=== how-to-avoid-probate-in-alaska
+title: How to avoid probate in Alaska
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Alaska: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-alaska
+alt: Tovakin guide to avoiding probate in Alaska
+cta: Start your Alaska living trust | trust.html
+---
+Alaska probate goes through the superior court. Alaska's transfer on death deed and its generous rules for vehicles make it easier to avoid.
+
+## Alaska probate at a glance
+
+| Way to avoid probate | Works for | Alaska |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Alaska
+
+**Small estate affidavit.** If you leave no real estate, your other personal property is worth $50,000 or less and your vehicles are worth $100,000 or less after liens, an heir can collect it with an affidavit 30 days after the death. Real estate that passed by a transfer on death deed or tenancy by the entirety doesn't count against this ([Alaska Court System: collecting property without a court case](https://courts.alaska.gov/shc/probate/affidavit.htm); [AS 13.16.680](https://www.akleg.gov/basis/statutes.asp#13.16.680)).
+
+## Transfer on death deeds
+
+Alaska allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([AS 13.48](https://www.akleg.gov/basis/statutes.asp#13.48.010)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Alaska. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Alaska](learn.html#how-to-make-a-living-trust-in-alaska) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Alaska?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Alaska?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Alaska?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Alaska guides
+
+- [How to make a will in Alaska](learn.html#how-to-make-a-will-in-alaska)
+- [How to make a living trust in Alaska](learn.html#how-to-make-a-living-trust-in-alaska)
+- [What happens if you die without a will in Alaska](learn.html#what-happens-if-you-die-without-a-will-in-alaska)
+
+## Sources
+
+- [AS 13.16.680](https://www.akleg.gov/basis/statutes.asp#13.16.680): small estate affidavit
+- [Alaska Court System](https://courts.alaska.gov/shc/probate/affidavit.htm): small estate limits
+- [AS 13.48](https://www.akleg.gov/basis/statutes.asp#13.48.010): transfer on death deeds
+
+=== how-to-avoid-probate-in-arkansas
+title: How to avoid probate in Arkansas
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Arkansas: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-arkansas
+alt: Tovakin guide to avoiding probate in Arkansas
+cta: Start your Arkansas living trust | trust.html
+---
+Arkansas probate goes through the circuit court and can take many months. A beneficiary deed and the small estate procedure keep many Arkansas families out of it.
+
+## Arkansas probate at a glance
+
+| Way to avoid probate | Works for | Arkansas |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Arkansas
+
+**Small estate affidavit.** If your property is worth $100,000 or less after liens, not counting the homestead and family allowances, an heir can collect it with an affidavit filed with the court 45 days after the death. If the estate includes real estate, the heir must also publish a notice to creditors ([Arkansas Code 28-41-101](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-41/section-28-41-101)).
+
+## Transfer on death deeds
+
+Arkansas allows a beneficiary deed, its version of a transfer on death deed. It must be recorded before you die ([Arkansas Code 18-12-608](https://law.justia.com/codes/arkansas/title-18/subtitle-2/chapter-12/subchapter-6/section-18-12-608/)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Arkansas. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Arkansas](learn.html#how-to-make-a-living-trust-in-arkansas) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Arkansas?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Arkansas?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Arkansas?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Arkansas guides
+
+- [How to make a will in Arkansas](learn.html#how-to-make-a-will-in-arkansas)
+- [How to make a living trust in Arkansas](learn.html#how-to-make-a-living-trust-in-arkansas)
+- [What happens if you die without a will in Arkansas](learn.html#what-happens-if-you-die-without-a-will-in-arkansas)
+
+## Sources
+
+- [Arkansas Code 28-41-101](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-41/section-28-41-101): small estates
+- [Arkansas Code 18-12-608](https://law.justia.com/codes/arkansas/title-18/subtitle-2/chapter-12/subchapter-6/section-18-12-608/): beneficiary deeds
+
+=== how-to-avoid-probate-in-delaware
+title: How to avoid probate in Delaware
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Delaware: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-delaware
+alt: Tovakin guide to avoiding probate in Delaware
+cta: Start your Delaware living trust | trust.html
+---
+Delaware probate goes through the Register of Wills. A new Delaware law lets you pass your home outside of it.
+
+## Delaware probate at a glance
+
+| Way to avoid probate | Works for | Delaware |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Delaware
+
+**Small estate affidavit.** If you owned no Delaware real estate in your own name and your personal estate is worth $50,000 or less, a relative can use a small estate affidavit 30 days after the death ([12 Del. C. 2306](https://delcode.delaware.gov/title12/c023/sc01/index.html)).
+
+## Transfer on death deeds
+
+Delaware allows a transfer on death deed for deaths on or after December 4, 2025. It must be signed before a notary and two witnesses, at least one of whom is not a beneficiary, and recorded with the county recorder of deeds before you die ([25 Del. C. 201 to 221](https://delcode.delaware.gov/title25/c002/index.html)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Delaware. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Delaware](learn.html#how-to-make-a-living-trust-in-delaware) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Delaware?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Delaware?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Delaware?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Delaware guides
+
+- [How to make a will in Delaware](learn.html#how-to-make-a-will-in-delaware)
+- [How to make a living trust in Delaware](learn.html#how-to-make-a-living-trust-in-delaware)
+- [What happens if you die without a will in Delaware](learn.html#what-happens-if-you-die-without-a-will-in-delaware)
+
+## Sources
+
+- [12 Del. C. 2306](https://delcode.delaware.gov/title12/c023/sc01/index.html): small estates
+- [25 Del. C. chapter 2](https://delcode.delaware.gov/title25/c002/index.html): transfer on death deeds
+
+=== how-to-avoid-probate-in-district-of-columbia
+title: How to avoid probate in Washington, DC
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Washington, DC: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-district-of-columbia
+alt: Tovakin guide to avoiding probate in Washington, DC
+cta: Start your Washington, DC living trust | trust.html
+---
+DC probate goes through the Probate Division of the Superior Court. Beneficiary designations, a transfer on death deed and a living trust can keep most of your property out of it.
+
+## Washington, DC probate at a glance
+
+| Way to avoid probate | Works for | Washington, DC |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Washington, DC
+
+**Small estate proceeding.** If your DC property subject to administration is worth $40,000 or less, your estate can use DC's simpler small estate proceeding in the Probate Division ([D.C. Code 20-351](https://code.dccouncil.gov/us/dc/council/code/sections/20-351)).
+
+## Transfer on death deeds
+
+DC allows a transfer on death deed. It must be recorded before you die ([D.C. Code 19-604.01 and following](https://code.dccouncil.gov/us/dc/council/code/sections/19-604.01)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Washington, DC. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Washington, DC](learn.html#how-to-make-a-living-trust-in-district-of-columbia) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Washington, DC?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Washington, DC?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Washington, DC?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Washington, DC guides
+
+- [How to make a will in Washington, DC](learn.html#how-to-make-a-will-in-district-of-columbia)
+- [How to make a living trust in Washington, DC](learn.html#how-to-make-a-living-trust-in-district-of-columbia)
+- [What happens if you die without a will in Washington, DC](learn.html#what-happens-if-you-die-without-a-will-in-district-of-columbia)
+
+## Sources
+
+- [D.C. Code 20-351](https://code.dccouncil.gov/us/dc/council/code/sections/20-351): small estates
+- [D.C. Code 19-604.01](https://code.dccouncil.gov/us/dc/council/code/sections/19-604.01): transfer on death deeds
+
+=== how-to-avoid-probate-in-hawaii
+title: How to avoid probate in Hawaii
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Hawaii: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-hawaii
+alt: Tovakin guide to avoiding probate in Hawaii
+cta: Start your Hawaii living trust | trust.html
+---
+Hawaii probate goes through the circuit court and can take a year or more. Hawaii's transfer on death deed and small estate rules help many families skip it.
+
+## Hawaii probate at a glance
+
+| Way to avoid probate | Works for | Hawaii |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Hawaii
+
+**Small estate affidavit.** If your estate in Hawaii is worth $100,000 or less, an heir can collect personal property with an affidavit. Vehicles registered in your name can be transferred this way no matter their value ([HRS 560:3-1201](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0003-1201.htm)).
+
+## Transfer on death deeds
+
+Hawaii allows a transfer on death deed. It must be recorded before you die ([HRS chapter 527](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0527/HRS_0527-.htm)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Hawaii. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Hawaii](learn.html#how-to-make-a-living-trust-in-hawaii) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Hawaii?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Hawaii?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Hawaii?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Hawaii guides
+
+- [How to make a will in Hawaii](learn.html#how-to-make-a-will-in-hawaii)
+- [How to make a living trust in Hawaii](learn.html#how-to-make-a-living-trust-in-hawaii)
+- [What happens if you die without a will in Hawaii](learn.html#what-happens-if-you-die-without-a-will-in-hawaii)
+
+## Sources
+
+- [HRS 560:3-1201](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0003-1201.htm): small estate affidavit
+- [HRS chapter 527](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0527/HRS_0527-.htm): transfer on death deeds
+
+=== how-to-avoid-probate-in-idaho
+title: How to avoid probate in Idaho
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Idaho: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-idaho
+alt: Tovakin guide to avoiding probate in Idaho
+cta: Start your Idaho living trust | trust.html
+---
+Idaho probate is often informal, but it still involves court filings and waiting. Because Idaho has no transfer on death deed, a living trust matters more for Idaho homeowners.
+
+## Idaho probate at a glance
+
+| Way to avoid probate | Works for | Idaho |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | No |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Idaho
+
+**Small estate affidavit.** If your probate estate is worth $100,000 or less after liens, an heir can collect personal property with an affidavit 30 days after the death ([Idaho Code 15-3-1201](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH3/SECT15-3-1201/)).
+
+## Transfer on death deeds
+
+Idaho does not have a transfer on death deed for real estate. A living trust is the usual way to keep an Idaho home out of probate. Married couples can also hold community property with right of survivorship.
+
+**Community property matters.** Idaho is a [community property state](learn.html#community-property-states).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Idaho. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Idaho](learn.html#how-to-make-a-living-trust-in-idaho) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a living trust or joint ownership with right of survivorship.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Idaho?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Idaho?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Idaho?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Idaho guides
+
+- [How to make a will in Idaho](learn.html#how-to-make-a-will-in-idaho)
+- [How to make a living trust in Idaho](learn.html#how-to-make-a-living-trust-in-idaho)
+- [What happens if you die without a will in Idaho](learn.html#what-happens-if-you-die-without-a-will-in-idaho)
+
+## Sources
+
+- [Idaho Code 15-3-1201](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH3/SECT15-3-1201/): small estate affidavit
+
+=== how-to-avoid-probate-in-kansas
+title: How to avoid probate in Kansas
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Kansas: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-kansas
+alt: Tovakin guide to avoiding probate in Kansas
+cta: Start your Kansas living trust | trust.html
+---
+Kansas probate goes through the district court. A transfer on death deed and the small estate affidavit keep many Kansas families out of it.
+
+## Kansas probate at a glance
+
+| Way to avoid probate | Works for | Kansas |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Kansas
+
+**Small estate affidavit.** If your probate assets are worth $75,000 or less, an heir can collect personal property with an affidavit ([K.S.A. 59-1507b](https://www.ksrevisor.gov/statutes/chapters/ch59/059_015_0007b.html)).
+
+## Transfer on death deeds
+
+Kansas allows a transfer on death deed. It takes effect only if recorded during your lifetime ([K.S.A. 59-3501](https://www.ksrevisor.gov/statutes/chapters/ch59/059_035_0001.html)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Kansas. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Kansas](learn.html#how-to-make-a-living-trust-in-kansas) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Kansas?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Kansas?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Kansas?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Kansas guides
+
+- [How to make a will in Kansas](learn.html#how-to-make-a-will-in-kansas)
+- [How to make a living trust in Kansas](learn.html#how-to-make-a-living-trust-in-kansas)
+- [What happens if you die without a will in Kansas](learn.html#what-happens-if-you-die-without-a-will-in-kansas)
+
+## Sources
+
+- [K.S.A. 59-1507b](https://www.ksrevisor.gov/statutes/chapters/ch59/059_015_0007b.html): small estate affidavit
+- [K.S.A. 59-3501](https://www.ksrevisor.gov/statutes/chapters/ch59/059_035_0001.html): transfer on death deeds
+
+=== how-to-avoid-probate-in-maine
+title: How to avoid probate in Maine
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Maine: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-maine
+alt: Tovakin guide to avoiding probate in Maine
+cta: Start your Maine living trust | trust.html
+---
+Maine probate goes through the county probate court. Maine's transfer on death deed and small estate affidavit give you ways to avoid it.
+
+## Maine probate at a glance
+
+| Way to avoid probate | Works for | Maine |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Maine
+
+**Small estate affidavit.** If your estate is worth $40,000 or less after liens, an amount Maine adjusts for inflation, an heir can collect personal property with an affidavit 30 days after the death ([18-C M.R.S. 3-1201](https://legislature.maine.gov/statutes/18-C/title18-Csec3-1201.html)).
+
+## Transfer on death deeds
+
+Maine allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([18-C M.R.S. 6-401 and following](https://legislature.maine.gov/statutes/18-C/title18-Cch6sec0.html)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Maine. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Maine](learn.html#how-to-make-a-living-trust-in-maine) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Maine?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Maine?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Maine?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Maine guides
+
+- [How to make a will in Maine](learn.html#how-to-make-a-will-in-maine)
+- [How to make a living trust in Maine](learn.html#how-to-make-a-living-trust-in-maine)
+- [What happens if you die without a will in Maine](learn.html#what-happens-if-you-die-without-a-will-in-maine)
+
+## Sources
+
+- [18-C M.R.S. 3-1201](https://legislature.maine.gov/statutes/18-C/title18-Csec3-1201.html): small estate affidavit
+- [18-C M.R.S. chapter 6](https://legislature.maine.gov/statutes/18-C/title18-Cch6sec0.html): transfer on death deeds
+
+=== how-to-avoid-probate-in-montana
+title: How to avoid probate in Montana
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Montana: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-montana
+alt: Tovakin guide to avoiding probate in Montana
+cta: Start your Montana living trust | trust.html
+---
+Montana probate goes through the district court. Montana's transfer on death deed and $100,000 small estate limit help many families skip it.
+
+## Montana probate at a glance
+
+| Way to avoid probate | Works for | Montana |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Montana
+
+**Small estate affidavit.** If your probate estate is worth $100,000 or less after liens, an heir can collect property with an affidavit 30 days after the death ([MCA 72-3-1101](https://mca.legmt.gov/bills/mca/title_0720/chapter_0030/part_0110/section_0010/0720-0030-0110-0010.html)).
+
+## Transfer on death deeds
+
+Montana allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([MCA 72-6-401 and following](https://mca.legmt.gov/bills/mca/title_0720/chapter_0060/part_0040/sections_index.html)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Montana. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Montana](learn.html#how-to-make-a-living-trust-in-montana) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Montana?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Montana?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Montana?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Montana guides
+
+- [How to make a will in Montana](learn.html#how-to-make-a-will-in-montana)
+- [How to make a living trust in Montana](learn.html#how-to-make-a-living-trust-in-montana)
+- [What happens if you die without a will in Montana](learn.html#what-happens-if-you-die-without-a-will-in-montana)
+
+## Sources
+
+- [MCA 72-3-1101](https://mca.legmt.gov/bills/mca/title_0720/chapter_0030/part_0110/section_0010/0720-0030-0110-0010.html): small estate affidavit
+- [MCA Title 72, Chapter 6, Part 4](https://mca.legmt.gov/bills/mca/title_0720/chapter_0060/part_0040/sections_index.html): transfer on death deeds
+
+=== how-to-avoid-probate-in-nebraska
+title: How to avoid probate in Nebraska
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Nebraska: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-nebraska
+alt: Tovakin guide to avoiding probate in Nebraska
+cta: Start your Nebraska living trust | trust.html
+---
+Nebraska probate goes through the county court. A transfer on death deed and the small estate affidavit keep many Nebraska families out of it.
+
+## Nebraska probate at a glance
+
+| Way to avoid probate | Works for | Nebraska |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Nebraska
+
+**Small estate affidavit.** If your personal property is worth $100,000 or less after liens, an heir can collect it with an affidavit 30 days after the death ([Neb. Rev. Stat. 30-24,125](https://nebraskalegislature.gov/laws/statutes.php?statute=30-24,125)).
+
+## Transfer on death deeds
+
+Nebraska allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([Neb. Rev. Stat. 76-3401 and following](https://nebraskalegislature.gov/laws/statutes.php?statute=76-3405)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Nebraska. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Nebraska](learn.html#how-to-make-a-living-trust-in-nebraska) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Nebraska?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Nebraska?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Nebraska?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Nebraska guides
+
+- [How to make a will in Nebraska](learn.html#how-to-make-a-will-in-nebraska)
+- [How to make a living trust in Nebraska](learn.html#how-to-make-a-living-trust-in-nebraska)
+- [What happens if you die without a will in Nebraska](learn.html#what-happens-if-you-die-without-a-will-in-nebraska)
+
+## Sources
+
+- [Neb. Rev. Stat. 30-24,125](https://nebraskalegislature.gov/laws/statutes.php?statute=30-24,125): small estate affidavit
+- [Neb. Rev. Stat. 76-3405](https://nebraskalegislature.gov/laws/statutes.php?statute=76-3405): transfer on death deeds
+
+=== how-to-avoid-probate-in-new-mexico
+title: How to avoid probate in New Mexico
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in New Mexico: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-new-mexico
+alt: Tovakin guide to avoiding probate in New Mexico
+cta: Start your New Mexico living trust | trust.html
+---
+New Mexico probate goes through the probate or district court. A transfer on death deed and the small estate affidavit help many families skip it.
+
+## New Mexico probate at a glance
+
+| Way to avoid probate | Works for | New Mexico |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in New Mexico
+
+**Small estate affidavit.** If your estate is worth $50,000 or less after liens, an heir can collect personal property with an affidavit 30 days after the death. It cannot be used for real estate ([NMSA 45-3-1201](https://codes.findlaw.com/nm/chapter-45-uniform-probate-code/nm-st-sect-45-3-1201/)).
+
+## Transfer on death deeds
+
+New Mexico allows a transfer on death deed. It must be recorded before you die ([NMSA 45-6-401 and following](https://law.justia.com/codes/new-mexico/2017/chapter-45/article-6/part-4/)).
+
+**Community property matters.** New Mexico is a [community property state](learn.html#community-property-states).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in New Mexico. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in New Mexico](learn.html#how-to-make-a-living-trust-in-new-mexico) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in New Mexico?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in New Mexico?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in New Mexico?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More New Mexico guides
+
+- [How to make a will in New Mexico](learn.html#how-to-make-a-will-in-new-mexico)
+- [How to make a living trust in New Mexico](learn.html#how-to-make-a-living-trust-in-new-mexico)
+- [What happens if you die without a will in New Mexico](learn.html#what-happens-if-you-die-without-a-will-in-new-mexico)
+
+## Sources
+
+- [NMSA 45-3-1201](https://codes.findlaw.com/nm/chapter-45-uniform-probate-code/nm-st-sect-45-3-1201/): small estate affidavit
+- [NMSA 45-6-401 and following](https://law.justia.com/codes/new-mexico/2017/chapter-45/article-6/part-4/): transfer on death deeds
+
+=== how-to-avoid-probate-in-north-dakota
+title: How to avoid probate in North Dakota
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in North Dakota: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-north-dakota
+alt: Tovakin guide to avoiding probate in North Dakota
+cta: Start your North Dakota living trust | trust.html
+---
+North Dakota probate goes through the district court. A transfer on death deed and the $100,000 small estate affidavit keep many families out of it.
+
+## North Dakota probate at a glance
+
+| Way to avoid probate | Works for | North Dakota |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in North Dakota
+
+**Small estate affidavit.** If your estate is worth $100,000 or less after liens, an heir can collect property with an affidavit 30 days after the death ([N.D.C.C. 30.1-23-01](https://www.ndlegis.gov/cencode/t30-1c23.pdf)).
+
+## Transfer on death deeds
+
+North Dakota allows a transfer on death deed. It must be recorded before you die ([N.D.C.C. chapter 30.1-32.1](https://www.ndlegis.gov/cencode/t30-1c32-1.pdf)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in North Dakota. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in North Dakota](learn.html#how-to-make-a-living-trust-in-north-dakota) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in North Dakota?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in North Dakota?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in North Dakota?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More North Dakota guides
+
+- [How to make a will in North Dakota](learn.html#how-to-make-a-will-in-north-dakota)
+- [How to make a living trust in North Dakota](learn.html#how-to-make-a-living-trust-in-north-dakota)
+- [What happens if you die without a will in North Dakota](learn.html#what-happens-if-you-die-without-a-will-in-north-dakota)
+
+## Sources
+
+- [N.D.C.C. 30.1-23-01](https://www.ndlegis.gov/cencode/t30-1c23.pdf): small estate affidavit
+- [N.D.C.C. chapter 30.1-32.1](https://www.ndlegis.gov/cencode/t30-1c32-1.pdf): transfer on death deeds
+
+=== how-to-avoid-probate-in-south-dakota
+title: How to avoid probate in South Dakota
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in South Dakota: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-south-dakota
+alt: Tovakin guide to avoiding probate in South Dakota
+cta: Start your South Dakota living trust | trust.html
+---
+South Dakota probate goes through the circuit court. A transfer on death deed and the small estate affidavit help many families skip it.
+
+## South Dakota probate at a glance
+
+| Way to avoid probate | Works for | South Dakota |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in South Dakota
+
+**Small estate affidavit.** If your estate is worth $100,000 or less after liens, an heir can collect personal property with an affidavit 30 days after the death ([SDCL 29A-3-1201](https://sdlegislature.gov/Statutes/29A-3-1201)).
+
+## Transfer on death deeds
+
+South Dakota allows a transfer on death deed. It must be recorded before you die ([SDCL 29A-6-401 and following](https://sdlegislature.gov/Statutes/29A-6-403)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in South Dakota. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in South Dakota](learn.html#how-to-make-a-living-trust-in-south-dakota) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in South Dakota?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in South Dakota?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in South Dakota?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More South Dakota guides
+
+- [How to make a will in South Dakota](learn.html#how-to-make-a-will-in-south-dakota)
+- [How to make a living trust in South Dakota](learn.html#how-to-make-a-living-trust-in-south-dakota)
+- [What happens if you die without a will in South Dakota](learn.html#what-happens-if-you-die-without-a-will-in-south-dakota)
+
+## Sources
+
+- [SDCL 29A-3-1201](https://sdlegislature.gov/Statutes/29A-3-1201): small estate affidavit
+- [SDCL Title 29A, Chapter 6](https://sdlegislature.gov/Statutes/29A-6-403): transfer on death deeds
+
+=== how-to-avoid-probate-in-vermont
+title: How to avoid probate in Vermont
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Vermont: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-vermont
+alt: Tovakin guide to avoiding probate in Vermont
+cta: Start your Vermont living trust | trust.html
+---
+Vermont probate goes through the Probate Division of the Superior Court. Vermont's enhanced life estate deed lets you pass your home outside of it.
+
+## Vermont probate at a glance
+
+| Way to avoid probate | Works for | Vermont |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | No, but Vermont has an enhanced life estate deed |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Vermont
+
+**Small estate.** If your estate is only personal property worth $45,000 or less, it can use Vermont's simpler small estate procedure in the Probate Division ([14 V.S.A. 1901](https://legislature.vermont.gov/statutes/fullchapter/14/081)).
+
+## Transfer on death deeds
+
+Vermont does not have a transfer on death deed, but it does have an enhanced life estate deed. You keep full ownership and control for life, can sell or change it without the beneficiary's consent, and the property passes at your death without probate ([27 V.S.A. 651 to 660](https://legislature.vermont.gov/statutes/fullchapter/27/006)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Vermont. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Vermont](learn.html#how-to-make-a-living-trust-in-vermont) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use an enhanced life estate deed, a living trust, or joint ownership with right of survivorship.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Vermont?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Vermont?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Vermont?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Vermont guides
+
+- [How to make a will in Vermont](learn.html#how-to-make-a-will-in-vermont)
+- [How to make a living trust in Vermont](learn.html#how-to-make-a-living-trust-in-vermont)
+- [What happens if you die without a will in Vermont](learn.html#what-happens-if-you-die-without-a-will-in-vermont)
+
+## Sources
+
+- [14 V.S.A. chapter 81](https://legislature.vermont.gov/statutes/fullchapter/14/081): small estates
+- [27 V.S.A. chapter 6](https://legislature.vermont.gov/statutes/fullchapter/27/006): enhanced life estate deeds
+
+=== how-to-avoid-probate-in-west-virginia
+title: How to avoid probate in West Virginia
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in West Virginia: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-west-virginia
+alt: Tovakin guide to avoiding probate in West Virginia
+cta: Start your West Virginia living trust | trust.html
+---
+West Virginia probate goes through the county commission. A transfer on death deed and the small estate procedure keep many families out of it.
+
+## West Virginia probate at a glance
+
+| Way to avoid probate | Works for | West Virginia |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in West Virginia
+
+**Small estate affidavit.** If you owned no probate real estate and your small assets are worth $50,000 or less, a successor can file a small estate affidavit with the county clerk 30 days after the death if named as executor, or 60 days otherwise ([W. Va. Code 44-1A](https://code.wvlegislature.gov/44-1A-2/)).
+
+## Transfer on death deeds
+
+West Virginia allows a transfer on death deed. It must be recorded before you die ([W. Va. Code 36-12](https://code.wvlegislature.gov/36-12/)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in West Virginia. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in West Virginia](learn.html#how-to-make-a-living-trust-in-west-virginia) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in West Virginia?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in West Virginia?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in West Virginia?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More West Virginia guides
+
+- [How to make a will in West Virginia](learn.html#how-to-make-a-will-in-west-virginia)
+- [How to make a living trust in West Virginia](learn.html#how-to-make-a-living-trust-in-west-virginia)
+- [What happens if you die without a will in West Virginia](learn.html#what-happens-if-you-die-without-a-will-in-west-virginia)
+
+## Sources
+
+- [W. Va. Code 44-1A](https://code.wvlegislature.gov/44-1A-2/): small estates
+- [W. Va. Code 36-12](https://code.wvlegislature.gov/36-12/): transfer on death deeds
+
+=== how-to-avoid-probate-in-wyoming
+title: How to avoid probate in Wyoming
+category: Probate guides
+date: 2026-12-14
+summary: Ways to keep your property out of probate in Wyoming: small estate rules, transfer on death options, beneficiary designations and a living trust.
+image: learn-avoid-wyoming
+alt: Tovakin guide to avoiding probate in Wyoming
+cta: Start your Wyoming living trust | trust.html
+---
+Wyoming probate goes through the district court. Wyoming's small estate limit is one of the highest in the country, and it also allows transfer on death deeds.
+
+## Wyoming probate at a glance
+
+| Way to avoid probate | Works for | Wyoming |
+|---|---|---|
+| Beneficiary designations | Retirement accounts, life insurance, bank and brokerage accounts | Yes |
+| Joint ownership with right of survivorship | Real estate, bank accounts, vehicles | Yes |
+| Transfer on death deed | Real estate | Yes |
+| Small estate procedure | Smaller estates | Yes, with limits |
+| Living trust | Almost any property you put in it | Yes |
+
+## Small estates in Wyoming
+
+**Small estate affidavit.** If your Wyoming estate is worth $400,000 or less after liens, an heir can collect property with an affidavit 30 days after the death. For real estate, a court can issue a summary decree of distribution under the same $400,000 limit ([W.S. 2-1-201 and 2-1-205](https://wyoleg.gov/statutes/compress/title02.pdf)).
+
+## Transfer on death deeds
+
+Wyoming allows a deed or title that transfers property on death. It must be recorded before you die ([W.S. 2-18-103](https://wyoleg.gov/statutes/compress/title02.pdf)).
+
+## Beneficiary designations
+
+Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
+
+## Joint ownership
+
+Property you own with someone as joint tenants with right of survivorship passes to the surviving owner automatically. It is simple, but it gives the other owner rights now, and it only delays probate until the last owner dies.
+
+## A living trust
+
+A funded living trust is the most complete way to avoid probate in Wyoming. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Wyoming](learn.html#how-to-make-a-living-trust-in-wyoming) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Which should you use?
+
+- **Bank, brokerage and retirement accounts:** name beneficiaries.
+- **Your home:** Use a transfer on death deed, joint ownership with right of survivorship, or a living trust.
+- **Everything together, with one plan:** a living trust, with a pour-over will as a backup.
+
+## Frequently asked questions
+
+**Is probate required in Wyoming?** Only for property that doesn't pass another way. Property with a named beneficiary, joint property and property in a living trust skip probate.
+
+**Does a will avoid probate in Wyoming?** No. A will tells the probate court what you want, but the will itself goes through probate.
+
+**What is the cheapest way to avoid probate in Wyoming?** Beneficiary designations are free. A living trust costs more up front but covers everything in one place.
+
+## More Wyoming guides
+
+- [How to make a will in Wyoming](learn.html#how-to-make-a-will-in-wyoming)
+- [How to make a living trust in Wyoming](learn.html#how-to-make-a-living-trust-in-wyoming)
+- [What happens if you die without a will in Wyoming](learn.html#what-happens-if-you-die-without-a-will-in-wyoming)
+
+## Sources
+
+- [Wyoming Statutes Title 2](https://wyoleg.gov/statutes/compress/title02.pdf): sections 2-1-201, 2-1-205 and 2-18-103
 `;
