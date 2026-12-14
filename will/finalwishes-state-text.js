@@ -188,12 +188,14 @@ window.FINALWISHES_SHARED['finalwishes_execution'] = String.raw`
 // DRAFTER NOTE: Alaska disposition-document route: the principal signs and the instrument is acknowledged before a notary public.
 // Alaska, AS 09.63.100(a)(1) (individual acknowledgment); seal and expiration per AS 09.63.100(b)
 @line State of Alaska
-@line ____________________________ Judicial District
-@line The foregoing instrument was acknowledged before me this ______ day of __________________, 20____, by {{name}}.
+@line ____________________________ Judicial District (or County of ____________________ or Municipality of ____________________)
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by {{name}} (name of person who acknowledged).
 @line ________________________________________
 @line Signature of Person Taking Acknowledgment
-@line Title or Rank: ____________________________
-@line Serial Number, if any: __________________
+@line ________________________________________
+@line Title or Rank
+@line ________________________________________
+@line Serial Number, if any
 @line My Commission Expires: ____________________
 @line (Seal)
 
@@ -291,24 +293,28 @@ We attest that {{name}} subscribed this written disposition document in our pres
 // Delaware short form, 29 Del. C. 4329 (individual capacity)
 @line State of Delaware
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 [[elif signing_state=DISTRICT_COLUMBIA]]
 // DRAFTER NOTE: District of Columbia requires the written directions/designation to be dated and signed. No universal witness or notary validity requirement applies to this route. The acknowledgment below is optional and included as the Tovakin execution standard.
 @sub Notarial Acknowledgment
 // District of Columbia short form, D.C. Code 1-1231.15 (individual capacity)
 @line District of Columbia
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Seal)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line [Seal]
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 [[elif signing_state=FLORIDA]]
 // DRAFTER NOTE: Florida recognizes written inter vivos directions within its statutory priority framework. The acknowledgment below is included as Tovakin's default execution standard and is not represented as a separate statutory validity requirement.
@@ -343,7 +349,7 @@ The separate Georgia disposition affidavit shall substantially follow the curren
 // Hawaii, HRS 502-41 (form 6) and 502-42 (individual acknowledgment); certificate elements per HRS 456-21
 @line State of Hawaii
 @line City and County of / County of ____________________________
-@line On ____________________, before me personally appeared {{name}}, to me personally known or proved to me through satisfactory evidence of identity, who, being by me duly sworn or affirmed, did say that such person executed the foregoing instrument as the free act and deed of such person.
+@line On ____________________ (insert date), before me personally appeared {{name}}, to me personally known, who, being by me duly sworn (or affirmed), did say that such person executed the foregoing instrument as the free act and deed of such person, and if applicable in the capacity shown, having been duly authorized to execute such instrument in such capacity.
 @line ________________________________________
 @line Notary Public, State of Hawaii
 @line Printed Name: ____________________________
@@ -358,7 +364,8 @@ The separate Georgia disposition affidavit shall substantially follow the curren
 // Idaho short form, Idaho Code 51-116(1) (individual capacity)
 @line State of Idaho
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notary public
 @line (Stamp)
@@ -454,12 +461,13 @@ We declare that {{name}} signed this declaration in our presence, and that each 
 // Iowa Code 144C.6(2)(b); short form 9B.16(1)
 @line State of Iowa
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ (Date) by {{name}} (Name(s) of individual(s))
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 [[end]]
 [[end]]
 
@@ -469,11 +477,13 @@ We declare that {{name}} signed this declaration in our presence, and that each 
 // Kansas short form, K.A.R. 7-43-17(a)(1) (individual capacity) (verify against official code)
 @line State of Kansas
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of person(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Official stamp)
-@line Title of office: ________________________________
+@line [official Stamp]
+@line ________________________________________
+@line Title of office
 @line My commission expires: ____________________
 
 [[elif signing_state=KENTUCKY]]
@@ -529,13 +539,14 @@ The Declarant appeared before me and acknowledged that the Declarant voluntarily
 // Maine short form, 4 M.R.S. 1917(1) (individual capacity); printed name required by 1916(1)(F)
 @line State of Maine
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on ____________________ by {{name}}
+@line                           Date                                  Name(s) of individual(s)
 @line ________________________________________
 @line Signature of notarial officer
-@line Printed name: ________________________________
-@line (Stamp, if any)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp or printed name ____________________
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 [[elif signing_state=MARYLAND]]
 // DRAFTER NOTE: Maryland requires the individual and ONE witness to sign in each other's presence. A notary is not substituted for this witness requirement.
@@ -630,11 +641,12 @@ I witnessed {{name}} sign and date these written final-disposition directions.
 // Montana short form, MCA 1-5-610(1) (individual capacity)
 @line State of Montana
 @line County of ____________________________
-@line This record was acknowledged before me on ____________________ by {{name}}.
+@line This record was acknowledged before me on (date) ____________________ by (name(s) of individual(s)) {{name}}
 @line ________________________________________
-@line Signature of notarial officer
-@line (Official stamp)
-@line Printed name and title of officer (if not shown in stamp): ________________________________
+@line (Signature of notarial officer)
+@line (Official Stamp)
+@line ________________________________________
+@line (Printed name and title of officer (if not shown in stamp))
 @sub Disposition Directions — Two Witnesses
 
 We witnessed {{name}} sign the written disposition directions and are adults qualified to witness under Montana law.
@@ -653,12 +665,15 @@ We witnessed {{name}} sign the written disposition directions and are adults qua
 // DRAFTER NOTE: The Nebraska standalone right-of-disposition designation is made by affidavit before a notary public in substantially the statutory form. Attached lawful directions may be incorporated into that route.
 @sub Notarial Acknowledgment
 // Nebraska Statutory Short Form of Acknowledgment, Neb. Rev. Stat. 64-206(1)
-@line State of Nebraska
-@line County of ____________________________
-@line The foregoing instrument was acknowledged before me this ____________________ by {{name}}.
+@line State of Nebraska.
+@line County of ____________________________.
+@line The foregoing instrument was acknowledged before me this ____________________ (date) by {{name}} (name of person acknowledged).
 @line ________________________________________
-@line Signature of notary public
-@line Title or rank: ________________________________
+@line (Signature of Person Taking Acknowledgment)
+@line ________________________________________
+@line (Title or Rank)
+@line ________________________________________
+@line (Serial Number, if any)
 @line (Seal)
 @line My commission expires: ____________________
 
@@ -668,11 +683,12 @@ We witnessed {{name}} sign the written disposition directions and are adults qua
 // Nevada short form, NRS 240.166 (individual capacity)
 @line State of Nevada
 @line County of ____________________________
-@line This instrument was acknowledged before me on ____________________ by {{name}}.
+@line This instrument was acknowledged before me on ____________________ (date) by {{name}} (name(s) of person(s)).
 @line ________________________________________
-@line Signature of notarial officer
+@line (Signature of notarial officer)
 @line (Seal, if any)
-@line Title and rank (optional): ________________________________
+@line ________________________________________
+@line (Title and rank (optional))
 
 [[elif signing_state=NEW_HAMPSHIRE]]
 // DRAFTER NOTE: New Hampshire requires the designation and instructions used under this route to be written and signed. No universal witness or notary validity requirement is stated in the controlling disposition provisions. The acknowledgment below is optional and included as the Tovakin execution standard.

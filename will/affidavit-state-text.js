@@ -38,10 +38,11 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 @line State of Alaska
 @line ____________________________ Judicial District
 @line Subscribed and sworn to or affirmed before me at ____________________ on ____________________.
+@line                                                           (date)
 @line ________________________________________
-@line Signature of Person Taking Acknowledgment
-@line Title or Rank: ____________________________
-@line Serial Number, if any: __________________
+@line Signature of Officer
+@line ________________________________________
+@line Title of Officer
 @line My Commission Expires: ____________________
 @line (Seal)
 
@@ -130,12 +131,14 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Delaware short form, 29 Del. C. 4329 (verification on oath)
 @line State of Delaware
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of individual(s) making statement
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=DISTRICT_COLUMBIA]]
@@ -146,12 +149,14 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 @sub Verification on Oath or Affirmation
 // District of Columbia short form, D.C. Code 1-1231.15 (verification on oath)
 @line District of Columbia
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of individual(s) making statement
 @line ________________________________________
 @line Signature of notarial officer
-@line (Seal)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line [Seal]
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=FLORIDA]]
@@ -213,7 +218,8 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Idaho short form, Idaho Code 51-116(3) (verification on oath)
 @line State of Idaho
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of individual(s) making statement
 @line ________________________________________
 @line Signature of notary public
 @line (Stamp)
@@ -262,12 +268,13 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Iowa short form, Iowa Code 9B.16(3)
 @line State of Iowa
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ (Date) by ____________________________ (Name(s) of individual(s) making statement)
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=KANSAS]]
@@ -279,11 +286,13 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Kansas short form, K.A.R. 7-43-17(a)(3) (verify against official code)
 @line State of Kansas
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of person(s) making statement
 @line ________________________________________
 @line Signature of notarial officer
-@line (Official stamp)
-@line Title of office: ________________________________
+@line [official Stamp]
+@line ________________________________________
+@line Title of office
 @line My commission expires: ____________________
 
 
@@ -324,13 +333,14 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Maine short form, 4 M.R.S. 1917(3)
 @line State of Maine
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of individual(s) making statement
 @line ________________________________________
 @line Signature of notarial officer
-@line Printed name: ________________________________
-@line (Stamp, if any)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp or printed name ____________________
+@line [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=MARYLAND]]
@@ -340,13 +350,13 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 @line {{affiant_name}}, {{affiant_capacity}} / Affiant
 @sub Verification on Oath or Affirmation
 // Maryland short form, State Gov't 18-216(d)
-@line State of Maryland
-@line County/City of ____________________________
-@line Signed and sworn to (or affirmed) before me on the _____ day of ____________________, 20____ by ____________________________.
+@line State of Maryland.
+@line County of ____________________________.
+@line Signed and sworn to (or affirmed) before me on the _____ day of ____________________, 20____ by ____________________________
 @line ________________________________________
 @line Signature of notarial officer
-@line Title of office: ________________________________
-@line (Stamp)
+@line Title of office
+@line Stamp
 @line My commission expires: ____________________
 
 
@@ -438,11 +448,12 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Montana short form, MCA 1-5-610(3) (jurat)
 @line State of Montana
 @line County of ____________________________
-@line This record was signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line This record was signed and sworn to (or affirmed) before me on (date) ____________________ by (name(s) of individual(s)) ____________________________
 @line ________________________________________
-@line Signature of notarial officer
+@line (Signature of notarial officer)
 @line (Official stamp)
-@line Printed name and title of officer (if not shown in stamp): ________________________________
+@line ________________________________________
+@line Printed name and title of officer (if not shown in stamp)
 
 
 [[elif signing_state=NEBRASKA]]
@@ -471,11 +482,12 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Nevada short form, NRS 240.167
 @line State of Nevada
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ (date) by ____________________________ (name(s) of person(s) making statement).
 @line ________________________________________
-@line Signature of notarial officer
+@line (Signature of notarial officer)
 @line (Seal, if any)
-@line Title and rank (optional): ________________________________
+@line ________________________________________
+@line (Title and rank (optional))
 
 
 [[elif signing_state=NEW_HAMPSHIRE]]
@@ -519,11 +531,13 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // New Mexico short form, NMSA 1978 § 14-14A-15(C)
 @line State of New Mexico
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of individual(s) making statement
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
+@line Stamp
+@line ________________________________________
+@line Title of office
 @line Commission number: ____________________
 @line My commission expires: ____________________
 
@@ -570,12 +584,14 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // North Dakota short form, N.D.C.C. § 44-06.1-19(3)
 @line State of North Dakota
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of individual(s) making statement
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line Stamp [____________________]
+@line ________________________________________
+@line Title of office
+@line [My commission expires: ____________________.]
 
 
 [[elif signing_state=OHIO]]
@@ -602,13 +618,14 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Oklahoma short form, 49 O.S. § 119(3); 49 O.S. § 5(A)
 @line State of Oklahoma
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ (date) by ____________________________ (name(s) of person(s) making statement).
 @line ________________________________________
-@line Signature of notarial officer
-@line (Seal)
-@line Title (and Rank): ________________________________
+@line (Signature of notarial officer)
+@line (Seal, if any)
+@line ________________________________________
+@line Title (and Rank)
+@line (My commission expires: ____________________)
 @line Commission No.: ____________________
-@line My commission expires: ____________________
 
 
 [[elif signing_state=OREGON]]
@@ -620,11 +637,10 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Oregon short form, ORS 194.285(3)
 @line State of Oregon
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
-@line ________________________________________
-@line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
+@line Signed and sworn to (or affirmed) before me on (date) ____________________ by (name(s) of individual(s)) making statement ____________________________.
+@line Signature of notarial officer: ________________________________________
+@line Stamp (if required):
+@line Title of office: ____________________________
 @line My commission expires: ____________________
 
 
@@ -737,11 +753,11 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 @sub Jurat
 // Utah form, Utah Code § 46-1-6.5(2)(b)
 @line State of Utah
+@line §
 @line County of ____________________________
-@line Subscribed and sworn to before me, ____________________________, on this ______ day of ____________________, in the year ________, by ____________________________.
-@line ________________________________________
+@line Subscribed and sworn to before me ____________________________, on this ______ day of ____________________, in the year ________, by ____________________________.
+@line ( Notary's Official Seal) ________________________________________
 @line Notary Signature
-@line (Notary's Official Seal)
 
 
 [[elif signing_state=VERMONT]]
@@ -753,13 +769,14 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Vermont short form, 26 V.S.A. § 5368(3); § 5367
 @line State of Vermont
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           Date                                  Name(s) of individual(s) making statement
 @line ________________________________________
 @line Signature of notary public
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
-@line Printed name and commission number (if no stamp is affixed): ________________________________
+@line Stamp [____________________]
+@line Title of office
+@line [My commission expires: ____________________]
+@line Printed name and commission number (if no stamp is affixed): ____________________________
 
 
 [[elif signing_state=VIRGINIA]]
@@ -788,12 +805,14 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Washington short form, RCW 42.45.140(3)
 @line State of Washington
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ (date) by ____________________________ (name(s) of individuals making statement).
 @line ________________________________________
-@line Signature of notary public
+@line (Signature of notary public)
 @line (Stamp)
-@line Title of office: ________________________________
+@line ________________________________________
+@line (Title of office)
 @line My commission expires: ____________________
+@line (date)
 
 
 [[elif signing_state=WEST_VIRGINIA]]
@@ -805,11 +824,12 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // West Virginia short form, W. Va. Code § 39-4-16(3); § 39-4-15
 @line State of West Virginia
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________
+@line                           [Date]                                  [Name(s) of individual(s) making statement]
 @line ________________________________________
 @line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
+@line Stamp
+@line Title of office ____________________________
 @line My commission expires: ____________________
 
 
@@ -822,12 +842,12 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Wisconsin short form, Wis. Stat. § 140.16(3); § 140.15
 @line State of Wisconsin
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ (date) by ____________________________ (name(s) of individual(s) making statement).
 @line ________________________________________
-@line Signature of notarial officer
-@line (Stamp)
-@line Title of office: ________________________________
-@line My commission expires: ____________________
+@line (Signature of notarial officer)
+@line ________________________________________
+@line (Title of office)
+@line [My commission expires: ____________________]
 
 
 [[elif signing_state=WYOMING]]
@@ -839,11 +859,12 @@ window.AFFIDAVIT_SHARED['affidavit_execution'] = String.raw`
 // Wyoming short form, W.S. 32-3-115(a)(iii); § 32-3-114
 @line State of Wyoming
 @line County of ____________________________
-@line Signed and sworn to (or affirmed) before me on ____________________ by ____________________________.
+@line Signed and sworn to (or affirmed) before me on ____________________ (date) by ____________________________ (name(s) of person(s) making statement).
 @line ________________________________________
-@line (Stamp)  Signature of notarial officer
-@line Title (and Rank): ________________________________
-@line My commission expires: ____________________
+@line (Stamp) (Signature of notarial officer)
+@line ________________________________________
+@line Title (and Rank)
+@line [My commission expires: ____________________]
 
 [[end]]
 `;
