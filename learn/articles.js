@@ -1680,4 +1680,409 @@ Your download comes with step-by-step [signing instructions](signing.html) for S
 
 - [South Carolina Code title 62, chapter 2](https://www.scstatehouse.gov/code/t62c002.php): wills, sections 62-2-501 to 62-2-512
 - [South Carolina Code title 62, chapter 3](https://www.scstatehouse.gov/code/t62c003.php): small estates, section 62-3-1201
+
+=== how-to-make-a-will-in-oklahoma
+title: How to make a will in Oklahoma
+category: State guides
+date: 2026-12-13
+summary: Oklahoma will rules in plain English: signing at the end, telling your witnesses, handwritten wills, self-proving options and small estate affidavits.
+image: learn-state-oklahoma
+alt: Tovakin guide to making a will in Oklahoma
+cta: Start your Oklahoma will free | will.html
+---
+An Oklahoma will is valid without a lawyer if you are over 18 and of sound mind, you sign it at the end in front of two witnesses, you tell them it is your will, and they sign at the end at your request. Oklahoma also accepts a will written entirely in your own hand, with no witnesses.
+
+## Oklahoma will rules at a glance
+
+| Requirement | Oklahoma rule | Law |
+|---|---|---|
+| Who can make a will | Anyone over 18 and of sound mind | [84 O.S. 41](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf) |
+| Where you sign | At the end of the will, or someone signs for you in your presence at your direction | [84 O.S. 55](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf) |
+| Telling the witnesses | When you sign or acknowledge, you declare to the witnesses that the document is your will | [84 O.S. 55](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf) |
+| Witnesses | Two, who each sign at the end, at your request and in your presence, and write where they live | [84 O.S. 55, 56](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf) |
+| Self-proving | Optional. Before a notary, or by declarations signed under penalty of perjury | [84 O.S. 55](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf) |
+| Handwritten will | Valid without witnesses if entirely written, dated and signed in your own hand | [84 O.S. 54](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf) |
+| Gifts to a witness | Void unless two other witnesses signed. The witness keeps up to their no-will share | [84 O.S. 143, 144](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf) |
+
+## Who can make a will, and who can witness it
+
+You can make an Oklahoma will if you are over 18 and of sound mind. Being under a guardianship or conservatorship does not stop you, but in that case you sign and acknowledge the will before a district court judge.
+
+Sign at the end of the will while your two witnesses watch, or tell them the signature already there is yours. At the same time, tell them the document is your will. Each witness then signs at the end, at your request and in your presence, and writes their place of residence next to their name. A missing address does not make the will invalid.
+
+**Pick witnesses who get nothing under your will.** A gift to a witness is void unless two other competent witnesses also signed. The witness still keeps up to what they would have received without a will ([84 O.S. 143 and 144](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf)).
+
+## What "self-proved" means
+
+A self-proved will is admitted to probate without anyone testifying about the signing, unless someone contests it. Oklahoma gives you two ways to do it, at the signing or later while you and your witnesses are living ([84 O.S. 55](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf)):
+
+- **With a notary:** you acknowledge the will and your witnesses sign affidavits in front of an officer who can take acknowledgments and give oaths, using the form in the statute.
+- **Without a notary:** you and your witnesses sign written declarations, in substantially the statute's form, under penalty of perjury.
+
+**Tip:** Complete the self-proving step at the same sitting as the will, while everyone is in one room.
+
+## Handwritten wills in Oklahoma
+
+Oklahoma accepts a holographic will that is entirely written, dated and signed in your own handwriting. It needs no witnesses and no other formalities ([84 O.S. 54](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf)). Any printed or typed words can cause problems, and handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate and small estates
+
+**Small estates.** If the Oklahoma property passing by will or without a will is worth $50,000 or less after liens, a successor can collect it with an affidavit once 10 days have passed since the death, as long as no probate case is pending ([58 O.S. 393](https://oklegislature.gov/OK_Statutes/CompleteTitles/os58.pdf)).
+
+**Will or living trust in Oklahoma?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Keeping your will current.** Divorce or annulment revokes gifts to a former spouse, who is treated as having died before you, unless you remarry them or sign a new will afterward ([84 O.S. 114](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- Tell both witnesses the document is your will.
+- Sign at the end of the will while they watch.
+- Each witness signs at the end and writes their city and state.
+- Complete the self-proving step, in front of a notary or with signed declarations.
+- Store the original where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Oklahoma.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Oklahoma?** No. A notary is one way to make the will self-proved, and signed declarations under penalty of perjury are the other.
+
+**How many witnesses does an Oklahoma will need?** Two, who sign at the end at your request and in your presence.
+
+**Is a handwritten will valid in Oklahoma?** Yes, if it is entirely written, dated and signed in your own hand.
+
+## Sources
+
+- [Oklahoma Statutes Title 84](https://oklegislature.gov/OK_Statutes/CompleteTitles/os84.pdf): wills, sections 41 (who may make a will), 54 (handwritten wills), 55 and 56 (signing, witnesses and self-proving), 114 (divorce), 143 and 144 (witnesses who are beneficiaries)
+- [Oklahoma Statutes Title 58](https://oklegislature.gov/OK_Statutes/CompleteTitles/os58.pdf): probate, section 393 (small estate affidavit)
+
+=== how-to-make-a-will-in-oregon
+title: How to make a will in Oregon
+category: State guides
+date: 2026-12-13
+summary: Oregon will rules in plain English: two witnesses, no handwritten-will exception, witness affidavits, small estates and Oregon's estate tax.
+image: learn-state-oregon
+alt: Tovakin guide to making a will in Oregon
+cta: Start your Oregon will free | will.html
+---
+An Oregon will is valid without a lawyer if you are 18 or older (or married or emancipated) and of sound mind, and two witnesses see you sign or acknowledge it and then sign it themselves. Oregon has no handwritten-will exception and its own estate tax, so both are worth knowing about.
+
+## Oregon will rules at a glance
+
+| Requirement | Oregon rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind who is 18 or older, or who has been married or emancipated | [ORS 112.225](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html) |
+| Signing | You sign, someone signs at your direction, or you acknowledge your signature, in the witnesses' presence | [ORS 112.235](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html) |
+| Witnesses | At least two, who see the signing or acknowledgment and sign within a reasonable time | [ORS 112.235](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html) |
+| Paper only | An electronic record does not count as a writing for a will | [ORS 112.235](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html) |
+| Witness affidavit | Optional. Lets the court accept the will without the witnesses appearing | [ORS 113.055](https://www.oregonlegislature.gov/bills_laws/ors/ors113.html) |
+| Handwritten will | No special rule. It still needs two witnesses | [ORS 112.235](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html) |
+| Gifts to a witness | An interested witness does not make the will invalid | [ORS 112.245](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html) |
+
+## Who can make a will, and who can witness it
+
+You can make an Oregon will if you are of sound mind and at least 18, or younger if you have been married or emancipated.
+
+At least two witnesses must see you sign the will, or hear you acknowledge a signature you already made. Each witness then signs within a reasonable time. Oregon wills must be on paper: the statute says an electronic record does not count.
+
+**Pick witnesses who get nothing under your will.** Oregon does not void a will because a witness inherits under it, but witnesses who receive nothing make the will harder to challenge.
+
+## Making probate easier
+
+Oregon does not use the word "self-proved," but it has the same idea. An attesting witness can sign an affidavit, at the signing or later, and attach it to the will. The court accepts it as evidence with the same weight as live testimony. An interested person can still ask, within a set time after notice, for the witness to appear ([ORS 113.055](https://www.oregonlegislature.gov/bills_laws/ors/ors113.html)).
+
+**Tip:** Have your witnesses sign their affidavits at the same sitting as the will, in front of a notary.
+
+## Handwritten wills in Oregon
+
+Oregon has no special rule for unwitnessed handwritten wills, so a handwritten will needs two witnesses like any other. If a will was not signed correctly, a court can still treat it as valid if there is clear and convincing evidence that you meant it to be your will ([ORS 112.238](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html)). That takes a court proceeding, so it is far better to sign properly.
+
+## Probate, small estates and estate tax
+
+**Small estates.** A successor can file a small estate affidavit 30 days after the death if the estate's personal property is worth $75,000 or less and its real property is worth $200,000 or less ([ORS 114.515](https://www.oregonlegislature.gov/bills_laws/ors/ors114.html)).
+
+**Estate tax.** Oregon has its own estate tax. An estate worth $1 million or more must file an Oregon return ([Oregon Department of Revenue](https://www.oregon.gov/dor/programs/individuals/pages/estate.aspx)).
+
+**Will or living trust in Oregon?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and their appointment as personal representative, unless the will shows you meant otherwise ([ORS 112.315](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want witness affidavits, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs the will.
+- Your witnesses sign their affidavits in front of the notary.
+- Store the original paper will where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Oregon.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Oregon?** No. A notary is used only for the optional witness affidavits.
+
+**How many witnesses does an Oregon will need?** At least two, who see you sign or acknowledge the will.
+
+**Is a handwritten will valid in Oregon?** Only if two people witness it like any other will.
+
+**Does Oregon have an estate tax?** Yes. Estates of $1 million or more must file an Oregon estate tax return.
+
+## Sources
+
+- [ORS chapter 112](https://www.oregonlegislature.gov/bills_laws/ors/ors112.html): wills, sections 112.225 (who may make a will), 112.235 (signing and witnesses), 112.238 (wills not properly signed), 112.245 (interested witnesses), 112.315 (divorce)
+- [ORS chapter 113](https://www.oregonlegislature.gov/bills_laws/ors/ors113.html): probate, section 113.055 (witness affidavits)
+- [ORS chapter 114](https://www.oregonlegislature.gov/bills_laws/ors/ors114.html): small estates, section 114.515
+- [Oregon Department of Revenue: estate tax](https://www.oregon.gov/dor/programs/individuals/pages/estate.aspx)
+
+=== how-to-make-a-will-in-utah
+title: How to make a will in Utah
+category: State guides
+date: 2026-12-13
+summary: Utah will rules in plain English: two witnesses, handwritten wills, making your will self-proved, and small estate affidavits.
+image: learn-state-utah
+alt: Tovakin guide to making a will in Utah
+cta: Start your Utah will free | will.html
+---
+A Utah will is valid without a lawyer if you are 18 or older with testamentary capacity, you sign it, and two witnesses sign it too. Utah also accepts a handwritten will with no witnesses if your signature and the important parts are in your own handwriting.
+
+## Utah will rules at a glance
+
+| Requirement | Utah rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older with testamentary capacity | [Utah Code 75-2-501](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S501.html) |
+| Signing | You sign, or someone signs your name in your conscious presence at your direction | [75-2-502](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S502.html) |
+| Witnesses | At least two | [75-2-502](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S502.html) |
+| Notary | Not required. Used only to make the will self-proved | [75-2-504](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S504.html) |
+| Handwritten will | Valid without witnesses if your signature and the important parts are in your handwriting | [75-2-502](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S502.html) |
+| Gifts to a witness | An interested witness does not make the will or any gift invalid | [75-2-505](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S505.html) |
+
+## Who can make a will, and who can witness it
+
+You can make a Utah will if you are 18 or older and have testamentary capacity when you sign. That means you can identify your family and the other people in your life, understand what you own, and form a plan for who gets it. You are presumed to have capacity, even if you are under a guardianship or conservatorship ([75-2-501](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S501.html)).
+
+Sign the will, or have someone sign your name in your conscious presence and at your direction. At least two witnesses then sign it. Anyone generally competent to be a witness can serve.
+
+**Pick witnesses who get nothing under your will.** Utah does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You acknowledge the will and your witnesses sign sworn affidavits in front of a notary or another officer who can give oaths. The officer adds a certificate under seal. You can do this at the signing or any time later ([75-2-504](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S504.html)).
+
+**Tip:** Many banks and shipping stores have a notary on site. Ask whether they can also provide two witnesses.
+
+## Handwritten wills in Utah
+
+Utah accepts a handwritten will, called a holographic will, without witnesses if your signature and the will's important parts are in your own handwriting ([75-2-502](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S502.html)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate and small estates
+
+**Small estates.** If the estate is worth $100,000 or less after liens, a successor can collect personal property with an affidavit once 30 days have passed since the death, as long as no probate case is pending ([75-3-1201](https://le.utah.gov/xcode/Title75/Chapter3/75-3-S1201.html)).
+
+**Will or living trust in Utah?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and the former spouse's relatives, and removes them as personal representative or trustee, unless the will or a court order says otherwise ([75-2-804](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S804.html)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of your witnesses.
+- Each witness signs the will.
+- You acknowledge the will and your witnesses sign the affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Utah.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Utah?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Utah will need?** At least two.
+
+**Is a handwritten will valid in Utah?** Yes, if your signature and the important parts are in your own handwriting.
+
+## Sources
+
+- [Utah Code 75-2-501](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S501.html): who may make a will
+- [Utah Code 75-2-502](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S502.html): signing, witnesses and handwritten wills
+- [Utah Code 75-2-504](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S504.html): self-proved wills
+- [Utah Code 75-2-505](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S505.html): who may witness
+- [Utah Code 75-2-804](https://le.utah.gov/xcode/Title75/Chapter2/75-2-S804.html): effect of divorce
+- [Utah Code 75-3-1201](https://le.utah.gov/xcode/Title75/Chapter3/75-3-S1201.html): small estates
+
+=== how-to-make-a-will-in-nevada
+title: How to make a will in Nevada
+category: State guides
+date: 2026-12-13
+summary: Nevada will rules in plain English: two witnesses, handwritten and electronic wills, the self-proving declaration that needs no notary, and community property.
+image: learn-state-nevada
+alt: Tovakin guide to making a will in Nevada
+cta: Start your Nevada will free | will.html
+---
+A Nevada will is valid without a lawyer if you are over 18 and of sound mind, you sign it, and two competent witnesses sign it in your presence. Nevada also accepts handwritten wills and electronic wills, and your witnesses can make the will self-proved without a notary.
+
+## Nevada will rules at a glance
+
+| Requirement | Nevada rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind over 18 | [NRS 133.020](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec020) |
+| Signing | You sign, or someone attending you signs at your express direction | [NRS 133.040](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec040) |
+| Witnesses | At least two competent witnesses, who sign in your presence | [NRS 133.040](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec040) |
+| Self-proving | Optional. A witness affidavit before a notary, or a declaration under penalty of perjury | [NRS 133.050](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec050) |
+| Handwritten will | Valid without witnesses if the signature, date and main provisions are in your handwriting | [NRS 133.090](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec090) |
+| Electronic will | Allowed if it meets Nevada's electronic will rules | [NRS 133.085](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec085) |
+| Gifts to a witness | Void unless two other competent witnesses also signed | [NRS 133.060](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec060) |
+
+## Who can make a will, and who can witness it
+
+You can make a Nevada will if you are of sound mind and over 18.
+
+Sign the will, or have someone with you sign it at your express direction. At least two competent witnesses then sign it in your presence.
+
+**Pick witnesses who get nothing under your will.** Any gift in the will to a witness is void unless two other competent witnesses also signed ([NRS 133.060](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec060)).
+
+## What "self-proved" means
+
+Each witness can sign a statement, on the will or attached to it, confirming the facts of the signing. The court accepts it as if the witness had testified. Nevada gives two ways to do it ([NRS 133.050](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec050)):
+
+- **Declaration:** each witness signs a declaration under penalty of perjury. No notary is needed.
+- **Affidavit:** each witness signs an affidavit in front of a notary or another person authorized to give oaths.
+
+**Tip:** Have your witnesses sign their declarations at the same sitting as the will, while everyone is in one room.
+
+## Handwritten and electronic wills in Nevada
+
+**Handwritten wills.** Nevada accepts a holographic will if the signature, date and main provisions are in your own handwriting. It needs no witnesses and no notary ([NRS 133.090](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec090)).
+
+**Electronic wills.** Nevada allows a will created and kept as an electronic record. It must include the date and your electronic signature, plus at least one extra safeguard: an authentication feature tied to you, an electronic notary's signature and seal, or the electronic signatures of two witnesses ([NRS 133.085](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec085)).
+
+## Community property, probate and small estates
+
+**Community property.** Nevada is a [community property state](learn.html#community-property-states). Property acquired during a marriage generally belongs half to each spouse, so your will controls only your half of it.
+
+**Small estates.** If the estate has no Nevada real estate, heirs can collect property with an affidavit 40 days after the death. The limit is $25,000, or $150,000 when the person collecting is the surviving spouse. The affidavit also requires written notice to others with an equal or better claim ([NRS 146.080](https://www.leg.state.nv.us/NRS/NRS-146.html#NRS146Sec080)).
+
+**Will or living trust in Nevada?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and their appointment as personal representative, unless a court-approved agreement or order says otherwise ([NRS 133.115](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec115)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- Sign the will in front of both witnesses.
+- Each witness signs the will while you are present.
+- Each witness signs the self-proving declaration.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Nevada.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Nevada?** No. Your witnesses can make the will self-proved with a declaration under penalty of perjury, which needs no notary.
+
+**How many witnesses does a Nevada will need?** At least two competent witnesses, who sign in your presence.
+
+**Is a handwritten will valid in Nevada?** Yes, if the signature, date and main provisions are in your own handwriting.
+
+**Can I make an electronic will in Nevada?** Yes, if it meets the requirements of NRS 133.085.
+
+## Sources
+
+- [NRS 133.020](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec020): who may make a will
+- [NRS 133.040](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec040): signing and witnesses
+- [NRS 133.050](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec050): witness affidavits and declarations
+- [NRS 133.060](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec060): witnesses who are beneficiaries
+- [NRS 133.085](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec085): electronic wills
+- [NRS 133.090](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec090): handwritten wills
+- [NRS 133.115](https://www.leg.state.nv.us/NRS/NRS-133.html#NRS133Sec115): effect of divorce
+- [NRS 146.080](https://www.leg.state.nv.us/NRS/NRS-146.html#NRS146Sec080): small estates
+
+=== how-to-make-a-will-in-iowa
+title: How to make a will in Iowa
+category: State guides
+date: 2026-12-13
+summary: Iowa will rules in plain English: telling your witnesses, signing in front of each other, self-proved wills, small estates and the end of Iowa's inheritance tax.
+image: learn-state-iowa
+alt: Tovakin guide to making a will in Iowa
+cta: Start your Iowa will free | will.html
+---
+An Iowa will is valid without a lawyer if you are an adult of sound mind, you declare the document is your will, and two witnesses sign it in front of you and each other. Iowa does not accept unwitnessed handwritten wills, and it no longer has an inheritance tax.
+
+## Iowa will rules at a glance
+
+| Requirement | Iowa rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of full age and sound mind | [Iowa Code 633.264](https://www.legis.iowa.gov/docs/code/633.264.pdf) |
+| Signing | You sign, or someone signs for you in your presence and at your direction | [633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf) |
+| Telling the witnesses | You declare the document is your will | [633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf) |
+| Witnesses | Two competent witnesses, who sign at your request in your presence and in each other's presence | [633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf) |
+| Self-proving | Optional. You acknowledge and the witnesses swear before a notary | [633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf) |
+| Handwritten will | No special rule. It needs two witnesses | [633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf) |
+| Gifts to a witness | The witness loses anything above their no-will share, unless two disinterested witnesses also signed | [633.281](https://www.legis.iowa.gov/docs/code/633.281.pdf) |
+
+## Who can make a will, and who can witness it
+
+You can make an Iowa will if you are of full age and sound mind.
+
+Iowa wants all three of you together. You declare to your two witnesses that the document is your will and sign it, or have someone sign for you in your presence and at your direction. The witnesses then sign at your request, in your presence and in each other's presence. Iowa counts real-time video, where everyone can see and hear each other, as being present ([633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf)).
+
+**Pick witnesses who get nothing under your will.** A witness who inherits under the will does not make it invalid, but they lose any gift above what they would have received without a will, unless two disinterested witnesses also signed ([633.281](https://www.legis.iowa.gov/docs/code/633.281.pdf)).
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without the witnesses testifying. You acknowledge the will and your witnesses sign affidavits in front of a notary or another officer authorized to give oaths, who adds a notarial certificate. You can do this at the signing or later ([633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf)).
+
+**Tip:** Do the self-proving step at the signing, while you, both witnesses and the notary are in the same room.
+
+## Handwritten wills in Iowa
+
+Iowa has no special rule for unwitnessed handwritten wills. A handwritten will needs two witnesses and the same signing steps as a typed one.
+
+## Probate, small estates and taxes
+
+**Small estates.** If the estate has no real estate and its personal property is worth $50,000 or less, a successor can collect it with an affidavit once 40 days have passed since the death ([633.356](https://www.legis.iowa.gov/docs/code/633.356.pdf)).
+
+**Inheritance tax.** Iowa repealed its inheritance tax for deaths on or after January 1, 2025 ([Iowa Code 450.98](https://www.legis.iowa.gov/docs/code/450.98.pdf)).
+
+**Will or living trust in Iowa?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Keeping your will current.** Divorce revokes gifts and appointments to a former spouse and the former spouse's relatives, unless the will says otherwise ([633.271](https://www.legis.iowa.gov/docs/code/633.271.pdf)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- With both witnesses in the room, tell them the document is your will.
+- Sign the will while both witnesses watch.
+- Each witness signs while you and the other witness watch.
+- You acknowledge the will and your witnesses sign the affidavit in front of the notary.
+- Store the original where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Iowa.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Iowa?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does an Iowa will need?** Two, who sign in your presence and in each other's presence.
+
+**Is a handwritten will valid in Iowa?** Only if two people witness it like any other will.
+
+**Does Iowa have an inheritance tax?** Not for deaths on or after January 1, 2025.
+
+## Sources
+
+- [Iowa Code 633.264](https://www.legis.iowa.gov/docs/code/633.264.pdf): who may make a will
+- [Iowa Code 633.271](https://www.legis.iowa.gov/docs/code/633.271.pdf): effect of divorce
+- [Iowa Code 633.279](https://www.legis.iowa.gov/docs/code/633.279.pdf): signing, witnesses and self-proved wills
+- [Iowa Code 633.281](https://www.legis.iowa.gov/docs/code/633.281.pdf): witnesses who are beneficiaries
+- [Iowa Code 633.356](https://www.legis.iowa.gov/docs/code/633.356.pdf): small estates
+- [Iowa Code 450.98](https://www.legis.iowa.gov/docs/code/450.98.pdf): end of the inheritance tax
 `;
