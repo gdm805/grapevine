@@ -2085,4 +2085,392 @@ Your download comes with step-by-step [signing instructions](signing.html) for I
 - [Iowa Code 633.281](https://www.legis.iowa.gov/docs/code/633.281.pdf): witnesses who are beneficiaries
 - [Iowa Code 633.356](https://www.legis.iowa.gov/docs/code/633.356.pdf): small estates
 - [Iowa Code 450.98](https://www.legis.iowa.gov/docs/code/450.98.pdf): end of the inheritance tax
+
+=== how-to-make-a-will-in-arkansas
+title: How to make a will in Arkansas
+category: State guides
+date: 2026-12-13
+summary: Arkansas will rules in plain English: telling your witnesses, signing at the end, handwritten wills, witness affidavits and small estates.
+image: learn-state-arkansas
+alt: Tovakin guide to making a will in Arkansas
+cta: Start your Arkansas will free | will.html
+---
+An Arkansas will is valid without a lawyer if you are 18 or older and of sound mind, you tell two witnesses the document is your will, sign it at the end in front of them, and they sign at your request. Arkansas also accepts a will written entirely in your own handwriting.
+
+## Arkansas will rules at a glance
+
+| Requirement | Arkansas rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound mind | [Ark. Code 28-25-101](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-101/) |
+| Telling the witnesses | You declare to the witnesses that the document is your will | [28-25-103](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-103/) |
+| Where you sign | At the end of the will, in front of at least two witnesses | [28-25-103](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-103/) |
+| Witnesses | At least two, 18 or older, who sign at your request and in your presence | [28-25-102, 103](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-103/) |
+| Witness affidavit | Optional. Sworn before an officer who can give oaths, at signing or later | [28-25-106](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-106/) |
+| Handwritten will | Valid if the whole will and signature are in your handwriting. Three people must later confirm the handwriting | [28-25-104](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-104/) |
+| Gifts to a witness | The witness loses anything above their no-will share, unless two disinterested witnesses also signed | [28-25-102](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-102/) |
+
+## Who can make a will, and who can witness it
+
+You can make an Arkansas will if you are 18 or older and of sound mind.
+
+Tell your witnesses the document is your will, then sign it at the end while they watch, or acknowledge a signature you already made. If you can't sign, you can sign with a mark, or have someone sign your name in your presence, write their own name and state that they signed at your request. Each witness then signs at your request and in your presence. Witnesses must be 18 or older.
+
+**Pick witnesses who get nothing under your will.** A witness who inherits does not make the will invalid, but they lose any gift above what they would have received without a will, unless two other qualified, disinterested witnesses also signed ([28-25-102](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-102/)).
+
+## Making probate easier
+
+Any witness can sign an affidavit in front of a notary or another officer who can give oaths, stating the facts they would tell the court. It is written on the will or securely attached to it. If no one contests the will, the court can accept it as if the witness had testified. The affidavit can be signed at the signing, later at your request, or even after your death ([28-25-106](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-106/)).
+
+**Tip:** Have your witnesses sign their affidavits at the same sitting as the will, in front of a notary.
+
+## Handwritten wills in Arkansas
+
+Arkansas accepts a will if the entire body and the signature are in your own handwriting. It needs no witnesses when you sign it, but after your death at least three credible, disinterested people must confirm the handwriting and signature are yours ([28-25-104](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-104/)). If your family can't find three such people, the will can fail.
+
+## Probate and small estates
+
+**Small estates.** If the estate is worth $100,000 or less, not counting the homestead and family allowances, a distributee can collect it with an affidavit once 45 days have passed since the death. If real estate is involved, notice must also be published ([28-41-101](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-41/section-28-41-101/)).
+
+**Will or living trust in Arkansas?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two witnesses, 18 or older, who receive nothing under the will.
+- If you want witness affidavits, book a notary for the same meeting.
+- Tell both witnesses the document is your will.
+- Sign at the end of the will while they watch.
+- Each witness signs at your request while you are present.
+- Your witnesses sign their affidavits in front of the notary.
+- Store the original where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Arkansas.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Arkansas?** No. A notary is used only for the optional witness affidavits.
+
+**How many witnesses does an Arkansas will need?** At least two, 18 or older, who sign at your request and in your presence.
+
+**Is a handwritten will valid in Arkansas?** Yes, if the entire will and the signature are in your handwriting. Three people must later confirm the handwriting.
+
+## Sources
+
+- [Arkansas Code 28-25-101](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-101/): who may make a will
+- [Arkansas Code 28-25-102](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-102/): who may witness
+- [Arkansas Code 28-25-103](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-103/): signing and witnesses
+- [Arkansas Code 28-25-104](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-104/): handwritten wills
+- [Arkansas Code 28-25-106](https://law.justia.com/codes/arkansas/title-28/subtitle-3/chapter-25/section-28-25-106/): witness affidavits
+- [Arkansas Code 28-41-101](https://law.justia.com/codes/arkansas/title-28/subtitle-4/chapter-41/section-28-41-101/): small estates
+
+=== how-to-make-a-will-in-kansas
+title: How to make a will in Kansas
+category: State guides
+date: 2026-12-13
+summary: Kansas will rules in plain English: signing at the end, two witnesses, self-proved wills, gifts to witnesses and small estate affidavits.
+image: learn-state-kansas
+alt: Tovakin guide to making a will in Kansas
+cta: Start your Kansas will free | will.html
+---
+A Kansas will is valid without a lawyer if you are an adult of sound mind, you sign it at the end, and two witnesses who saw you sign or heard you acknowledge it sign in your presence. Kansas does not accept unwitnessed handwritten wills.
+
+## Kansas will rules at a glance
+
+| Requirement | Kansas rule | Law |
+|---|---|---|
+| Who can make a will | Anyone of sound mind who has the rights of an adult | [K.S.A. 59-601](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0001.html) |
+| Where you sign | At the end, or someone signs for you in your presence at your express direction | [K.S.A. 59-606](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html) |
+| Witnesses | Two or more, who saw you sign or heard you acknowledge the will, and sign in your presence | [K.S.A. 59-606](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html) |
+| Self-proving | Optional. Before a notary, at signing or later | [K.S.A. 59-606](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html) |
+| Handwritten will | No special rule. It needs two witnesses | [K.S.A. 59-606](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html) |
+| Gifts to a witness | Void unless two other witnesses who are not beneficiaries signed. The witness keeps up to their no-will share | [K.S.A. 59-604](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0004.html) |
+
+## Who can make a will, and who can witness it
+
+You can make a Kansas will if you are of sound mind and have the rights of an adult.
+
+Sign the will at the end, or have someone sign for you in your presence and at your express direction. At least two competent witnesses must each see you sign or hear you acknowledge the will, and then sign it in your presence.
+
+**Pick witnesses who get nothing under your will.** A gift to a witness is void unless two other competent witnesses who are not beneficiaries also signed. A witness who would have inherited without a will can still receive up to that amount ([K.S.A. 59-604](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0004.html)).
+
+## What "self-proved" means
+
+A self-proved will is admitted to probate without any witness testifying, unless someone contests it. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can take acknowledgments and give oaths. The officer's certificate is attached to the will. You can do this at the signing, or later while you and your witnesses are living ([K.S.A. 59-606](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html)).
+
+**Tip:** If the self-proving affidavit is signed at the same time as the will, Kansas does not require any other witness signatures or attestation clause.
+
+## Handwritten wills in Kansas
+
+Kansas has no special rule for unwitnessed handwritten wills. A handwritten will must be signed at the end and witnessed by two people like any other.
+
+## Probate and small estates
+
+**Small estates.** If the estate's probate assets are worth $75,000 or less, a successor can collect personal property with an affidavit, without opening probate ([K.S.A. 59-1507b](https://www.ksrevisor.gov/statutes/chapters/ch59/059_015_0007b.html)).
+
+**Will or living trust in Kansas?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Keeping your will current.** Divorce revokes everything in the will for your former spouse. Kansas also revokes a will if you marry after making it and then have or adopt a child, so make a new will after those changes ([K.S.A. 59-610](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0010.html)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign at the end of the will while both witnesses watch.
+- Each witness signs while you are present.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Kansas.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Kansas?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Kansas will need?** At least two, who saw you sign or heard you acknowledge the will.
+
+**Is a handwritten will valid in Kansas?** Only if two people witness it like any other will.
+
+**Does getting married or having a child affect my Kansas will?** Yes. Marrying after you make your will and then having or adopting a child revokes it.
+
+## Sources
+
+- [K.S.A. 59-601](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0001.html): who may make a will
+- [K.S.A. 59-604](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0004.html): witnesses who are beneficiaries
+- [K.S.A. 59-606](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0006.html): signing, witnesses and self-proved wills
+- [K.S.A. 59-610](https://www.ksrevisor.gov/statutes/chapters/ch59/059_006_0010.html): revocation by marriage, children and divorce
+- [K.S.A. 59-1507b](https://www.ksrevisor.gov/statutes/chapters/ch59/059_015_0007b.html): small estate affidavit
+
+=== how-to-make-a-will-in-new-mexico
+title: How to make a will in New Mexico
+category: State guides
+date: 2026-12-13
+summary: New Mexico will rules in plain English: witnesses who sign in front of each other, self-proved wills, community property and small estates.
+image: learn-state-new-mexico
+alt: Tovakin guide to making a will in New Mexico
+cta: Start your New Mexico will free | will.html
+---
+A New Mexico will is valid without a lawyer if you are 18 or older (or an emancipated minor) and of sound mind, and two witnesses watch you sign and then sign in front of you and each other. New Mexico is also a community property state, which affects what your will controls.
+
+## New Mexico will rules at a glance
+
+| Requirement | New Mexico rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older, or an emancipated minor, of sound mind | [NMSA 45-2-501](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-501/) |
+| Signing | You sign, or someone signs your name in your presence at your direction | [45-2-502](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-502/) |
+| Witnesses | At least two, who watch you sign and sign in your presence and each other's | [45-2-502](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-502/) |
+| Notary | Not required. Used only to make the will self-proved | [45-2-504](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-504/) |
+| Handwritten will | No special rule. It needs two witnesses | [45-2-502](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-502/) |
+| Gifts to a witness | An interested witness does not make the will or any gift invalid | [45-2-505](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-505/) |
+
+## Who can make a will, and who can witness it
+
+You can make a New Mexico will if you are of sound mind and 18 or older, or an emancipated minor.
+
+New Mexico wants all three of you together. Each witness must watch you sign, or watch someone sign for you at your direction. Then both witnesses sign in your presence and in each other's presence ([45-2-502](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-502/)).
+
+**Pick witnesses who get nothing under your will.** New Mexico does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can give oaths, who adds a certificate under seal. You can do this at the signing or any time later ([45-2-504](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-504/)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in New Mexico
+
+New Mexico has no special rule for unwitnessed handwritten wills. A handwritten will needs two witnesses and the same signing steps as a typed one.
+
+## Community property, probate and small estates
+
+**Community property.** New Mexico is a [community property state](learn.html#community-property-states). Property acquired during a marriage generally belongs half to each spouse, so your will controls only your half of it.
+
+**Small estates.** If the entire estate is worth $50,000 or less after liens, a successor can collect personal property with an affidavit once 30 days have passed since the death, as long as no probate case is pending. The affidavit can't be used for real estate ([45-3-1201](https://law.justia.com/codes/new-mexico/chapter-45/article-3/part-12/section-45-3-1201/)).
+
+**Will or living trust in New Mexico?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will while both witnesses watch.
+- Each witness signs while you and the other witness watch.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for New Mexico.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in New Mexico?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a New Mexico will need?** At least two, who watch you sign and sign in front of you and each other.
+
+**Is a handwritten will valid in New Mexico?** Only if two people witness it like any other will.
+
+## Sources
+
+- [NMSA 45-2-501](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-501/): who may make a will
+- [NMSA 45-2-502](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-502/): signing and witnesses
+- [NMSA 45-2-504](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-504/): self-proved wills
+- [NMSA 45-2-505](https://law.justia.com/codes/new-mexico/chapter-45/article-2/part-5/section-45-2-505/): who may witness
+- [NMSA 45-3-1201](https://law.justia.com/codes/new-mexico/chapter-45/article-3/part-12/section-45-3-1201/): small estates
+
+=== how-to-make-a-will-in-nebraska
+title: How to make a will in Nebraska
+category: State guides
+date: 2026-12-13
+summary: Nebraska will rules in plain English: two witnesses, handwritten wills, self-proved wills, small estates and Nebraska's inheritance tax.
+image: learn-state-nebraska
+alt: Tovakin guide to making a will in Nebraska
+cta: Start your Nebraska will free | will.html
+---
+A Nebraska will is valid without a lawyer if you are 18 or older and of sound mind, you sign it, and two witnesses who saw you sign or heard you acknowledge it sign too. Nebraska also accepts handwritten wills, and it is one of the few states with an inheritance tax.
+
+## Nebraska will rules at a glance
+
+| Requirement | Nebraska rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older, or not a minor, of sound mind | [Neb. Rev. Stat. 30-2326](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2326) |
+| Signing | You sign the written will | [30-2327](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2327) |
+| Witnesses | At least two, who each saw you sign or heard you acknowledge your signature or the will | [30-2327](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2327) |
+| Notary | Not required. Used only to make the will self-proved | [30-2329](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2329) |
+| Handwritten will | Valid without witnesses if the signature, main provisions and date are in your handwriting | [30-2328](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2328) |
+| Gifts to a witness | Limited to the witness's no-will share unless at least one disinterested witness also signed | [30-2330](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2330) |
+
+## Who can make a will, and who can witness it
+
+You can make a Nebraska will if you are 18 or older, or otherwise not a minor, and of sound mind.
+
+Sign your will in writing. At least two witnesses must each see you sign, or hear you acknowledge your signature or the will, and then sign it themselves. Anyone generally competent to be a witness can serve.
+
+**Pick witnesses who get nothing under your will.** An interested witness does not make the will invalid. But unless at least one disinterested witness also signed, the interested witness can receive only up to what they would have inherited without a will ([30-2330](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2330)).
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can give oaths, who adds a certificate with an official seal. You can do this at the signing or any time later ([30-2329](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2329)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Nebraska
+
+Nebraska accepts a holographic will, witnessed or not, if your signature, the main provisions and an indication of the date are in your own handwriting ([30-2328](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2328)). Only the handwritten parts count, and handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate, small estates and inheritance tax
+
+**Small estates.** If all personal property is worth $100,000 or less after liens, a successor can collect it with an affidavit once 30 days have passed since the death ([30-24,125](https://nebraskalegislature.gov/laws/statutes.php?statute=30-24,125)).
+
+**Inheritance tax.** Nebraska counties collect an inheritance tax from the people who inherit. For deaths from 2023 on, close relatives such as children, parents, grandchildren and siblings pay 1% on what they receive above $100,000 each. Property left to a surviving spouse is exempt. Other heirs pay higher rates ([77-2004](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2004)).
+
+**Will or living trust in Nebraska?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private, though it does not avoid the inheritance tax.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Nebraska.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Nebraska?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Nebraska will need?** At least two.
+
+**Is a handwritten will valid in Nebraska?** Yes, if your signature, the main provisions and the date are in your handwriting.
+
+**Does Nebraska have an inheritance tax?** Yes. It is collected by counties, and close relatives pay 1% above $100,000 each. Spouses are exempt.
+
+## Sources
+
+- [Neb. Rev. Stat. 30-2326](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2326): who may make a will
+- [Neb. Rev. Stat. 30-2327](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2327): signing and witnesses
+- [Neb. Rev. Stat. 30-2328](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2328): handwritten wills
+- [Neb. Rev. Stat. 30-2329](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2329): self-proved wills
+- [Neb. Rev. Stat. 30-2330](https://nebraskalegislature.gov/laws/statutes.php?statute=30-2330): who may witness
+- [Neb. Rev. Stat. 30-24,125](https://nebraskalegislature.gov/laws/statutes.php?statute=30-24,125): small estates
+- [Neb. Rev. Stat. 77-2004](https://nebraskalegislature.gov/laws/statutes.php?statute=77-2004): inheritance tax for close relatives
+
+=== how-to-make-a-will-in-west-virginia
+title: How to make a will in West Virginia
+category: State guides
+date: 2026-12-13
+summary: West Virginia will rules in plain English: two witnesses at the same time, handwritten wills, witness affidavits and small estates.
+image: learn-state-west-virginia
+alt: Tovakin guide to making a will in West Virginia
+cta: Start your West Virginia will free | will.html
+---
+A West Virginia will is valid without a lawyer if you are 18 or older and of sound mind, and you sign it in front of two witnesses who are there at the same time and sign in front of you and each other. A will written entirely in your own handwriting needs no witnesses.
+
+## West Virginia will rules at a glance
+
+| Requirement | West Virginia rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older who is not of unsound mind | [W. Va. Code 41-1-2](https://code.wvlegislature.gov/41-1-2/) |
+| Signing | You sign, or someone signs for you in your presence and at your direction | [41-1-3](https://code.wvlegislature.gov/41-1-3/) |
+| Witnesses | At least two, present at the same time, who sign in your presence and each other's | [41-1-3](https://code.wvlegislature.gov/41-1-3/) |
+| Witness affidavit | Optional. Sworn before an officer who can give oaths while you are living | [41-5-15](https://code.wvlegislature.gov/41-5-15/) |
+| Handwritten will | Valid without witnesses if wholly in your handwriting and signed | [41-1-3](https://code.wvlegislature.gov/41-1-3/) |
+| Gifts to a witness | Void, except the witness keeps up to their no-will share | [41-2-1](https://code.wvlegislature.gov/41-2-1/) |
+
+## Who can make a will, and who can witness it
+
+You can make a West Virginia will if you are 18 or older and of sound mind.
+
+Sign the will, or acknowledge your signature, while both witnesses are present at the same time. The witnesses then sign in your presence and in each other's presence. No special attestation wording is required ([41-1-3](https://code.wvlegislature.gov/41-1-3/)).
+
+**Pick witnesses who get nothing under your will.** If a witness, or a witness's spouse, receives a gift under the will, the gift is void. The witness keeps only up to what they would have received without a will ([41-2-1](https://code.wvlegislature.gov/41-2-1/)).
+
+## Making probate easier
+
+At your request, your witnesses can sign affidavits in front of a notary or another officer who can give oaths, while you are living. Keep the affidavits with the will. When the will is offered for probate, they count the same as live testimony, though not if someone contests the will ([41-5-15](https://code.wvlegislature.gov/41-5-15/)).
+
+**Tip:** Have your witnesses sign their affidavits at the same sitting as the will, in front of a notary.
+
+## Handwritten wills in West Virginia
+
+West Virginia accepts a will that is wholly in your own handwriting and signed by you, with no witnesses ([41-1-3](https://code.wvlegislature.gov/41-1-3/)). Any typed or printed words can cause problems, and handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate and small estates
+
+**Small estates.** If the probate estate has no real estate and its personal property is worth $50,000 or less, a successor can file a small estate affidavit with the county clerk. The wait is 30 days after the death if the successor is named as executor in the will, and 60 days otherwise ([44-1A-2](https://code.wvlegislature.gov/44-1A-2/)).
+
+**Will or living trust in West Virginia?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+**Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and removes them as executor, trustee or guardian, unless the will says otherwise ([41-1-6](https://code.wvlegislature.gov/41-1-6/)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will, and whose spouses receive nothing either.
+- If you want witness affidavits, book a notary for the same meeting.
+- With both witnesses in the room at the same time, sign the will.
+- Each witness signs while you and the other witness watch.
+- Your witnesses sign their affidavits in front of the notary.
+- Store the original, with the affidavits, where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for West Virginia.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in West Virginia?** No. A notary is used only for the optional witness affidavits.
+
+**Do my witnesses have to be there at the same time?** Yes. Both must be present when you sign or acknowledge the will, and they sign in front of you and each other.
+
+**Is a handwritten will valid in West Virginia?** Yes, if it is wholly in your handwriting and signed.
+
+## Sources
+
+- [W. Va. Code 41-1-2](https://code.wvlegislature.gov/41-1-2/): who may make a will
+- [W. Va. Code 41-1-3](https://code.wvlegislature.gov/41-1-3/): signing, witnesses and handwritten wills
+- [W. Va. Code 41-1-6](https://code.wvlegislature.gov/41-1-6/): effect of divorce
+- [W. Va. Code 41-2-1](https://code.wvlegislature.gov/41-2-1/): witnesses who are beneficiaries
+- [W. Va. Code 41-5-15](https://code.wvlegislature.gov/41-5-15/): witness affidavits
+- [W. Va. Code 44-1A-2](https://code.wvlegislature.gov/44-1A-2/): small estates
 `;
