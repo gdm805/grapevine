@@ -96,11 +96,11 @@
   }
   /* STATE GUIDES (14 Dec 2026): the "State guides" articles are not listed one by one. The Learn page shows
      one "How to make a will in [state]" picker instead, and the topic chips and list hold everything else. */
-  var STATE_CAT = 'State guides', TRUST_CAT = 'Trust guides';
-  var GUIDE_PREFIX = { will: 'How to make a will in ', trust: 'How to make a living trust in ' };
-  function isGuide(a) { return a.category === STATE_CAT || a.category === TRUST_CAT; }
+  var STATE_CAT = 'State guides', TRUST_CAT = 'Trust guides', NOWILL_CAT = 'No-will guides';
+  var GUIDE_PREFIX = { will: 'How to make a will in ', trust: 'How to make a living trust in ', nowill: 'What happens if you die without a will in ' };
+  function isGuide(a) { return a.category === STATE_CAT || a.category === TRUST_CAT || a.category === NOWILL_CAT; }
   function stateName(a) {
-    var p = a.category === TRUST_CAT ? GUIDE_PREFIX.trust : GUIDE_PREFIX.will;
+    var p = a.category === TRUST_CAT ? GUIDE_PREFIX.trust : a.category === NOWILL_CAT ? GUIDE_PREFIX.nowill : GUIDE_PREFIX.will;
     return a.title.indexOf(p) === 0 ? a.title.slice(p.length) : a.title;
   }
   /* every state and DC is in the picker. A state with a guide opens it. A state Tovakin does not serve yet
@@ -112,18 +112,21 @@
     'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'Washington, DC', 'West Virginia', 'Wisconsin', 'Wyoming'];
   var NOT_SERVED = ['Alabama', 'Arizona', 'California', 'Colorado', 'Connecticut', 'Florida', 'Georgia', 'Illinois', 'Kentucky', 'Louisiana',
     'Minnesota', 'Mississippi', 'Missouri', 'New Hampshire', 'New Jersey', 'North Carolina', 'Ohio', 'Pennsylvania', 'Rhode Island'];
-  var GUIDES = { will: {}, trust: {} };
+  var GUIDES = { will: {}, trust: {}, nowill: {} };
   function statePicker() {
-    GUIDES = { will: {}, trust: {} };
+    GUIDES = { will: {}, trust: {}, nowill: {} };
     articles.forEach(function (a) {
       if (a.category === STATE_CAT) GUIDES.will[stateName(a)] = link(a);
       if (a.category === TRUST_CAT) GUIDES.trust[stateName(a)] = link(a);
+      if (a.category === NOWILL_CAT) GUIDES.nowill[stateName(a)] = link(a);
     });
     if (!Object.keys(GUIDES.will).length) return '';
     return '<form class="state-pick" data-state-pick><div class="sp-text"><span class="post-cat">State guides</span>' +
-      '<p class="sp-title"><label for="doc-pick">How to make a</label> <span class="sp-inline"><select id="doc-pick" name="doc">' +
-      '<option value="will">will</option><option value="trust">living trust</option></select> <label for="state-pick">in</label></span></p>' +
-      '<p>Signing rules, witnesses, notaries and what to do next, explained for your state.</p></div>' +
+      '<p class="sp-title"><label for="doc-pick" class="sp-sr">Choose a guide</label><span class="sp-inline"><select id="doc-pick" name="doc">' +
+      '<option value="will">How to make a will</option><option value="trust">How to make a living trust</option>' +
+      (Object.keys(GUIDES.nowill).length ? '<option value="nowill">What happens without a will</option>' : '') +
+      '</select> <label for="state-pick">in</label></span></p>' +
+      '<p>Signing rules, who inherits and what to do next, explained for your state.</p></div>' +
       '<div class="sp-row"><select id="state-pick" name="state"><option value="">Choose your state</option>' +
       ALL_PLACES.map(function (n) { return '<option value="' + esc(n) + '">' + esc(n) + '</option>'; }).join('') +
       '</select><button type="submit" class="btn btn-primary">Read the guide <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>' +
@@ -149,7 +152,7 @@
   }
   /* an article's photo (optional "image:" and "alt:" lines; the files are in images/photos, see CREDITS.txt there) */
   var PHOTO_H = { 'learn-pets': 1142, 'learn-keys': 1067, 'learn-doctor': 900, 'learn-will': 898, 'learn-will-or-trust': 900, 'learn-intestate': 1066,
-    'learn-trust-home': 1096, 'learn-pour-over': 2333, 'learn-executor': 1068, 'learn-guardian': 1008, 'learn-poa': 1060 , 'learn-state-texas': 900, 'learn-state-tennessee': 900, 'learn-state-maryland': 900, 'learn-state-massachusetts': 900, 'learn-state-indiana': 900, 'learn-state-wisconsin': 900, 'learn-state-south-carolina': 900, 'learn-state-new-york': 900, 'learn-state-michigan': 900, 'learn-state-virginia': 900, 'learn-state-washington': 900, 'learn-probate': 900, 'learn-poa-powers': 900, 'learn-money-children': 900, 'learn-life-events': 900, 'learn-community-property': 900, 'learn-wa-cpa': 900, 'learn-trust-differences': 900, 'learn-beneficiaries': 900, 'learn-state-oklahoma': 900, 'learn-state-oregon': 900, 'learn-state-utah': 900, 'learn-state-nevada': 900, 'learn-state-iowa': 900, 'learn-state-arkansas': 900, 'learn-state-kansas': 900, 'learn-state-new-mexico': 900, 'learn-state-nebraska': 900, 'learn-state-west-virginia': 900, 'learn-state-idaho': 900, 'learn-state-maine': 900, 'learn-state-montana': 900, 'learn-state-delaware': 900, 'learn-state-north-dakota': 900, 'learn-state-alaska': 900, 'learn-state-south-dakota': 900, 'learn-state-vermont': 900, 'learn-state-wyoming': 900, 'learn-state-district-of-columbia': 900, 'learn-trust-texas': 900, 'learn-trust-new-york': 900, 'learn-trust-michigan': 900, 'learn-trust-virginia': 900, 'learn-trust-washington': 900, 'learn-trust-tennessee': 900, 'learn-trust-massachusetts': 900, 'learn-trust-indiana': 900, 'learn-trust-maryland': 900, 'learn-trust-wisconsin': 900, 'learn-trust-south-carolina': 900, 'learn-trust-oregon': 900, 'learn-trust-oklahoma': 900, 'learn-trust-utah': 900, 'learn-trust-nevada': 900, 'learn-trust-iowa': 900, 'learn-trust-arkansas': 900, 'learn-trust-kansas': 900, 'learn-trust-new-mexico': 900, 'learn-trust-nebraska': 900, 'learn-trust-west-virginia': 900, 'learn-trust-maine': 900, 'learn-trust-montana': 900, 'learn-trust-delaware': 900, 'learn-trust-vermont': 900, 'learn-trust-idaho': 900, 'learn-trust-north-dakota': 900, 'learn-trust-alaska': 900, 'learn-trust-south-dakota': 900, 'learn-trust-wyoming': 900, 'learn-trust-district-of-columbia': 900, 'learn-state-hawaii': 900, 'learn-trust-hawaii': 900};
+    'learn-trust-home': 1096, 'learn-pour-over': 2333, 'learn-executor': 1068, 'learn-guardian': 1008, 'learn-poa': 1060 , 'learn-state-texas': 900, 'learn-state-tennessee': 900, 'learn-state-maryland': 900, 'learn-state-massachusetts': 900, 'learn-state-indiana': 900, 'learn-state-wisconsin': 900, 'learn-state-south-carolina': 900, 'learn-state-new-york': 900, 'learn-state-michigan': 900, 'learn-state-virginia': 900, 'learn-state-washington': 900, 'learn-probate': 900, 'learn-poa-powers': 900, 'learn-money-children': 900, 'learn-life-events': 900, 'learn-community-property': 900, 'learn-wa-cpa': 900, 'learn-trust-differences': 900, 'learn-beneficiaries': 900, 'learn-state-oklahoma': 900, 'learn-state-oregon': 900, 'learn-state-utah': 900, 'learn-state-nevada': 900, 'learn-state-iowa': 900, 'learn-state-arkansas': 900, 'learn-state-kansas': 900, 'learn-state-new-mexico': 900, 'learn-state-nebraska': 900, 'learn-state-west-virginia': 900, 'learn-state-idaho': 900, 'learn-state-maine': 900, 'learn-state-montana': 900, 'learn-state-delaware': 900, 'learn-state-north-dakota': 900, 'learn-state-alaska': 900, 'learn-state-south-dakota': 900, 'learn-state-vermont': 900, 'learn-state-wyoming': 900, 'learn-state-district-of-columbia': 900, 'learn-trust-texas': 900, 'learn-trust-new-york': 900, 'learn-trust-michigan': 900, 'learn-trust-virginia': 900, 'learn-trust-washington': 900, 'learn-trust-tennessee': 900, 'learn-trust-massachusetts': 900, 'learn-trust-indiana': 900, 'learn-trust-maryland': 900, 'learn-trust-wisconsin': 900, 'learn-trust-south-carolina': 900, 'learn-trust-oregon': 900, 'learn-trust-oklahoma': 900, 'learn-trust-utah': 900, 'learn-trust-nevada': 900, 'learn-trust-iowa': 900, 'learn-trust-arkansas': 900, 'learn-trust-kansas': 900, 'learn-trust-new-mexico': 900, 'learn-trust-nebraska': 900, 'learn-trust-west-virginia': 900, 'learn-trust-maine': 900, 'learn-trust-montana': 900, 'learn-trust-delaware': 900, 'learn-trust-vermont': 900, 'learn-trust-idaho': 900, 'learn-trust-north-dakota': 900, 'learn-trust-alaska': 900, 'learn-trust-south-dakota': 900, 'learn-trust-wyoming': 900, 'learn-trust-district-of-columbia': 900, 'learn-state-hawaii': 900, 'learn-trust-hawaii': 900, 'learn-nowill-texas': 900, 'learn-nowill-maryland': 900, 'learn-nowill-washington': 900, 'learn-nowill-nevada': 900, 'learn-nowill-tennessee': 900, 'learn-nowill-iowa': 900, 'learn-nowill-new-york': 900, 'learn-nowill-wisconsin': 900, 'learn-nowill-utah': 900, 'learn-nowill-michigan': 900, 'learn-nowill-massachusetts': 900, 'learn-nowill-oklahoma': 900, 'learn-nowill-virginia': 900, 'learn-nowill-south-carolina': 900, 'learn-nowill-oregon': 900, 'learn-nowill-indiana': 900, 'learn-cost-will': 900, 'learn-lawyer-will': 900};
   function photo(a, sizes) {
     if (!a.image) return '';
     var v = (document.querySelector('script[src*="js/learn.js"]') || {}).src, q = v && v.indexOf('?v=') > -1 ? v.slice(v.indexOf('?v=')) : '';
@@ -191,13 +194,14 @@
   /* the state picker: choosing a state opens its guide; the button does the same (and works for keyboard users) */
   function goState(form) {
     var sel = form.querySelector('#state-pick'), doc = form.querySelector('#doc-pick').value, name = sel.value;
-    var msg = form.querySelector('.sp-msg'), what = doc === 'trust' ? 'living trust' : 'will', page = doc === 'trust' ? 'trust.html' : 'will.html';
+    var msg = form.querySelector('.sp-msg'), what = doc === 'trust' ? 'living trust guide' : doc === 'nowill' ? 'guide to dying without a will' : 'will guide';
+    var start = doc === 'trust' ? '<a href="trust.html">start your living trust now</a>' : '<a href="will.html">start your will now</a>';
     if (!name) { msg.innerHTML = ''; return; }
     if (GUIDES[doc][name]) { msg.innerHTML = ''; location.href = GUIDES[doc][name]; return; }
     if (NOT_SERVED.indexOf(name) > -1) {
       msg.innerHTML = '<strong>Tovakin isn&rsquo;t available in ' + esc(name) + ' yet.</strong> We&rsquo;re working on bringing our wills and trusts to your state.';
     } else {
-      msg.innerHTML = '<strong>Our ' + esc(name) + ' ' + what + ' guide is coming soon.</strong> Tovakin already serves ' + esc(name) + ', so you can <a href="' + page + '">start your ' + what + ' now</a>.';
+      msg.innerHTML = '<strong>Our ' + esc(name) + ' ' + what + ' is coming soon.</strong> Tovakin already serves ' + esc(name) + ', so you can ' + start + '.';
     }
   }
   app.addEventListener('change', function (e) {
