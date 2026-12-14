@@ -1239,7 +1239,7 @@ Tennessee accepts a handwritten will without witnesses at the signing. Your sign
 
 **Married couples.** Tennessee is not a community property state, but its [Community Property Trust Act](https://law.justia.com/codes/tennessee/title-35/chapter-17/) lets married couples opt in through a special trust. See [community property states](learn.html#community-property-states).
 
-**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Read [how to make a living trust in Tennessee](learn.html#how-to-make-a-living-trust-in-tennessee).
 
 **Keeping your will current.** If you both marry and have a child after you sign, your will is revoked ([Tenn. Code 32-1-201](https://law.justia.com/codes/tennessee/2021/title-32/chapter-1/part-2/section-32-1-201/)). Divorce cancels gifts to a former spouse and their role as executor or guardian unless the will says otherwise ([32-1-202](https://law.justia.com/codes/tennessee/title-32/chapter-1/part-2/section-32-1-202)).
 
@@ -1323,7 +1323,7 @@ Maryland gets the same result another way. If your will looks properly signed an
 
 **Inheritance tax.** Maryland charges a 10% inheritance tax on property left to people outside the close family, such as nieces, nephews, cousins and friends. Spouses, children, grandchildren, parents, siblings and stepchildren are exempt ([Maryland Register of Wills](https://registers.maryland.gov/main/taxes.html)). Maryland also has a separate estate tax for larger estates.
 
-**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Read [how to make a living trust in Maryland](learn.html#how-to-make-a-living-trust-in-maryland).
 
 **Keeping your will current.** If you marry and then have, adopt or legitimate a child after signing, Maryland law revokes the will. Divorce or annulment revokes the parts that benefit your former spouse ([4-105](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=4-105)).
 
@@ -1406,7 +1406,7 @@ Your will can point to a **separate signed list** that says who gets tangible pe
 
 **Estate tax.** Massachusetts has its own estate tax. For deaths in 2023 and later, an estate must file if the gross estate plus certain lifetime gifts is more than $2,000,000 ([Massachusetts Department of Revenue](https://www.mass.gov/info-details/massachusetts-estate-tax-guide)).
 
-**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Read [how to make a living trust in Massachusetts](learn.html#how-to-make-a-living-trust-in-massachusetts).
 
 **Keeping your will current.** Divorce or annulment cancels gifts to your former spouse and their relatives, and removes them as executor or guardian, unless your will says otherwise ([2-804](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter190B/Section2-804)).
 
@@ -1490,7 +1490,7 @@ Indiana has no special rule for unwitnessed handwritten wills. Every will other 
 
 **Small estates.** For deaths after June 30, 2022, heirs can collect property with a small estate affidavit if the probate estate, minus liens and reasonable funeral costs, is $100,000 or less. They must wait 45 days after the death, or 5 days for a vehicle or watercraft title ([29-1-8-1](https://law.justia.com/codes/indiana/title-29/article-1/chapter-8/section-29-1-8-1)).
 
-**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Read [how to make a living trust in Indiana](learn.html#how-to-make-a-living-trust-in-indiana).
 
 ## Signing checklist
 
@@ -1570,7 +1570,7 @@ You can do this at the signing or any time afterward by attaching the affidavit 
 
 **Small estates.** If the property subject to probate in Wisconsin is worth $50,000 or less, heirs and certain others can collect it with a transfer by affidavit instead of a full probate ([867.03](https://docs.legis.wisconsin.gov/statutes/statutes/867/03)).
 
-**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private.
+**Will or living trust?** A will is simpler and costs less. A funded [living trust](living-trust.html) passes property without probate and keeps the details private. Read [how to make a living trust in Wisconsin](learn.html#how-to-make-a-living-trust-in-wisconsin).
 
 **Keeping your will current.** Divorce or annulment revokes gifts to your former spouse and their relatives, and removes them as executor or trustee, unless your will or a court order says otherwise ([854.15](https://docs.legis.wisconsin.gov/statutes/statutes/854/15)).
 
@@ -3581,4 +3581,347 @@ A will goes through probate after you die. A funded living trust generally skips
 - [RCW 11.103.030](https://app.leg.wa.gov/rcw/default.aspx?cite=11.103.030): revoking or amending a trust
 - [WAC 458-61A-211](https://app.leg.wa.gov/wac/default.aspx?cite=458-61A-211): transfers into a revocable trust
 - [Washington Department of Revenue: estate tax tables](https://dor.wa.gov/taxes-rates/other-taxes/estate-tax-tables)
+
+=== how-to-make-a-living-trust-in-tennessee
+title: How to make a living trust in Tennessee
+category: Trust guides
+date: 2026-12-14
+summary: Tennessee living trust rules in plain English: changing your trust, moving your home in, certifications of trust and Tennessee's lack of a death tax.
+image: learn-trust-tennessee
+alt: Tovakin guide to making a living trust in Tennessee
+cta: Start your Tennessee living trust | trust.html
+---
+A Tennessee living trust is revocable unless it expressly says otherwise, so you can change it as your life changes. Like any living trust, it only controls property you actually move into it.
+
+## Tennessee living trust rules at a glance
+
+| Question | Tennessee rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Tenn. Code 35-15-602](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-6/section-35-15-602/) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [Tenn. Code 35-15-602](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-6/section-35-15-602/) |
+| Moving your home in | A new deed recorded with the county register of deeds | |
+| Proving the trust to a bank | A certification of trust, signed by the trustee and notarized | [Tenn. Code 35-15-1013](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-10/section-35-15-1013/) |
+| State death tax | None for deaths in 2016 and later | [TN Department of Revenue](https://revenue.support.tn.gov/hc/en-us/articles/360057124512-IT-1-Inheritance-Tax-Repealed) |
+
+## Signing your Tennessee trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Tennessee trust made on or after July 1, 2004 can be revoked or amended unless its terms expressly say it is irrevocable ([Tenn. Code 35-15-602](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-6/section-35-15-602/)).
+
+## Changing or revoking the trust
+
+You can change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([Tenn. Code 35-15-602](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-6/section-35-15-602/)). In a joint trust, each spouse can revoke or amend the part they contributed.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is. Ask the register's office about recording fees and forms before you file.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, the trustee can give a certification of trust. It confirms the trust exists, who the trustees and successor trustees are, and whether it can be revoked, without revealing who inherits. The trustee signs it in front of a notary, and people who rely on it in good faith are protected ([Tenn. Code 35-15-1013](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-10/section-35-15-1013/)).
+
+## Do you need a living trust in Tennessee?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. It also avoids a second probate for property in another state. If a will is enough for you, see [how to make a will in Tennessee](learn.html#how-to-make-a-will-in-tennessee).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Tennessee living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A notarized certification of trust is usually enough.
+
+**Does Tennessee have an estate or inheritance tax?** No. Tennessee's inheritance tax ended for deaths in 2016 and later.
+
+## Sources
+
+- [Tennessee Code 35-15-602](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-6/section-35-15-602/): revoking or amending a revocable trust
+- [Tennessee Code 35-15-1013](https://law.justia.com/codes/tennessee/title-35/chapter-15/part-10/section-35-15-1013/): certification of trust
+- [Tennessee Department of Revenue: inheritance tax repealed](https://revenue.support.tn.gov/hc/en-us/articles/360057124512-IT-1-Inheritance-Tax-Repealed)
+
+=== how-to-make-a-living-trust-in-massachusetts
+title: How to make a living trust in Massachusetts
+category: Trust guides
+date: 2026-12-14
+summary: Massachusetts living trust rules in plain English: changing your trust, moving your home in, certifications of trust and the $2 million estate tax.
+image: learn-trust-massachusetts
+alt: Tovakin guide to making a living trust in Massachusetts
+cta: Start your Massachusetts living trust | trust.html
+---
+A Massachusetts living trust is revocable unless it expressly says otherwise. Massachusetts also has one of the lowest estate tax thresholds in the country, at $2 million, so it is worth knowing what a trust does and doesn't do about that.
+
+## Massachusetts living trust rules at a glance
+
+| Question | Massachusetts rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [M.G.L. c. 203E, s. 602](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section602) |
+| How to change it | The way the trust says, or any method that clearly shows your intent | [M.G.L. c. 203E, s. 602](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section602) |
+| Moving your home in | A new deed recorded at the registry of deeds | |
+| Proving the trust to a bank | A certification of trust | [M.G.L. c. 203E, s. 1013](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section1013) |
+| State estate tax | Yes, for estates over $2,000,000 for deaths in 2023 and later | [Mass. Department of Revenue](https://www.mass.gov/info-details/massachusetts-estate-tax-guide) |
+
+## Signing your Massachusetts trust
+
+Most people sign their trust in front of a notary so banks, title companies and the registry accept it easily. A Massachusetts trust is revocable unless its terms expressly say it is irrevocable ([M.G.L. c. 203E, s. 602](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section602)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no method, you can use any method that shows clear and convincing evidence of your intent. In a joint trust, each spouse can revoke or amend the part they contributed, and the trustee must tell the other ([M.G.L. c. 203E, s. 602](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section602)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it at the registry of deeds for the county where the home is. If you have recorded a homestead declaration, ask the registry or an attorney whether you need to record a new one after the transfer, so your homestead protection continues.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who relies on it in good faith is protected, and someone who demands the whole trust without good faith can be liable for damages ([M.G.L. c. 203E, s. 1013](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section1013)).
+
+## Estate tax
+
+Massachusetts has its own estate tax. For deaths in 2023 and later, an estate must file if the gross estate plus certain lifetime gifts is more than $2,000,000 ([Massachusetts Department of Revenue](https://www.mass.gov/info-details/massachusetts-estate-tax-guide)). A basic revocable living trust doesn't reduce estate tax on its own, because you still control the property.
+
+## Do you need a living trust in Massachusetts?
+
+A will goes through Probate and Family Court after you die. A funded living trust generally skips that, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Massachusetts](learn.html#how-to-make-a-will-in-massachusetts).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust, and check your homestead declaration.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Massachusetts living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Does a living trust avoid Massachusetts estate tax?** No. A basic revocable trust doesn't reduce estate tax on its own.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+## Sources
+
+- [M.G.L. c. 203E, s. 602](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section602): revoking or amending a revocable trust
+- [M.G.L. c. 203E, s. 1013](https://malegislature.gov/Laws/GeneralLaws/PartII/TitleII/Chapter203E/Section1013): certification of trust
+- [Massachusetts Department of Revenue: estate tax guide](https://www.mass.gov/info-details/massachusetts-estate-tax-guide)
+
+=== how-to-make-a-living-trust-in-indiana
+title: How to make a living trust in Indiana
+category: Trust guides
+date: 2026-12-14
+summary: Indiana living trust rules in plain English: changing your trust, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-indiana
+alt: Tovakin guide to making a living trust in Indiana
+cta: Start your Indiana living trust | trust.html
+---
+An Indiana living trust made after June 30, 2005 is revocable unless it expressly says otherwise. Like any living trust, it only controls property you actually move into it.
+
+## Indiana living trust rules at a glance
+
+| Question | Indiana rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Ind. Code 30-4-3-1.5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-3/section-30-4-3-1-5/) |
+| How to change it | The way the trust says, a later will that refers to it, or another writing that clearly shows your intent | [Ind. Code 30-4-3-1.5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-3/section-30-4-3-1-5/) |
+| Moving your home in | A new deed recorded with the county recorder | |
+| Proving the trust to a bank | A certification of trust | [Ind. Code 30-4-4-5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-4/section-30-4-4-5/) |
+| State death tax | None | |
+
+## Signing your Indiana trust
+
+Sign your trust in writing. Most people sign in front of a notary so banks and title companies accept it easily. An Indiana trust made after June 30, 2005 can be revoked or amended unless its terms expressly say it is irrevocable ([Ind. Code 30-4-3-1.5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-3/section-30-4-3-1-5/)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or another writing that shows clear and convincing evidence of your intent ([Ind. Code 30-4-3-1.5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-3/section-30-4-3-1-5/)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the recorder in the county where the home is. Check with your county auditor that your homestead deduction carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do. People who rely on it in good faith are protected, and someone who demands the whole trust without good faith can be liable for damages ([Ind. Code 30-4-4-5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-4/section-30-4-4-5/)).
+
+## Do you need a living trust in Indiana?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Indiana](learn.html#how-to-make-a-will-in-indiana).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust, and check your homestead deduction.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Indiana living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does Indiana have an estate or inheritance tax?** No.
+
+## Sources
+
+- [Indiana Code 30-4-3-1.5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-3/section-30-4-3-1-5/): revoking or amending a trust
+- [Indiana Code 30-4-4-5](https://law.justia.com/codes/indiana/title-30/article-4/chapter-4/section-30-4-4-5/): certification of trust
+
+=== how-to-make-a-living-trust-in-maryland
+title: How to make a living trust in Maryland
+category: Trust guides
+date: 2026-12-14
+summary: Maryland living trust rules in plain English: changing your trust, moving your home in, certifications of trust, and Maryland's estate and inheritance taxes.
+image: learn-trust-maryland
+alt: Tovakin guide to making a living trust in Maryland
+cta: Start your Maryland living trust | trust.html
+---
+A Maryland living trust made on or after January 1, 2015 is revocable unless it expressly says otherwise. Maryland is the only state with both an estate tax and an inheritance tax, so it helps to know what a trust does and doesn't change.
+
+## Maryland living trust rules at a glance
+
+| Question | Maryland rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [Est. & Trusts 14.5-602](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-602&enactments=false) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [Est. & Trusts 14.5-602](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-602&enactments=false) |
+| Moving your home in | A new deed recorded in the county land records | |
+| Proving the trust to a bank | A certification of trust | [Est. & Trusts 14.5-910](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-910&enactments=false) |
+| Inheritance tax | 10% on property left outside the close family | [Maryland Register of Wills](https://registers.maryland.gov/main/taxes.html) |
+
+## Signing your Maryland trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Maryland trust made on or after January 1, 2015 can be revoked or amended unless its terms expressly say it is irrevocable ([Est. & Trusts 14.5-602](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-602&enactments=false)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no exclusive method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([Est. & Trusts 14.5-602](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-602&enactments=false)).
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it in the land records of the county where the home is. Ask the clerk's office about recording requirements and any transfer or recordation tax forms before you file.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. People who rely on it reasonably are protected ([Est. & Trusts 14.5-910](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-910&enactments=false)).
+
+## Estate and inheritance taxes
+
+Maryland charges a 10% inheritance tax on property left to people outside the close family, such as nieces, nephews, cousins and friends. Spouses, children, grandchildren, parents, siblings and stepchildren are exempt ([Maryland Register of Wills](https://registers.maryland.gov/main/taxes.html)). Maryland also has a separate estate tax for larger estates. A revocable living trust doesn't avoid either tax on its own.
+
+## Do you need a living trust in Maryland?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Maryland](learn.html#how-to-make-a-will-in-maryland).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Maryland living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Does a living trust avoid Maryland inheritance tax?** No. The tax depends on who receives the property, not whether it passes by will or trust.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+## Sources
+
+- [Maryland Estates and Trusts 14.5-602](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-602&enactments=false): revoking or amending a trust
+- [Maryland Estates and Trusts 14.5-910](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=get&section=14.5-910&enactments=false): certification of trust
+- [Maryland Register of Wills: inheritance tax](https://registers.maryland.gov/main/taxes.html)
+
+=== how-to-make-a-living-trust-in-wisconsin
+title: How to make a living trust in Wisconsin
+category: Trust guides
+date: 2026-12-14
+summary: Wisconsin living trust rules in plain English: changing your trust, marital property, moving your home in and whether you need one.
+image: learn-trust-wisconsin
+alt: Tovakin guide to making a living trust in Wisconsin
+cta: Start your Wisconsin living trust | trust.html
+---
+A Wisconsin living trust made on or after July 1, 2014 is presumed revocable unless it expressly says otherwise. Wisconsin is also a marital property state, which matters for married couples making a joint trust.
+
+## Wisconsin living trust rules at a glance
+
+| Question | Wisconsin rule | Law |
+|---|---|---|
+| Can you change or cancel it | Presumed yes, unless it expressly says it is irrevocable | [Wis. Stat. 701.0602](https://docs.legis.wisconsin.gov/document/statutes/701.0602) |
+| How to change it | The way the trust says, a later will that refers to it, or any method that clearly shows your intent | [Wis. Stat. 701.0602](https://docs.legis.wisconsin.gov/document/statutes/701.0602) |
+| Joint trusts | Either spouse can revoke as to marital property, but changes need both | [Wis. Stat. 701.0602](https://docs.legis.wisconsin.gov/document/statutes/701.0602) |
+| Moving your home in | A new deed recorded with the county register of deeds | |
+| State estate tax | None | |
+
+## Signing your Wisconsin trust
+
+Most people sign their trust in front of a notary so banks and title companies accept it easily. A Wisconsin trust made on or after July 1, 2014 is presumed revocable unless its terms expressly say it is irrevocable ([Wis. Stat. 701.0602](https://docs.legis.wisconsin.gov/document/statutes/701.0602)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no method, you can also use a later will or codicil that expressly refers to the trust, or any other method that shows clear and convincing evidence of your intent ([Wis. Stat. 701.0602](https://docs.legis.wisconsin.gov/document/statutes/701.0602)).
+
+**Marital property.** Wisconsin is a marital property state, its version of [community property](learn.html#community-property-states). In a joint trust, either spouse can revoke as to marital property, but changes need both, and the trustee must tell the other spouse about a change made by one.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is. Ask the register's office about the electronic real estate transfer return and any fee exemption before you file.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Do you need a living trust in Wisconsin?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Wisconsin](learn.html#how-to-make-a-will-in-wisconsin).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Wisconsin living trust later?** Yes, unless it expressly says it is irrevocable.
+
+**Can one spouse cancel a joint trust?** Either spouse can revoke as to marital property, but changes need both.
+
+**Does Wisconsin have an estate tax?** No.
+
+## Sources
+
+- [Wisconsin Statutes 701.0602](https://docs.legis.wisconsin.gov/document/statutes/701.0602): revoking or amending a revocable trust
 `;
