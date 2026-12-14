@@ -626,8 +626,8 @@ We, ____________________, ____________________, the witnesses, sign our names to
 @sign Witness
 
 // Hawaii, venue per HRS 502-41; printed name and circuit per HRS 456-21
-@line State of Hawaii
-@line City and County of / County of ____________________
+@line The State of ____________________
+@line County of ____________________
 
 Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________, and ____________________, witness, this _____ day of __________.
 
@@ -689,7 +689,7 @@ We, ____________________, ____________________, the witnesses, sign our names to
 @line The State of ____________________
 @line County of ____________________
 
-Subscribed, sworn to and acknowledged before me by {{name}}, the testator and subscribed and sworn to before me by ____________________, and ____________________, witnesses, this _____ day of ____________________.
+Subscribed, sworn to and acknowledged before me by {{name}}, the testator and subscribed and sworn to before me by ____________________, and ____________________, witnesses, this _____ day of ____________________
 
 @line (Seal)
 
@@ -775,7 +775,7 @@ We, the undersigned witnesses, declare that {{name}} signified that this instrum
 
 @sub Self-Proving Clause
 
-UNDER PENALTIES FOR PERJURY, we, the undersigned testator and the undersigned witnesses, respectively, whose names are signed to the attached or foregoing instrument declare:
+We, the undersigned testator and the undersigned witnesses, respectively, whose names are signed to the attached or foregoing instrument declare:
 
 (1) that the testator executed the instrument as the testator's will;
 
@@ -839,7 +839,7 @@ We, the undersigned witnesses, declare that {{name}} exhibited this instrument t
 @line Affidavit
 
 // Iowa Code 633.279(2)(a) statutory form; jurisdiction per 9B.15
-@line State of Iowa )
+@line State of ____________________ )
 @line County of ____________________ ) ss
 
 We, the undersigned, {{name}}, ____________________ and ____________________, the testator and the witnesses, respectively, whose names are signed to the attached or foregoing instrument, being first duly sworn, declare to the undersigned authority that at the date of the instrument, we all knew the identity of each other; the instrument was exhibited to the witnesses by the testator, who declared it to be the testator's last will and testament and was signed by the testator or by another at the direction of the testator at ____________________, in the County of ____________________, State of ____________________, on the date shown in the instrument, and in the presence of each other as subscribing witnesses; that we, as witnesses, declare to the undersigned authority that in our presence the testator executed and acknowledged such will as the testator's will and that we, in the testator's presence, at the testator's request, and in the presence of each other, did subscribe our names thereto as attesting witnesses on the date of such will; and that the witnesses were sixteen years of age or older.
@@ -907,7 +907,7 @@ Before me, the undersigned authority, on this day personally appeared {{name}}, 
 
 Subscribed, acknowledged and sworn to before me by {{name}}, testator, and ____________________ and ____________________, witnesses, this _____ day of ____________________, A.D. ________.
 
-@line (Seal)
+@line (seal)
 
 @sign (Signed)
 
@@ -1047,10 +1047,10 @@ We, ____________________, ____________________, the witnesses, being first duly 
 @sign Witness
 
 // 18-C M.R.S. 2-503(1) statutory form; jurisdiction per 4 M.R.S. 1916
-@line The State of Maine
+@line The State of ____________________
 @line County of ____________________
 
-Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________ and ____________________, witnesses, this _____ day of ____________________, 20____.
+Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________ and ____________________, witnesses, this _____ day of ____________________.
 
 @sign (Signed)
 
@@ -1128,7 +1128,7 @@ We, the undersigned witnesses, declare that {{name}} signed or acknowledged this
 
 @sub Self-Proving Affidavit
 
-I, {{name}}, the testator, sign my name to this instrument this _____ day of ____________________, 20____, and being first duly sworn, do hereby declare to the undersigned authority that I sign and execute this instrument as my will and that I sign it willingly (or willingly direct another to sign for me), that I execute it as my free and voluntary act for the purposes therein expressed, and that I am 18 years of age or older, of sound mind, and under no constraint or undue influence.
+I, {{name}}, the testator, sign my name to this instrument this _____ day of ____________________, and being first duly sworn, do hereby declare to the undersigned authority that I sign and execute this instrument as my will and that I sign it willingly (or willingly direct another to sign for me), that I execute it as my free and voluntary act for the purposes therein expressed, and that I am 18 years of age or older, of sound mind, and under no constraint or undue influence.
 
 @sign {{name}}, Testator
 
@@ -1143,7 +1143,7 @@ We, ____________________, ____________________, the witnesses, sign our names to
 @line The State of ____________________
 @line County of ____________________
 
-Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________, and ____________________, witness, this _____ day of ____________________, 20____.
+Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________, and ____________________, witness, this _____ day of ____________________.
 
 @line (Seal)
 
@@ -1186,7 +1186,7 @@ We, the undersigned witnesses, declare that {{name}} signed or acknowledged this
 
 @sub Self-Proving Affidavit
 
-I, {{name}}, the testator, sign my name to this document on ____________________, 20____. I have taken an oath, administered by the officer whose signature and seal appear on this document, swearing that the statements in this document are true. I declare to that officer that this document is my will; that I sign it willingly or willingly direct another to sign for me; that I execute it as my voluntary act for the purposes expressed in this will; that I am 18 years of age or older and under no constraint or undue influence; and that I have sufficient mental capacity to make this will.
+I, {{name}}, the testator, sign my name to this document on ____________________, ____________. I have taken an oath, administered by the officer whose signature and seal appear on this document, swearing that the statements in this document are true. I declare to that officer that this document is my will; that I sign it willingly or willingly direct another to sign for me; that I execute it as my voluntary act for the purposes expressed in this will; that I am 18 years of age or older and under no constraint or undue influence; and that I have sufficient mental capacity to make this will.
 
 @sign {{name}}, Testator
 
@@ -1197,10 +1197,10 @@ We, ____________________ and ____________________, the witnesses, sign our names
 @sign Witness
 
 // MCL 700.2504 statutory form; MCL 55.287(2) statements
-@line The State of Michigan
+@line The State of ____________________
 @line County of ____________________
 
-Sworn to and signed in my presence by {{name}}, the testator, and sworn to and signed in my presence by ____________________ and ____________________, witnesses, on ____________________, 20____.
+Sworn to and signed in my presence by {{name}}, the testator, and sworn to and signed in my presence by ____________________ and ____________________, witnesses, on ____________________, ____________.
 
 @line (SEAL)
 
@@ -1421,7 +1421,7 @@ We, ____________________, ____________________, the witnesses, sign our names to
 @sign Witness
 
 // MCA 72-2-524(1) statutory form; venue per MCA 1-5-609
-@line THE STATE OF MONTANA
+@line THE STATE OF ____________________
 @line COUNTY OF ____________________
 
 Subscribed, sworn to, and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________ and ____________________, witnesses, this ______ day of ____________________, 20____.
@@ -1478,7 +1478,7 @@ We, ____________________ and ____________________, the witnesses, sign our names
 @sign Witness
 
 // Neb. Rev. Stat. 30-2329(1) statutory form
-@line THE STATE OF NEBRASKA
+@line THE STATE OF ____________________
 @line COUNTY OF ____________________
 
 Subscribed, sworn to, and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________ and ____________________, witnesses, this ______ day of ____________________ 20____.
@@ -1524,9 +1524,9 @@ We, the undersigned witnesses, declare that {{name}} signed this instrument in o
 
 // NRS 133.050(2), statutory form
 
-@line State of Nevada
-@line ss.
-@line County of ____________________
+@line State of Nevada }
+@line }ss.
+@line County of ____________________ }
 
 @line (Date) ____________________
 
@@ -1686,21 +1686,21 @@ We, the undersigned witnesses, declare that each of us witnessed {{name}} sign t
 
 // NMSA 1978, 45-2-504(A), statutory form
 
-I, {{name}}, the testator, swear or affirm under penalty of perjury on this ______ day of ____________________, 20____, that I request ____________________ and ____________________ to act as witnesses to my will; that I declare to them and the undersigned authority that this document is my will; that I sign this will in the presence of both witnesses; that they sign the will as witnesses in my presence and in the presence of each other; that the will was read by me (or read and explained to me) after being prepared and before I sign it; that it clearly and accurately expresses my wishes; that I sign it willingly (or willingly directed another to sign for me); that I make and sign the will as my free and voluntary act for the purposes expressed in the will; that I am eighteen years of age or older; that I am mentally capable of disposing of my estate by will; and that I am not acting under duress, menace, fraud or undue influence of any person.
+I, {{name}}, the testator, swear or affirm under penalty of perjury on this ______ day of ____________________, that I request ____________________ and ____________________ to act as witnesses to my will; that I declare to them and the undersigned authority that this document is my will; that I sign this will in the presence of both witnesses; that they sign the will as witnesses in my presence and in the presence of each other; that the will was read by me (or read and explained to me) after being prepared and before I sign it; that it clearly and accurately expresses my wishes; that I sign it willingly (or willingly directed another to sign for me); that I make and sign the will as my free and voluntary act for the purposes expressed in the will; that I am eighteen years of age or older; that I am mentally capable of disposing of my estate by will; and that I am not acting under duress, menace, fraud or undue influence of any person.
 
 @sign Testator
 
-We, ____________________ and ____________________, the witnesses, do hereby swear or affirm under penalty of perjury on this ______ day of ____________________, 20____ to the undersigned authority that the testator, {{name}}, declares that the attached document is his or her will; that the testator signs it willingly (or willingly directs another to sign for him or her); that the testator signs it in the presence of both of us and requests both of us to sign as witnesses; that each of us, in the presence of the testator and in the presence of each other, signs this will as witness to the testator's signing; that so far as we can determine, the testator is eighteen years of age or older; that the testator is not acting under duress, menace, fraud or undue influence of any person; and that the testator, in our opinion, is mentally capable of disposing of his or her estate by will.
+We, ____________________ and ____________________, the witnesses, do hereby swear or affirm under penalty of perjury on this ______ day of ____________________ to the undersigned authority that the testator, {{name}}, declares that the attached document is his or her will; that the testator signs it willingly (or willingly directs another to sign for him or her); that the testator signs it in the presence of both of us and requests both of us to sign as witnesses; that each of us, in the presence of the testator and in the presence of each other, signs this will as witness to the testator's signing; that so far as we can determine, the testator is eighteen years of age or older; that the testator is not acting under duress, menace, fraud or undue influence of any person; and that the testator, in our opinion, is mentally capable of disposing of his or her estate by will.
 
 @sign Witness
 
 @sign Witness
 
 // New Mexico, NMSA 1978 § 45-2-504(A) self-proving form; jurisdiction and commission number per § 14-14A-14(A)
-@line State of New Mexico
+@line State of ____________________
 @line County of ____________________
 
-Subscribed and sworn to, or affirmed under penalty of perjury, and acknowledged before me by {{name}}, the testator, and subscribed and sworn to, or affirmed under penalty of perjury, before me by ____________________ and ____________________, witnesses, this ______ day of ____________________, 20____.
+Subscribed and sworn to, or affirmed under penalty of perjury, and acknowledged before me by {{name}}, the testator, and subscribed and sworn to, or affirmed under penalty of perjury, before me by ____________________ and ____________________, witnesses, this ______ day of ____________________.
 
 @line (Seal)
 
@@ -1878,10 +1878,10 @@ We, the undersigned witnesses, declare that {{name}} signed or acknowledged this
 // N.D.C.C. 30.1-08-04(1), statutory form
 
 // North Dakota, N.D.C.C. § 30.1-08-04(1) (statutory form); jurisdiction per § 44-06.1-14
-@line STATE OF NORTH DAKOTA
+@line STATE OF ____________________
 @line COUNTY OF ____________________
 
-I, {{name}}, the testator, sign my name to this instrument this ______ day of ____________________, 20____, and being first sworn, declare to the undersigned authority that I sign and execute this instrument as my will and that I sign it willingly or willingly direct another to sign for me, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am 18 years of age or older, of sound mind, and under no constraint or undue influence.
+I, {{name}}, the testator, sign my name to this instrument this ______ day of ____________________, ____________, and being first sworn, declare to the undersigned authority that I sign and execute this instrument as my will and that I sign it willingly or willingly direct another to sign for me, that I execute it as my free and voluntary act for the purposes therein expressed, and that I am 18 years of age or older, of sound mind, and under no constraint or undue influence.
 
 @sign Testator
 
@@ -1891,7 +1891,7 @@ We, ____________________, ____________________, the witnesses, sign our names to
 
 @sign Witness
 
-Subscribed, sworn to, and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________ and ____________________, witnesses, this ______ day of ____________________, 20____.
+Subscribed, sworn to, and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________ and ____________________, witnesses, this ______ day of ____________________.
 
 @line (SEAL)
 
@@ -1978,7 +1978,7 @@ Before me, the undersigned authority, on this day personally appeared {{name}}, 
 
 @sign Name and Residence (printed)
 
-Subscribed and acknowledged before me by the said {{name}}, testator, and subscribed and sworn before me by the said ____________________, and ____________________ witnesses, this ______ day of ____________________, A.D., 20____.
+Subscribed and acknowledged before me by the said {{name}}, testator, and subscribed and sworn before me by the said ____________________, and ____________________ witnesses, this ______ day of ____________________, A.D., ____________.
 
 @line (SEAL)
 
@@ -2259,7 +2259,7 @@ We, ____________________, ____________________, the witnesses, sign our names to
 
 @sign Witness
 
-@line The State of South Dakota
+@line The State of ____________________
 @line County of ____________________
 
 Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________, and ____________________, witnesses, this ______ day of ____________.
@@ -2417,7 +2417,7 @@ We, ____________________, ____________________, the witnesses, sign our names to
 
 @sign Witness
 
-@line State of Utah
+@line State of ____________________
 @line County of ____________________
 
 Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and subscribed and sworn to before me by ____________________, and ____________________, witnesses, this ____ day of _______.
@@ -2428,7 +2428,6 @@ Subscribed, sworn to and acknowledged before me by {{name}}, the testator, and s
 
 @line My commission expires: ____________________
 
-@line (Seal)
 
 
 === Vermont
@@ -2769,7 +2768,7 @@ We, the undersigned witnesses, declare that {{name}} signed or acknowledged this
 
 @sub Self-Proving Affidavit
 
-I, {{name}}, the testator, sign my name to this instrument this _____ day of ____________________, 20____, and being first duly sworn, do hereby declare to the undersigned authority that I sign and execute this instrument as my last will and that I sign it willingly (or willingly direct another to sign for me), that I execute it as my free and voluntary act for the purposes therein expressed, and that I am an adult person, of sound mind, and under no constraint or undue influence.
+I, {{name}}, the testator, sign my name to this instrument this _____ day of ____________________, ________ (year), and being first duly sworn, do hereby declare to the undersigned authority that I sign and execute this instrument as my last will and that I sign it willingly (or willingly direct another to sign for me), that I execute it as my free and voluntary act for the purposes therein expressed, and that I am an adult person, of sound mind, and under no constraint or undue influence.
 
 @sign Testator
 

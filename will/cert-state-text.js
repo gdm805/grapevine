@@ -618,15 +618,15 @@ EPTL Article 7 (no dedicated certification-of-trust statute).
 
 @sub Notary Acknowledgment
 
-// New York uniform form, RPL § 309-a(1) (covers representative capacity); Executive Law § 137 (verify against official code)
-@line State of New York
-@line County of ____________________________
-@line On the _____ day of ____________________ in the year 20____, before me, the undersigned, personally appeared ____________________________, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
+// New York uniform form, RPL § 309-a(1), word for word (covers representative capacity); notary's printed details per Executive Law § 137
+@line State of New York }ss.:
+@line County of ____________________________}
+@line On the _____ day of ____________________ in the year ________ before me, the undersigned, personally appeared ____________________________, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
 @line Capacity: Trustee of {{trust_name}}.
 @line ________________________________________
-@line Notary Public
+@line (Signature and office of individual taking acknowledgement.)
 @line Printed name: ____________________________
-@line Notary Public, State of New York
+@line Notary Public State of New York
 @line Qualified in ____________________ County
 @line Registration No.: ____________________
 @line My commission expires: ____________________
