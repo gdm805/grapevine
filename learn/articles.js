@@ -5329,4 +5329,154 @@ A will goes through probate after you die. A funded living trust generally skips
 
 - [D.C. Code 19-1306.02](https://code.dccouncil.gov/us/dc/council/code/sections/19-1306.02): revoking or amending a trust
 - [D.C. Code 19-1310.13](https://code.dccouncil.gov/us/dc/council/code/sections/19-1310.13): certification of trust
+
+=== how-to-make-a-will-in-hawaii
+title: How to make a will in Hawaii
+category: State guides
+date: 2026-12-14
+summary: Hawaii will rules in plain English: two witnesses, handwritten wills, self-proved wills and small estate affidavits.
+image: learn-state-hawaii
+alt: Tovakin guide to making a will in Hawaii
+cta: Start your Hawaii will free | will.html
+---
+A Hawaii will is valid without a lawyer if you are 18 or older and of sound mind, you sign it, and two witnesses sign within a reasonable time after seeing you sign or acknowledge it. Hawaii also accepts handwritten wills.
+
+## Hawaii will rules at a glance
+
+| Requirement | Hawaii rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound mind | [HRS 560:2-501](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0501.htm) |
+| Signing | You sign, or someone signs your name in your conscious presence at your direction | [HRS 560:2-502](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0502.htm) |
+| Witnesses | At least two, who each sign within a reasonable time after seeing you sign or acknowledge the will | [HRS 560:2-502](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0502.htm) |
+| Notary | Not required. Used only to make the will self-proved | [HRS 560:2-504](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0504.htm) |
+| Handwritten will | Valid without witnesses if the signature and main provisions are in your handwriting | [HRS 560:2-502](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0502.htm) |
+| Gifts to a witness | An interested witness does not make the will or any gift invalid | [HRS 560:2-505](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0505.htm) |
+
+## Who can make a will, and who can witness it
+
+You can make a Hawaii will if you are 18 or older and of sound mind.
+
+Sign the will, or have someone sign your name in your conscious presence and at your direction. At least two witnesses must each see you sign, or hear you acknowledge your signature or the will, and then sign within a reasonable time. Anyone generally competent to be a witness can serve.
+
+**Pick witnesses who get nothing under your will.** Hawaii does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can give oaths, who adds a certificate under seal. You can do this at the signing or any time later ([HRS 560:2-504](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0504.htm)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Hawaii
+
+Hawaii accepts a holographic will, witnessed or not, if your signature and the will's main provisions are in your own handwriting ([HRS 560:2-502](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0502.htm)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate, small estates and estate tax
+
+**Small estates.** If the gross estate in Hawaii is worth $100,000 or less, a successor can collect property with an affidavit and a death certificate, as long as no probate case is pending. Vehicles registered in the person's name can be transferred this way whatever their value ([HRS 560:3-1201](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0003-1201.htm)).
+
+**Estate tax.** Hawaii has its own estate tax for larger estates. Check the current exclusion amount with the Hawaii Department of Taxation.
+
+**Will or living trust in Hawaii?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private. Read [how to make a living trust in Hawaii](learn.html#how-to-make-a-living-trust-in-hawaii).
+
+**Keeping your will current.** Divorce or annulment revokes gifts to a former spouse and the former spouse's relatives, and removes them as executor, trustee or guardian, unless the will or a court order says otherwise ([HRS 560:2-804](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0804.htm)).
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Hawaii.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Hawaii?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Hawaii will need?** At least two.
+
+**Is a handwritten will valid in Hawaii?** Yes, if your signature and the main provisions are in your own handwriting.
+
+## Sources
+
+- [HRS 560:2-501](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0501.htm): who may make a will
+- [HRS 560:2-502](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0502.htm): signing, witnesses and handwritten wills
+- [HRS 560:2-504](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0504.htm): self-proved wills
+- [HRS 560:2-505](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0505.htm): who may witness
+- [HRS 560:2-804](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0002-0804.htm): effect of divorce
+- [HRS 560:3-1201](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0560/HRS_0560-0003-1201.htm): small estates
+
+=== how-to-make-a-living-trust-in-hawaii
+title: How to make a living trust in Hawaii
+category: Trust guides
+date: 2026-12-14
+summary: Hawaii living trust rules in plain English: changing your trust in writing, moving your home in, certifications of trust and whether you need one.
+image: learn-trust-hawaii
+alt: Tovakin guide to making a living trust in Hawaii
+cta: Start your Hawaii living trust | trust.html
+---
+A Hawaii living trust made on or after January 1, 2022 is revocable unless it expressly says otherwise. If your trust doesn't say how to change it, Hawaii requires the change to be in a signed writing.
+
+## Hawaii living trust rules at a glance
+
+| Question | Hawaii rule | Law |
+|---|---|---|
+| Can you change or cancel it | Yes, unless it expressly says it is irrevocable | [HRS 554D-602](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-0602.htm) |
+| How to change it | The way the trust says, or a signed writing that clearly shows your intent | [HRS 554D-602](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-0602.htm) |
+| Moving your home in | A new deed recorded with the Bureau of Conveyances, or the Land Court for registered land | |
+| Proving the trust to a bank | A certification of trust | [HRS 554D-1013](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-1013.htm) |
+| State estate tax | Yes, for larger estates | |
+
+## Signing your Hawaii trust
+
+Most people sign their trust in front of a notary so banks, title companies and the Bureau of Conveyances accept it easily. A Hawaii trust made on or after January 1, 2022 is revocable unless its terms expressly say it is irrevocable ([HRS 554D-602](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-0602.htm)).
+
+## Changing or revoking the trust
+
+You change or revoke the trust the way it says. If it names no method, you can use any written and signed method that shows clear and convincing evidence of your intent ([HRS 554D-602](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-0602.htm)). In a joint trust, each spouse can revoke or amend the part they contributed, and the trustee must tell the other.
+
+## Moving your home into the trust
+
+You sign a new deed from yourself to yourself as trustee and record it with the Bureau of Conveyances. If your home is Land Court registered land, it is filed with the Land Court instead. Check with your county real property assessment office that your home exemption carries over after the transfer.
+
+## Bank accounts and other property
+
+Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
+
+## Showing banks your trust
+
+Instead of your whole trust, a trustee can give a certification of trust that confirms the trust exists, who the trustee is and what they can do, without revealing who inherits. Someone who demands the whole trust without good faith can be liable for damages ([HRS 554D-1013](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-1013.htm)).
+
+## Estate tax
+
+Hawaii has its own estate tax for larger estates. A revocable living trust doesn't reduce estate tax on its own, because you still control the property. Check the current exclusion amount with the Hawaii Department of Taxation.
+
+## Do you need a living trust in Hawaii?
+
+A will goes through probate after you die. A funded living trust generally skips probate, keeps your plan private, and lets your successor trustee step in if you can't manage your affairs. If a will is enough for you, see [how to make a will in Hawaii](learn.html#how-to-make-a-will-in-hawaii).
+
+## Checklist
+
+- Decide who will be successor trustee and who inherits.
+- Sign your trust, ideally in front of a notary.
+- Sign and record a deed moving your home into the trust.
+- Retitle bank and brokerage accounts, or open trust accounts.
+- Sign an assignment for personal belongings.
+- Sign a pour-over will to catch anything left outside the trust.
+
+## Frequently asked questions
+
+**Can I change my Hawaii living trust later?** Yes, unless it expressly says it is irrevocable. Put every change in a signed writing.
+
+**Do I have to show the bank my whole trust?** No. A certification of trust is usually enough.
+
+**Does a living trust avoid Hawaii estate tax?** No. A revocable trust doesn't reduce estate tax on its own.
+
+## Sources
+
+- [HRS 554D-602](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-0602.htm): revoking or amending a trust
+- [HRS 554D-1013](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0554D/HRS_0554D-1013.htm): certification of trust
 `;
