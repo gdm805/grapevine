@@ -498,8 +498,8 @@ window.TRUST_SHARED['trust_execution'] = String.raw`
 @sub Notary Acknowledgment
 
 // New York uniform form, Real Property Law § 309-a(1); Executive Law § 137 (verify against official code)
-@line State of New York
-@line County of ____________________________
+@line State of New York ) ss.:
+@line County of ____________________________ )
 @line On the _____ day of ____________________ in the year 20____, before me, the undersigned, personally appeared ____________________________, personally known to me or proved to me on the basis of satisfactory evidence to be the individual(s) whose name(s) is (are) subscribed to the within instrument and acknowledged to me that he/she/they executed the same in his/her/their capacity(ies), and that by his/her/their signature(s) on the instrument, the individual(s), or the person upon behalf of which the individual(s) acted, executed the instrument.
 @line ________________________________________
 @line Notary Public
