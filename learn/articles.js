@@ -2473,4 +2473,379 @@ Your download comes with step-by-step [signing instructions](signing.html) for W
 - [W. Va. Code 41-2-1](https://code.wvlegislature.gov/41-2-1/): witnesses who are beneficiaries
 - [W. Va. Code 41-5-15](https://code.wvlegislature.gov/41-5-15/): witness affidavits
 - [W. Va. Code 44-1A-2](https://code.wvlegislature.gov/44-1A-2/): small estates
+
+=== how-to-make-a-will-in-idaho
+title: How to make a will in Idaho
+category: State guides
+date: 2026-12-13
+summary: Idaho will rules in plain English: two adult witnesses, handwritten wills, self-proved wills, community property and small estates.
+image: learn-state-idaho
+alt: Tovakin guide to making a will in Idaho
+cta: Start your Idaho will free | will.html
+---
+An Idaho will is valid without a lawyer if you are 18 or older (or an emancipated minor) and of sound mind, you sign it, and two adult witnesses who saw you sign or heard you acknowledge it sign too. Idaho also accepts handwritten wills, and it is a community property state.
+
+## Idaho will rules at a glance
+
+| Requirement | Idaho rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older, or an emancipated minor, of sound mind | [Idaho Code 15-2-501](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-501/) |
+| Signing | You sign, or someone signs your name in your presence at your direction | [15-2-502](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-502/) |
+| Witnesses | At least two, 18 or older, who each saw you sign or heard you acknowledge the will | [15-2-502, 505](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-502/) |
+| Notary | Not required. Used only to make the will self-proved | [15-2-504](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-504/) |
+| Handwritten will | Valid without witnesses if the signature and main provisions are in your handwriting | [15-2-503](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-503/) |
+| Gifts to a witness | An interested witness does not make the will or any part of it invalid | [15-2-505](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-505/) |
+
+## Who can make a will, and who can witness it
+
+You can make an Idaho will if you are of sound mind and 18 or older, or an emancipated minor.
+
+Sign the will, or have someone sign your name in your presence and at your direction. At least two witnesses must each see you sign, or hear you acknowledge your signature or the will, and then sign it. Idaho requires witnesses to be 18 or older ([15-2-505](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-505/)).
+
+**Pick witnesses who get nothing under your will.** Idaho does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can give oaths, who adds a certificate under seal. You can do this at the signing or any time later ([15-2-504](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-504/)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Idaho
+
+Idaho accepts a holographic will, witnessed or not, if your signature and the will's main provisions are in your own handwriting ([15-2-503](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-503/)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Community property, probate and small estates
+
+**Community property.** Idaho is a [community property state](learn.html#community-property-states). Property acquired during a marriage generally belongs half to each spouse, so your will controls only your half of it.
+
+**Small estates.** If the probate estate is worth $100,000 or less after liens, a successor can collect it with an affidavit once 30 days have passed since the death ([15-3-1201](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH3/SECT15-3-1201/)).
+
+**Will or living trust in Idaho?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two witnesses, 18 or older, who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Idaho.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Idaho?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does an Idaho will need?** At least two, who are 18 or older.
+
+**Is a handwritten will valid in Idaho?** Yes, if your signature and the main provisions are in your own handwriting.
+
+## Sources
+
+- [Idaho Code 15-2-501](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-501/): who may make a will
+- [Idaho Code 15-2-502](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-502/): signing and witnesses
+- [Idaho Code 15-2-503](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-503/): handwritten wills
+- [Idaho Code 15-2-504](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-504/): self-proved wills
+- [Idaho Code 15-2-505](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH2/SECT15-2-505/): who may witness
+- [Idaho Code 15-3-1201](https://legislature.idaho.gov/statutesrules/idstat/Title15/T15CH3/SECT15-3-1201/): small estates
+
+=== how-to-make-a-will-in-maine
+title: How to make a will in Maine
+category: State guides
+date: 2026-12-13
+summary: Maine will rules in plain English: two witnesses, handwritten wills, self-proved wills, small estates and Maine's estate tax.
+image: learn-state-maine
+alt: Tovakin guide to making a will in Maine
+cta: Start your Maine will free | will.html
+---
+A Maine will is valid without a lawyer if you are 18 or older (or an emancipated minor) and of sound mind, you sign it, and two witnesses sign within a reasonable time after seeing you sign or acknowledge it. Maine also accepts handwritten wills and has its own estate tax.
+
+## Maine will rules at a glance
+
+| Requirement | Maine rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older, or an emancipated minor, of sound mind | [18-C M.R.S. 2-501](https://legislature.maine.gov/statutes/18-C/title18-Csec2-501.html) |
+| Signing | You sign, or someone signs your name in your conscious presence at your direction | [2-502](https://legislature.maine.gov/statutes/18-C/title18-Csec2-502.html) |
+| Witnesses | At least two, who each sign within a reasonable time after seeing you sign or acknowledge the will | [2-502](https://legislature.maine.gov/statutes/18-C/title18-Csec2-502.html) |
+| Notary | Not required. Used only to make the will self-proved | [2-503](https://legislature.maine.gov/statutes/18-C/title18-Csec2-503.html) |
+| Handwritten will | Valid without witnesses if the signature and main provisions are in your handwriting | [2-502](https://legislature.maine.gov/statutes/18-C/title18-Csec2-502.html) |
+| Gifts to a witness | An interested witness does not make the will invalid | [2-504](https://legislature.maine.gov/statutes/18-C/title18-Csec2-504.html) |
+
+## Who can make a will, and who can witness it
+
+You can make a Maine will if you are of sound mind and 18 or older, or a legally emancipated minor.
+
+Sign the will, or have someone sign your name in your conscious presence and at your direction. At least two witnesses must each see you sign, or hear you acknowledge your signature or the will, and then sign within a reasonable time. Anyone generally competent to be a witness can serve.
+
+**Pick witnesses who get nothing under your will.** Maine does not void a will because a witness inherits under it, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign sworn affidavits in front of a notary or another officer who can give oaths, who certifies them. You can do this at the signing or later, and the statute includes the forms to use ([2-503](https://legislature.maine.gov/statutes/18-C/title18-Csec2-503.html)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Maine
+
+Maine accepts a holographic will, witnessed or not, if your signature and the will's main provisions are in your own handwriting ([2-502](https://legislature.maine.gov/statutes/18-C/title18-Csec2-502.html)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate, small estates and estate tax
+
+**Small estates.** If the entire estate is worth $40,000 or less after liens, adjusted each year for inflation, a successor can collect personal property with an affidavit once 30 days have passed since the death ([18-C M.R.S. 3-1201](https://legislature.maine.gov/statutes/18-C/title18-Csec3-1201.html)).
+
+**Estate tax.** Maine has its own estate tax. For deaths in 2025, the exclusion amount is $7,000,000, and it is adjusted each year ([Maine Revenue Services](https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me)).
+
+**Will or living trust in Maine?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Maine.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Maine?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Maine will need?** At least two.
+
+**Is a handwritten will valid in Maine?** Yes, if your signature and the main provisions are in your own handwriting.
+
+**Does Maine have an estate tax?** Yes. For deaths in 2025, the exclusion amount is $7,000,000.
+
+## Sources
+
+- [18-C M.R.S. 2-501](https://legislature.maine.gov/statutes/18-C/title18-Csec2-501.html): who may make a will
+- [18-C M.R.S. 2-502](https://legislature.maine.gov/statutes/18-C/title18-Csec2-502.html): signing, witnesses and handwritten wills
+- [18-C M.R.S. 2-503](https://legislature.maine.gov/statutes/18-C/title18-Csec2-503.html): self-proved wills
+- [18-C M.R.S. 2-504](https://legislature.maine.gov/statutes/18-C/title18-Csec2-504.html): who may witness
+- [18-C M.R.S. 3-1201](https://legislature.maine.gov/statutes/18-C/title18-Csec3-1201.html): small estates
+- [Maine Revenue Services: estate tax](https://www.maine.gov/revenue/taxes/income-estate-tax/estate-tax-706me)
+
+=== how-to-make-a-will-in-montana
+title: How to make a will in Montana
+category: State guides
+date: 2026-12-13
+summary: Montana will rules in plain English: two witnesses, handwritten wills, self-proved wills and small estate affidavits.
+image: learn-state-montana
+alt: Tovakin guide to making a will in Montana
+cta: Start your Montana will free | will.html
+---
+A Montana will is valid without a lawyer if you are 18 or older and of sound mind, you sign it, and two witnesses sign within a reasonable time after seeing you sign or acknowledge it. Montana also accepts handwritten wills.
+
+## Montana will rules at a glance
+
+| Requirement | Montana rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound mind | [MCA 72-2-521](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0210/0720-0020-0050-0210.html) |
+| Signing | You sign, or someone signs in your presence at your direction | [72-2-522](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0220/0720-0020-0050-0220.html) |
+| Witnesses | At least two, who each sign within a reasonable time after seeing you sign or acknowledge the will | [72-2-522](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0220/0720-0020-0050-0220.html) |
+| Notary | Not required. Used only to make the will self-proved | [72-2-524](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0240/0720-0020-0050-0240.html) |
+| Handwritten will | Valid without witnesses if the signature and main provisions are in your handwriting | [72-2-522](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0220/0720-0020-0050-0220.html) |
+| Gifts to a witness | An interested witness does not make the will or any gift invalid | [72-2-525](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0250/0720-0020-0050-0250.html) |
+
+## Who can make a will, and who can witness it
+
+You can make a Montana will if you are 18 or older and of sound mind.
+
+Sign the will, or have someone sign for you in your presence and at your direction. At least two witnesses must each see you sign, or hear you acknowledge your signature or the will, and then sign within a reasonable time. Anyone generally competent to testify can serve.
+
+**Pick witnesses who get nothing under your will.** Montana does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will can be admitted to probate without anyone testifying about the signing. You and your witnesses sign acknowledgments and affidavits in front of a notary or another officer who can give oaths, who adds a certificate under seal. You can do this at the signing or any time later ([72-2-524](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0240/0720-0020-0050-0240.html)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Montana
+
+Montana accepts a holographic will, witnessed or not, if your signature and the will's main provisions are in your own handwriting ([72-2-522](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0220/0720-0020-0050-0220.html)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate and small estates
+
+**Small estates.** If the probate estate is worth $100,000 or less after liens, a successor can collect property with an affidavit once 30 days have passed since the death ([72-3-1101](https://mca.legmt.gov/bills/mca/title_0720/chapter_0030/part_0110/section_0010/0720-0030-0110-0010.html)).
+
+**Will or living trust in Montana?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Montana.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Montana?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Montana will need?** At least two.
+
+**Is a handwritten will valid in Montana?** Yes, if your signature and the main provisions are in your own handwriting.
+
+## Sources
+
+- [MCA 72-2-521](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0210/0720-0020-0050-0210.html): who may make a will
+- [MCA 72-2-522](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0220/0720-0020-0050-0220.html): signing, witnesses and handwritten wills
+- [MCA 72-2-524](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0240/0720-0020-0050-0240.html): self-proved wills
+- [MCA 72-2-525](https://mca.legmt.gov/bills/mca/title_0720/chapter_0020/part_0050/section_0250/0720-0020-0050-0250.html): who may witness
+- [MCA 72-3-1101](https://mca.legmt.gov/bills/mca/title_0720/chapter_0030/part_0110/section_0010/0720-0030-0110-0010.html): small estates
+
+=== how-to-make-a-will-in-delaware
+title: How to make a will in Delaware
+category: State guides
+date: 2026-12-13
+summary: Delaware will rules in plain English: two credible witnesses, no handwritten-will exception, self-proved wills and small estates.
+image: learn-state-delaware
+alt: Tovakin guide to making a will in Delaware
+cta: Start your Delaware will free | will.html
+---
+A Delaware will is valid without a lawyer if you are 18 or older and of sound and disposing mind, you sign it, and two or more credible witnesses sign it in your presence. A will that does not follow these steps is void, so there is no handwritten-will shortcut.
+
+## Delaware will rules at a glance
+
+| Requirement | Delaware rule | Law |
+|---|---|---|
+| Who can make a will | Anyone 18 or older of sound and disposing mind and memory | [12 Del. C. 201](https://delcode.delaware.gov/title12/c002/sc01/index.html) |
+| Signing | You sign, or someone signs for you in your presence at your express direction | [12 Del. C. 202](https://delcode.delaware.gov/title12/c002/sc01/index.html) |
+| Witnesses | Two or more credible witnesses, who sign in your presence | [12 Del. C. 202](https://delcode.delaware.gov/title12/c002/sc01/index.html) |
+| Notary | Not required. Used only to make the will self-proved | [12 Del. C. 1305](https://delcode.delaware.gov/title12/c013/index.html) |
+| Handwritten will | No exception. A will that is not signed and witnessed is void | [12 Del. C. 202](https://delcode.delaware.gov/title12/c002/sc01/index.html) |
+| Gifts to a witness | An interested witness does not make the will or any provision invalid | [12 Del. C. 203](https://delcode.delaware.gov/title12/c002/sc01/index.html) |
+
+## Who can make a will, and who can witness it
+
+You can make a Delaware will if you are 18 or older and of sound and disposing mind and memory.
+
+Sign the will, or have someone sign for you in your presence and at your express direction. Two or more credible witnesses then sign it in your presence. Anyone generally competent to testify can serve.
+
+**Pick witnesses who get nothing under your will.** Delaware does not void a will because a witness inherits under it, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A self-proved will is admitted to probate without any witness testifying, unless there is proof of fraud or forgery. You declare the will is yours and signed voluntarily, and your witnesses swear they signed as witnesses and that you appeared to be 18 or older, of sound mind and under no pressure. Everyone signs in front of a notary or another officer who can give oaths, who attaches a certificate under seal. You can do this at the signing or later ([12 Del. C. 1305](https://delcode.delaware.gov/title12/c013/index.html)).
+
+**Tip:** Bring your witnesses and a notary together once, and do the signing and the self-proving at the same sitting.
+
+## Handwritten wills in Delaware
+
+Delaware has no exception for unwitnessed handwritten wills. A will that is not signed and witnessed as described above is void ([12 Del. C. 202](https://delcode.delaware.gov/title12/c002/sc01/index.html)).
+
+## Probate and small estates
+
+**Small estates.** If the person owned no Delaware real estate and the personal estate is worth $50,000 or less, not counting certain jointly owned property, a successor can use the small estate process once 30 days have passed since the death ([12 Del. C. 2306](https://delcode.delaware.gov/title12/c023/sc01/index.html)).
+
+**Will or living trust in Delaware?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will.
+- If you want the will self-proved, book a notary for the same meeting.
+- Sign the will in front of both witnesses.
+- Each witness signs while you are present.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your executor can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for Delaware.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in Delaware?** No. A notary is needed only to make the will self-proved.
+
+**How many witnesses does a Delaware will need?** Two or more credible witnesses, who sign in your presence.
+
+**Is a handwritten will valid in Delaware?** Only if it is signed and witnessed like any other will.
+
+## Sources
+
+- [12 Del. C. chapter 2, subchapter I](https://delcode.delaware.gov/title12/c002/sc01/index.html): sections 201 (who may make a will), 202 (signing and witnesses), 203 (who may witness)
+- [12 Del. C. chapter 13](https://delcode.delaware.gov/title12/c013/index.html): section 1305 (self-proved wills)
+- [12 Del. C. chapter 23, subchapter I](https://delcode.delaware.gov/title12/c023/sc01/index.html): section 2306 (small estates)
+
+=== how-to-make-a-will-in-north-dakota
+title: How to make a will in North Dakota
+category: State guides
+date: 2026-12-13
+summary: North Dakota will rules in plain English: two witnesses or a notary, handwritten wills, self-proved wills and small estate affidavits.
+image: learn-state-north-dakota
+alt: Tovakin guide to making a will in North Dakota
+cta: Start your North Dakota will free | will.html
+---
+A North Dakota will is valid without a lawyer if you are an adult of sound mind, you sign it, and either two witnesses sign it or you acknowledge it in front of a notary. That notary option is unusual, and North Dakota also accepts handwritten wills.
+
+## North Dakota will rules at a glance
+
+| Requirement | North Dakota rule | Law |
+|---|---|---|
+| Who can make a will | Any adult of sound mind | [N.D.C.C. 30.1-08-01](https://ndlegis.gov/cencode/t30-1c08.pdf) |
+| Signing | You sign, or someone signs in your conscious presence at your direction | [30.1-08-02](https://ndlegis.gov/cencode/t30-1c08.pdf) |
+| Witnesses or notary | Two witnesses who sign within a reasonable time, or your acknowledgment before a notary | [30.1-08-02](https://ndlegis.gov/cencode/t30-1c08.pdf) |
+| Self-proving | Optional. You and your witnesses sign affidavits before a notary | [30.1-08-04](https://ndlegis.gov/cencode/t30-1c08.pdf) |
+| Handwritten will | Valid without witnesses if the signature and main provisions are in your handwriting | [30.1-08-02](https://ndlegis.gov/cencode/t30-1c08.pdf) |
+| Gifts to a witness | An interested witness does not make the will or any provision invalid | [30.1-08-05](https://ndlegis.gov/cencode/t30-1c08.pdf) |
+
+## Who can make a will, and who can witness it
+
+You can make a North Dakota will if you are an adult of sound mind.
+
+Sign the will, or have someone sign for you in your conscious presence and at your direction. Then finish it one of two ways ([30.1-08-02](https://ndlegis.gov/cencode/t30-1c08.pdf)):
+
+- **Two witnesses:** each sees you sign, or hears you acknowledge your signature or the will, and signs within a reasonable time.
+- **A notary:** you acknowledge the will in front of a notary public or another officer who can take acknowledgments.
+
+**Pick witnesses who get nothing under your will.** North Dakota does not void a gift to a witness, but witnesses who receive nothing make the will harder to challenge.
+
+## What "self-proved" means
+
+A witnessed will can also be made self-proved, so it can be admitted to probate without anyone testifying about the signing. You acknowledge the will and your witnesses sign affidavits in front of a notary or another officer who can give oaths, who attaches a certificate under seal. You can do this at the signing or any time later ([30.1-08-04](https://ndlegis.gov/cencode/t30-1c08.pdf)).
+
+**Tip:** Using two witnesses and a self-proving affidavit at the same sitting gives your family the smoothest path through probate.
+
+## Handwritten wills in North Dakota
+
+North Dakota accepts a holographic will, witnessed or not, if your signature and the will's main provisions are in your own handwriting ([30.1-08-02](https://ndlegis.gov/cencode/t30-1c08.pdf)). Handwritten wills often leave out key details, so a typed, witnessed will is easier for your family to use.
+
+## Probate and small estates
+
+**Small estates.** If the estate is worth $100,000 or less after liens, a successor can collect personal property with an affidavit once 30 days have passed since the death ([30.1-23-01](https://ndlegis.gov/cencode/t30-1c23.pdf)).
+
+**Will or living trust in North Dakota?** A will goes through probate after you die. A funded [living trust](living-trust.html) generally skips probate and stays private.
+
+## Signing checklist
+
+- Print your final will and check every name and who gets what.
+- Line up two adult witnesses who receive nothing under the will, and book a notary for the same meeting.
+- Sign the will in front of your witnesses.
+- Each witness signs the will.
+- You and your witnesses sign the self-proving affidavit in front of the notary.
+- Store the original where your personal representative can find it.
+
+Your download comes with step-by-step [signing instructions](signing.html) for North Dakota.
+
+## Frequently asked questions
+
+**Does a will have to be notarized in North Dakota?** No. You can use two witnesses instead. But acknowledging the will before a notary is also a valid way to sign it.
+
+**How many witnesses does a North Dakota will need?** Two, unless you acknowledge the will before a notary instead.
+
+**Is a handwritten will valid in North Dakota?** Yes, if your signature and the main provisions are in your own handwriting.
+
+## Sources
+
+- [N.D.C.C. chapter 30.1-08](https://ndlegis.gov/cencode/t30-1c08.pdf): wills, sections 30.1-08-01 (who may make a will), 30.1-08-02 (signing, witnesses, notary and handwritten wills), 30.1-08-04 (self-proved wills), 30.1-08-05 (who may witness)
+- [N.D.C.C. chapter 30.1-23](https://ndlegis.gov/cencode/t30-1c23.pdf): small estates, section 30.1-23-01
 `;
