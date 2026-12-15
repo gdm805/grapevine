@@ -22,7 +22,11 @@
     executor: 'personal representative', successor: 'successor', gift: 'gift', recipient: 'recipient',
     beneficiary: 'beneficiary', share: 'share', cont_name: 'contingent beneficiary',
     child: 'child\u2019s name', trust_name: 'name of your trust', the_trust_name: 'the name of your trust', trust_date: 'date of your trust', other_trustmaker: 'other trustmaker',
-    co_pr: 'co-personal representative', applies_to: 'child', alternate: 'alternate guardian', prop_fid: 'property fiduciary', prop_alt: 'alternate'
+    co_pr: 'co-personal representative', applies_to: 'child', alternate: 'alternate guardian', prop_fid: 'property fiduciary', prop_alt: 'alternate',
+    /* the transfer on death deed (14 Dec 2026) */
+    owner1: 'owner’s full name', owner2: 'second owner’s full name', owner1_address: 'owner’s mailing address', owner2_address: 'second owner’s mailing address', owners_text: 'owner’s full name',
+    prop_county: 'county where the property is', legal_para: 'legal description of the property', ben_line: 'beneficiary’s full name and mailing address', alt_line: 'backup beneficiary’s full name and mailing address',
+    return_name: 'name', return_address: 'mailing address'
   };
   var MARK = { fill: '\u0001', close: '\u0002', blank: '\u0003', refOpen: '\u0004', refClose: '\u0005', drop: '\u0006', ans: '\u0007' };
   /* MARK.ans tags each line that is in the document because of an answer (an optional [[if]], or [[each]]), so the unpaid
@@ -157,7 +161,8 @@
     contacts: { name: 'name' },
     petrust: { name: 'name', county: 'county', state: 'state', ageOk: 'ageOk', freeOk: 'freeOk' },
     trustamend: { name: 'name1', name2: 'name2', county: 'county', state: 'state', ageOk: 'ageOk', freeOk: 'freeOk' },
-    codicil: { name: 'name', county: 'county', state: 'state', ageOk: 'ageOk', freeOk: 'freeOk' }
+    codicil: { name: 'name', county: 'county', state: 'state', ageOk: 'ageOk', freeOk: 'freeOk' },
+    todd: { name: 'name', ageOk: 'ageOk', freeOk: 'freeOk' }
   };
   function readProfile() {
     try { return JSON.parse(localStorage.getItem(PROFILE_KEY) || '{}') || {}; } catch (e) { return {}; }
@@ -808,6 +813,8 @@
   function withFront(blocks) {
     if (!blocks.length) return blocks;
     if ((kindKey === 'will' || kindKey === 'pourover') && answers.state === 'Louisiana') return blocks;
+    /* a recorded deed has no cover page: the county records every page, and Texas wants the confidentiality notice at the top of page 1 (Prop. Code 11.008) */
+    if (kindKey === 'todd') return blocks;
     var lines = [];
     for (var i = 0; i < blocks.length && blocks[i].k === 'center'; i++) lines.push(blocks[i].t);
     if (!lines.length) lines.push(exportInfo().footer);
@@ -990,11 +997,11 @@
   var root = document.getElementById('will-app');
   if (!root) return;
 
-  var kindKey = { pourover: 'pourover', dpoa: 'dpoa', dementia: 'dementia', hcd: 'hcd', hipaa: 'hipaa', trust: 'trust', trustjoint: 'trustjoint', cert: 'cert', affidavit: 'affidavit', assignment: 'assignment', finalwishes: 'finalwishes', contacts: 'contacts', schedulea: 'schedulea', petrust: 'petrust', trustamend: 'trustamend', codicil: 'codicil' }[root.getAttribute('data-kind')] || 'will';
+  var kindKey = { pourover: 'pourover', dpoa: 'dpoa', dementia: 'dementia', hcd: 'hcd', hipaa: 'hipaa', trust: 'trust', trustjoint: 'trustjoint', cert: 'cert', affidavit: 'affidavit', assignment: 'assignment', finalwishes: 'finalwishes', contacts: 'contacts', schedulea: 'schedulea', petrust: 'petrust', trustamend: 'trustamend', codicil: 'codicil', todd: 'todd' }[root.getAttribute('data-kind')] || 'will';
   var SPOUSE2 = false;
   try { SPOUSE2 = new URLSearchParams(location.search).get('spouse') === '2' && ['will', 'pourover', 'dpoa', 'hcd', 'dementia', 'hipaa', 'finalwishes'].indexOf(kindKey) > -1; } catch (e) { /* first-person copy */ }
   var docId = kindKey + (SPOUSE2 ? ':2' : '');
-  var GLOBALS = { will: ['WILL_STATES', 'WILL_TEMPLATE', 'WILL_SIGNING'], pourover: ['WILL_STATES', 'WILL_POUR_OVER_TEMPLATE', 'WILL_POUR_OVER_SIGNING'], dpoa: ['WILL_STATES', 'DPOA_TEMPLATE', 'DPOA_SIGNING'], dementia: ['WILL_STATES', 'DEMENTIA_TEMPLATE', 'DEMENTIA_SIGNING'], hcd: ['WILL_STATES', 'HCD_TEMPLATE', 'HCD_SIGNING'], hipaa: ['WILL_STATES', 'HIPAA_TEMPLATE', 'HIPAA_SIGNING'], trust: ['WILL_STATES', 'TRUST_TEMPLATE', 'TRUST_SIGNING'], trustjoint: ['WILL_STATES', 'TRUST_JOINT_TEMPLATE', 'TRUST_SIGNING'], cert: ['WILL_STATES', 'CERT_TEMPLATE', 'CERT_SIGNING'], affidavit: ['WILL_STATES', 'AFFIDAVIT_TEMPLATE', 'AFFIDAVIT_SIGNING'], assignment: ['WILL_STATES', 'ASSIGNMENT_TEMPLATE', 'ASSIGNMENT_SIGNING'], finalwishes: ['WILL_STATES', 'FINALWISHES_TEMPLATE', 'FINALWISHES_SIGNING'], contacts: ['WILL_STATES', 'CONTACTS_TEMPLATE', 'CONTACTS_SIGNING'], schedulea: ['WILL_STATES', 'SCHEDULEA_TEMPLATE', 'SCHEDULEA_SIGNING'], petrust: ['WILL_STATES', 'PETRUST_TEMPLATE', 'PETRUST_SIGNING'], trustamend: ['WILL_STATES', 'TRUSTAMEND_TEMPLATE', 'TRUSTAMEND_SIGNING'], codicil: ['WILL_STATES', 'CODICIL_TEMPLATE', 'CODICIL_SIGNING'] }[kindKey];
+  var GLOBALS = { will: ['WILL_STATES', 'WILL_TEMPLATE', 'WILL_SIGNING'], pourover: ['WILL_STATES', 'WILL_POUR_OVER_TEMPLATE', 'WILL_POUR_OVER_SIGNING'], dpoa: ['WILL_STATES', 'DPOA_TEMPLATE', 'DPOA_SIGNING'], dementia: ['WILL_STATES', 'DEMENTIA_TEMPLATE', 'DEMENTIA_SIGNING'], hcd: ['WILL_STATES', 'HCD_TEMPLATE', 'HCD_SIGNING'], hipaa: ['WILL_STATES', 'HIPAA_TEMPLATE', 'HIPAA_SIGNING'], trust: ['WILL_STATES', 'TRUST_TEMPLATE', 'TRUST_SIGNING'], trustjoint: ['WILL_STATES', 'TRUST_JOINT_TEMPLATE', 'TRUST_SIGNING'], cert: ['WILL_STATES', 'CERT_TEMPLATE', 'CERT_SIGNING'], affidavit: ['WILL_STATES', 'AFFIDAVIT_TEMPLATE', 'AFFIDAVIT_SIGNING'], assignment: ['WILL_STATES', 'ASSIGNMENT_TEMPLATE', 'ASSIGNMENT_SIGNING'], finalwishes: ['WILL_STATES', 'FINALWISHES_TEMPLATE', 'FINALWISHES_SIGNING'], contacts: ['WILL_STATES', 'CONTACTS_TEMPLATE', 'CONTACTS_SIGNING'], schedulea: ['WILL_STATES', 'SCHEDULEA_TEMPLATE', 'SCHEDULEA_SIGNING'], petrust: ['WILL_STATES', 'PETRUST_TEMPLATE', 'PETRUST_SIGNING'], trustamend: ['WILL_STATES', 'TRUSTAMEND_TEMPLATE', 'TRUSTAMEND_SIGNING'], codicil: ['WILL_STATES', 'CODICIL_TEMPLATE', 'CODICIL_SIGNING'], todd: ['WILL_STATES', 'TODD_TEMPLATE', 'TODD_SIGNING'] }[kindKey];
   var states = parseStates(window[GLOBALS[0]]);
   var tpl = parseTemplate(window[GLOBALS[1]]);
   var sign = parseTemplate(window[GLOBALS[2]]);
@@ -1211,6 +1218,7 @@
     if (KIND.key === 'cert') return capThe(clean(answers.trustName)).replace(/["\\]/g, '');
     if (KIND.key === 'affidavit') return affiantList(answers).join(' and ').replace(/["\\]/g, '');
     if (KIND.key === 'assignment' || KIND.key === 'schedulea') return capThe(clean(answers.trustName)).replace(/["\\]/g, '');
+    if (KIND.key === 'todd') return [clean(answers.name), answers.owners === 'TWO' ? clean(answers.name2) : ''].filter(Boolean).join(' and ').replace(/["\\]/g, '');
     return clean(answers.name).replace(/["\\]/g, '');
   }
 
@@ -5466,6 +5474,226 @@
     v.pet_gift = money(a.petGift); v.has_pet_gift = v.has_pets && a.petGiftYes === 'yes' && !!v.pet_gift;
   }
   Object.assign(EMPTY_WILL, PET_EMPTY); Object.assign(EMPTY_TRUST, PET_EMPTY); Object.assign(EMPTY_TRUST_JOINT, PET_EMPTY);
+  /* ---------- TRANSFER ON DEATH DEED (Texas) ---------- */
+  /* tod-deed.html, will/todd-template.js (14 Dec 2026, Greg). Texas only for now: the deed follows Texas Estates
+     Code chapter 114 and Texas recording rules. One deed covers one property, owned by one person or two. Sold
+     at $79 per deed (GV_PLANS.docTier: doc79), the same for one owner or a couple. To open another state, add it
+     to TODD_STATES and give the template that state's text. */
+  var TODD_STATES = { 'Texas': 1 };
+  var EMPTY_TODD = {
+    state: '', ageOk: false, freeOk: false,
+    owners: '', name: '', address: '', name2: '', sameAddress2: '', address2: '', married: '', spouseName: '', spouseFirst: '',
+    county: '', street: '', legal: '', priorRef: '',
+    bens: [{ name: '', rel: '', address: '', share: '' }], shareMode: '',
+    lapse: '', alts: [{ name: '', rel: '', address: '' }], hasAlts: '',
+    returnTo: '', returnName: '', returnAddress: '',
+    signingCounty: '', signCountyOther: false, signingDate: ''
+  };
+  var ROWS_TODD = { bens: { name: '', rel: '', address: '', share: '' }, alts: { name: '', rel: '', address: '' } };
+  var STEPS_TODD = [
+    { id: 'start', label: 'The property’s state' },
+    { id: 'owners', label: 'Owners' },
+    { id: 'property', label: 'The property' },
+    { id: 'bens', label: 'Beneficiaries' },
+    { id: 'backup', label: 'If a beneficiary dies first' },
+    { id: 'signing', label: 'Signing and recording' },
+    { id: 'review', label: 'Review and sign' }
+  ];
+  function toddBens(a) { return (a.bens || []).filter(function (b) { return clean(b.name); }); }
+  function toddAlts(a) { return (a.alts || []).filter(function (b) { return clean(b.name); }); }
+  function toddPct(x) { var n = parseFloat(String(x == null ? '' : x).replace(/[^0-9.]/g, '')); return isNaN(n) ? 0 : n; }
+  function toddPersonLine(b, share) {
+    var rel = clean(b.rel);
+    return clean(b.name) + (rel ? ' (' + rel + ')' : '') + ', whose mailing address is ' + clean(b.address) + (share ? ', ' + share + ' percent' : '');
+  }
+  function buildVarsTodd(a, states) {
+    var v = {}, st = states.map[a.state] || null;
+    v.state = st ? st.name : '';
+    v.signing_state = v.state ? trustSlug(v.state) : '';
+    v.two_owners = a.owners === 'TWO';
+    v.owner1 = clean(a.name);
+    v.owner2 = v.two_owners ? clean(a.name2) : '';
+    v.owner1_address = clean(a.address);
+    v.owner2_address = v.two_owners ? (a.sameAddress2 === 'no' ? clean(a.address2) : v.owner1_address) : '';
+    v.married = v.two_owners && a.married === 'yes';
+    v.spouse_first = v.married && a.spouseFirst === 'yes';
+    v.owners_text = [v.owner1, v.owner2].filter(Boolean).join(' and ');
+    v.prop_county = clean(a.county).replace(/\s+county$/i, '');
+    v.street = clean(a.street); v.has_street = !!v.street;
+    v.legal_paras = String(a.legal || '').split(/\n\s*\n/).map(function (p) { return { legal_para: clean(p) }; }).filter(function (p) { return p.legal_para; });
+    v.prior_ref = clean(a.priorRef); v.has_prior_ref = !!v.prior_ref;
+    var bens = toddBens(a);
+    v.shares_equal = a.shareMode !== 'PCT' || bens.length < 2;
+    v.bens = bens.map(function (b) { return { ben_line: toddPersonLine(b, v.shares_equal ? '' : fmtShare(toddPct(b.share))) + '.' }; });
+    v.single_ben = bens.length < 2; v.many_bens = bens.length > 1;
+    v.lapse = a.lapse || 'NONE';
+    if (v.lapse === 'OTHERS' && v.single_ben) v.lapse = 'NONE';
+    var alts = a.hasAlts === 'yes' ? toddAlts(a) : [];
+    v.alts = alts.map(function (b) { return { alt_line: toddPersonLine(b, '') + '.' }; });
+    v.has_alts = alts.length > 0; v.single_alt = alts.length === 1;
+    v.signing_date = a.signingDate ? longDate(a.signingDate) : '';
+    v.notary_date = v.signing_date || '____________________';
+    var sc = clean(a.signingCounty).replace(/\s+county$/i, '');
+    v.notary_county = sc || '____________________________';
+    var me = a.returnTo !== 'OTHER';
+    v.return_name = me ? v.owners_text : clean(a.returnName);
+    v.return_address = me ? v.owner1_address : clean(a.returnAddress);
+    v.name = v.owner1;
+    return v;
+  }
+  var RENDER_TODD = {
+    start: function () {
+      var opts = '<option value="">Choose the state</option>' + states.list.map(function (s) {
+        var ok = !!TODD_STATES[s.name] && (s.supported || s.closed);
+        return '<option value="' + esc(s.name) + '"' + (answers.state === s.name ? ' selected' : '') + (ok ? '' : ' disabled') + '>' + esc(s.name) + (ok ? '' : ' (not available yet)') + '</option>';
+      }).join('');
+      return stepHead('Where is the property?', 'A transfer on death deed names who receives a piece of real estate when you die, without probate. It follows the law of the state where the property is. We offer it for Texas property for now.') +
+        field('State where the property is', '<select class="input" data-k="state" autocomplete="off" data-rerender>' + opts + '</select>') +
+        '<div class="checks">' +
+        (ABOUT_OK ? '' : '<label class="check"><input type="checkbox" data-k="ageOk"' + (answers.ageOk ? ' checked' : '') + '><span>I am 18 or older.</span></label>' +
+        '<label class="check"><input type="checkbox" data-k="freeOk"' + (answers.freeOk ? ' checked' : '') + '><span>I am signing this deed of my own free will.</span></label>') +
+        '</div>' +
+        '<p class="hint">You must sign it yourself. In Texas, an agent under a power of attorney can’t sign a transfer on death deed for you.</p>';
+    },
+    owners: function () {
+      var a = answers;
+      var h = stepHead('Who owns the property?', 'List everyone whose name is on the current deed and who is signing this one. Use your names exactly as they appear on your current deed.') +
+        field('How many owners are signing?', pills('owners', [['ONE', 'Just me'], ['TWO', 'Two of us']], true));
+      if (!a.owners) return h;
+      h += field(a.owners === 'TWO' ? 'First owner’s full legal name' : 'Your full legal name', text('name', 'Full legal name')) +
+        field(a.owners === 'TWO' ? 'First owner’s mailing address' : 'Your mailing address', text('address', 'Street, city, state and ZIP'));
+      if (a.owners === 'TWO') {
+        h += field('Second owner’s full legal name', text('name2', 'Full legal name')) +
+          field('Does the second owner have the same mailing address?', pills('sameAddress2', [['yes', 'Yes'], ['no', 'No']], true)) +
+          (a.sameAddress2 === 'no' ? field('Second owner’s mailing address', text('address2', 'Street, city, state and ZIP')) : '') +
+          field('Are the two of you married to each other?', pills('married', [['yes', 'Yes'], ['no', 'No']], true));
+        if (a.married === 'yes') h += field('When the first of you dies, should that person’s share go to the other first?', pills('spouseFirst', [['yes', 'Yes, to the surviving spouse first'], ['no', 'No, straight to our beneficiaries']], true),
+          'If you answer yes, the surviving spouse receives the first spouse’s share, and your beneficiaries receive the whole property when the surviving spouse dies.');
+      } else {
+        h += field('Are you married?', pills('married', [['yes', 'Yes'], ['no', 'No']], true));
+        if (a.married === 'yes') h += '<p class="hint"><strong>Married?</strong> In Texas, a home or other property bought during a marriage is usually community property, owned half by each spouse. A deed signed by one spouse covers only that spouse’s share. If your spouse is on the current deed, or the property is your home, choose “Two of us” so both of you sign. If you’re not sure, ask a Texas attorney before you sign.</p>';
+      }
+      return h;
+    },
+    property: function () {
+      return stepHead('The property', 'Copy the legal description exactly from your current deed. Don’t use the description from a tax bill or appraisal district record; it is often incomplete.') +
+        field('County where the property is', countySelect('county')) +
+        field('Street address <em>(optional)</em>', text('street', 'For example, 123 Main Street, Austin, Texas 78701'), 'For reference only. The legal description is what transfers the property.') +
+        field('Legal description', '<textarea class="input" data-k="legal" rows="6" placeholder="For example: Lot 7, Block 3, Oak Hill Addition, an addition to the City of Austin, Travis County, Texas, according to the map or plat recorded in Volume 12, Page 34, Plat Records of Travis County, Texas.">' + val(answers.legal) + '</textarea>',
+          'Type it word for word, including any “save and except” wording. Leave a blank line between paragraphs if it has more than one.') +
+        field('Recording information for your current deed <em>(optional)</em>', text('priorRef', 'For example, Document No. 2015012345'), 'Printed on your current deed by the clerk: a document or instrument number, or a volume and page.');
+    },
+    bens: function () {
+      var a = answers, many = a.bens.length > 1;
+      var rows = '<div class="rowset">' + a.bens.map(function (b, i) {
+        return '<div class="rowitem stack">' +
+          '<input class="input" data-list="bens" data-i="' + i + '" data-f="name" value="' + val(b.name) + '" placeholder="Full legal name" aria-label="Beneficiary ' + (i + 1) + ' name">' +
+          '<input class="input" data-list="bens" data-i="' + i + '" data-f="rel" value="' + val(b.rel) + '" placeholder="Relationship to you, optional (for example, daughter)" aria-label="Beneficiary ' + (i + 1) + ' relationship">' +
+          '<input class="input" data-list="bens" data-i="' + i + '" data-f="address" value="' + val(b.address) + '" placeholder="Mailing address: street, city, state and ZIP" aria-label="Beneficiary ' + (i + 1) + ' mailing address">' +
+          (many && a.shareMode === 'PCT' ? '<input class="input" inputmode="decimal" data-list="bens" data-i="' + i + '" data-f="share" value="' + val(b.share) + '" placeholder="Share, in percent (for example, 50)" aria-label="Beneficiary ' + (i + 1) + ' share percent">' : '') +
+          rm('bens', i, 'beneficiary ' + (i + 1), many) + '</div>';
+      }).join('') + '</div>';
+      return stepHead('Who receives the property?', 'These are your primary beneficiaries. Texas requires a mailing address for each one on the recorded deed.') +
+        field('Primary beneficiaries', rows + addBtn('bens', '+ Add another beneficiary')) +
+        (many ? field('How should they share it?', pills('shareMode', [['EQUAL', 'Equal shares'], ['PCT', 'Different percentages']], true)) : '') +
+        '<p class="hint">A beneficiary can be a person, a charity, or the trustee of a trust. To leave the property to your living trust, name the trustee, for example “Maria Alvarez, Trustee of the Alvarez Family Trust dated May 1, 2024.”</p>';
+    },
+    backup: function () {
+      var a = answers, many = toddBens(a).length > 1;
+      var opts = [['DESC', 'To that beneficiary’s children and other descendants']];
+      if (many) opts.push(['OTHERS', 'To my other primary beneficiaries']);
+      opts.push(['NONE', 'Nothing more. Use only my backup beneficiaries, if I name any']);
+      var h = stepHead('If a beneficiary dies before you', 'A beneficiary must outlive you by 120 hours to receive the property. Choose what happens to a share when a beneficiary doesn’t.') +
+        field('If a primary beneficiary dies before you, their share goes…', pills('lapse', opts, true)) +
+        field('Do you want to name backup beneficiaries, in case none of your primary beneficiaries' + (a.lapse === 'DESC' ? ' or their descendants' : '') + ' outlive you?', pills('hasAlts', [['yes', 'Yes'], ['no', 'No']], true));
+      if (a.hasAlts === 'yes') {
+        h += field('Backup beneficiaries', '<div class="rowset">' + a.alts.map(function (b, i) {
+          return '<div class="rowitem stack">' +
+            '<input class="input" data-list="alts" data-i="' + i + '" data-f="name" value="' + val(b.name) + '" placeholder="Full legal name" aria-label="Backup ' + (i + 1) + ' name">' +
+            '<input class="input" data-list="alts" data-i="' + i + '" data-f="rel" value="' + val(b.rel) + '" placeholder="Relationship to you, optional" aria-label="Backup ' + (i + 1) + ' relationship">' +
+            '<input class="input" data-list="alts" data-i="' + i + '" data-f="address" value="' + val(b.address) + '" placeholder="Mailing address: street, city, state and ZIP" aria-label="Backup ' + (i + 1) + ' mailing address">' +
+            rm('alts', i, 'backup ' + (i + 1), a.alts.length > 1) + '</div>';
+        }).join('') + '</div>' + addBtn('alts', '+ Add another backup'), 'Two or more backups share equally.');
+      }
+      return h + '<p class="hint">If no one named in the deed can receive the property, it passes under your will, or under Texas law if you have no will.</p>';
+    },
+    signing: function () {
+      var a = answers;
+      return stepHead('Signing and recording', 'You sign in front of a notary, then record the deed with the county clerk where the property is. The clerk mails the original back after recording.') +
+        field('Where should the clerk mail the recorded deed?', pills('returnTo', [['ME', a.owners === 'TWO' ? 'To us, at the first owner’s address' : 'To me, at my mailing address'], ['OTHER', 'To someone else']], true)) +
+        (a.returnTo === 'OTHER' ? field('Name', text('returnName', 'Full name')) + field('Mailing address', text('returnAddress', 'Street, city, state and ZIP')) : '') +
+        field('County where you’ll sign', countySelect('signingCounty'), 'Usually the county where you live. This goes on the notary’s certificate.') +
+        signDateField();
+    },
+    review: function () {
+      var v = buildVarsTodd(answers, states);
+      var instr = toHtml(renderNodes(sign.nodes, v), 'signing').replace(/<span class="(?:fill|blank)">/g, '<span>');
+      function row(label, value, goto) {
+        return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
+      }
+      return stepHead('Your transfer on death deed is ready to review', 'Read every word, check the legal description against your current deed, then follow your signing and recording steps.') +
+        '<div class="sum">' +
+        row('Owner' + (v.two_owners ? 's' : ''), esc(v.owners_text), 'owners') +
+        row('Property', esc((v.has_street ? v.street + ', ' : '') + (v.prop_county ? v.prop_county + ' County, ' : '') + v.state), 'property') +
+        row('Primary beneficiar' + (v.many_bens ? 'ies' : 'y'), esc(toddBens(answers).map(function (b) { return clean(b.name); }).join(', ')), 'bens') +
+        row('Backup beneficiar' + (v.single_alt ? 'y' : 'ies'), v.has_alts ? esc(toddAlts(answers).map(function (b) { return clean(b.name); }).join(', ')) : 'None', 'backup') + '</div>' +
+        '<div class="actions">' +
+        '<button type="button" class="btn btn-primary" data-pdf>Download PDF</button>' +
+        '<button type="button" class="btn btn-secondary see-doc" data-pane="p">View your document</button></div>' +
+        '<p class="hint export-status" id="export-status" role="status"></p>' +
+        (draft ? '<p class="draft-inline">This is a preview. Your final copy, without the preview mark, downloads after checkout.</p>' : '') +
+        '<div class="instr">' + instr + '</div>' +
+        '<p class="reset"><button type="button" class="link" data-reset>Start over</button></p>';
+    }
+  };
+  function validateTodd(id) {
+    var a = answers, e = [], st = states.map[a.state];
+    var addrOk = function (x) { return clean(x).length >= 10 && /\d/.test(x); };
+    if (id === 'start') {
+      if (!st) e.push('Choose the state where the property is.');
+      else if (!TODD_STATES[a.state]) e.push('We can’t offer a transfer on death deed for property in ' + a.state + ' yet.');
+      else if (window.GVClosedState && window.GVClosedState(a.state)) e.push(window.GVClosedState(a.state));
+      if (!a.ageOk) e.push('Confirm that you are 18 or older.');
+      if (!a.freeOk) e.push('Confirm that you are signing this deed of your own free will.');
+    } else if (id === 'owners') {
+      if (!a.owners) e.push('Answer how many owners are signing.');
+      if (clean(a.name).length < 2) e.push(a.owners === 'TWO' ? 'Enter the first owner’s full legal name.' : 'Enter your full legal name.');
+      if (!addrOk(a.address)) e.push('Enter a full mailing address: street, city, state and ZIP.');
+      if (a.owners === 'TWO') {
+        if (clean(a.name2).length < 2) e.push('Enter the second owner’s full legal name.');
+        if (!a.sameAddress2) e.push('Answer whether the second owner has the same mailing address.');
+        if (a.sameAddress2 === 'no' && !addrOk(a.address2)) e.push('Enter the second owner’s full mailing address.');
+        if (!a.married) e.push('Answer whether the two of you are married to each other.');
+        if (a.married === 'yes' && !a.spouseFirst) e.push('Answer whether the first spouse’s share should go to the other spouse first.');
+      } else if (a.owners === 'ONE' && !a.married) e.push('Answer whether you are married.');
+    } else if (id === 'property') {
+      if (!clean(a.county)) e.push('Choose the county where the property is.');
+      if (clean(a.legal).length < 20) e.push('Enter the full legal description from your current deed.');
+    } else if (id === 'bens') {
+      var bens = toddBens(a);
+      if (!bens.length) e.push('Name at least one beneficiary.');
+      bens.forEach(function (b, i) { if (!addrOk(b.address)) e.push('Enter a full mailing address for ' + clean(b.name) + '.'); });
+      if (bens.length > 1 && !a.shareMode) e.push('Answer how your beneficiaries should share the property.');
+      if (bens.length > 1 && a.shareMode === 'PCT') {
+        var sum = bens.reduce(function (t, b) { return t + toddPct(b.share); }, 0);
+        if (bens.some(function (b) { return !(toddPct(b.share) > 0); })) e.push('Enter a percentage for each beneficiary.');
+        else if (Math.abs(sum - 100) > 0.01) e.push('The percentages add up to ' + fmtShare(sum) + '%. They must add up to 100%.');
+      }
+    } else if (id === 'backup') {
+      if (!a.lapse || (a.lapse === 'OTHERS' && toddBens(a).length < 2)) e.push('Choose what happens if a beneficiary dies before you.');
+      if (!a.hasAlts) e.push('Answer whether you want to name backup beneficiaries.');
+      if (a.hasAlts === 'yes') {
+        var alts = toddAlts(a);
+        if (!alts.length) e.push('Name at least one backup beneficiary, or answer No.');
+        alts.forEach(function (b) { if (!addrOk(b.address)) e.push('Enter a full mailing address for ' + clean(b.name) + '.'); });
+      }
+    } else if (id === 'signing') {
+      if (!a.returnTo) e.push('Choose where the clerk should mail the recorded deed.');
+      if (a.returnTo === 'OTHER' && (!clean(a.returnName) || !addrOk(a.returnAddress))) e.push('Enter the name and full mailing address for the recorded deed.');
+      if (!clean(a.signingCounty)) e.push('Choose the county where you’ll sign.');
+    }
+    return e;
+  }
   var KINDS = {
     will: { key: 'will', ls: 'grapevine.will.v2', file: 'Last-Will-and-Testament', footer: function (n) { return laPageSign() + 'Last Will and Testament of ' + n; },
       empty: EMPTY_WILL, rows: ROWS_WILL, steps: STEPS_WILL, render: RENDER_WILL, validate: validateWill, buildVars: buildVarsWill },
@@ -5500,7 +5728,9 @@
     trustamend: { key: 'trustamend', ls: 'grapevine.trustamend.v1', file: 'Trust-Amendment', footer: function () { var v = buildVarsTrustAmend(answers, states); return v.ordinal + ' Amendment to ' + (v.trust_name || 'Trust'); },
       empty: EMPTY_TRUSTAMEND, rows: ROWS_TRUSTAMEND, steps: STEPS_TRUSTAMEND, render: RENDER_TRUSTAMEND, validate: validateTrustAmend, buildVars: buildVarsTrustAmend },
     codicil: { key: 'codicil', ls: 'grapevine.codicil.v1', file: 'Codicil', footer: function (n) { var v = buildVarsCodicil(answers, states); return v.ordinal + ' Codicil to the Last Will and Testament of ' + (v.name || n || ''); },
-      empty: EMPTY_CODICIL, rows: ROWS_CODICIL, steps: STEPS_CODICIL, render: RENDER_CODICIL, validate: validateCodicil, buildVars: buildVarsCodicil }
+      empty: EMPTY_CODICIL, rows: ROWS_CODICIL, steps: STEPS_CODICIL, render: RENDER_CODICIL, validate: validateCodicil, buildVars: buildVarsCodicil },
+    todd: { key: 'todd', ls: 'grapevine.todd.v1', file: 'Transfer-on-Death-Deed', footer: function (n) { return 'Transfer on Death Deed of ' + n; },
+      empty: EMPTY_TODD, rows: ROWS_TODD, steps: STEPS_TODD, render: RENDER_TODD, validate: validateTodd, buildVars: buildVarsTodd }
   };
   KIND = KINDS[kindKey];
   buildVars = KIND.buildVars; LS_KEY = KIND.ls + (SPOUSE2 ? '.s2' : '');
@@ -5670,7 +5900,7 @@
     /* the county list depends on the state, so a screen that asks the county shows the state right above it,
        even when the state was answered on an earlier screen or carried over (8 Dec 2026, Greg) */
     var cSel = stepEl.querySelector('select[data-k="county"]');
-    if (cSel && !stepEl.querySelector('select[data-k="state"]')) {
+    if (cSel && kindKey !== 'todd' && !stepEl.querySelector('select[data-k="state"]')) {
       var cF = cSel.closest('.f');
       if (cF) cF.insertAdjacentHTML('beforebegin', field('State where you live', '<select class="input" data-k="state" autocomplete="off" data-rerender><option value="">Choose your state</option>' +
         states.list.map(function (s) {

@@ -8190,6 +8190,8 @@ Texas probate is simpler than in many states, but it still means court filings, 
 
 Texas allows a transfer on death deed. You sign it, have it acknowledged before a notary, and record it with the county clerk before you die. You keep full control and can sell or revoke it any time ([Estates Code chapter 114](https://statutes.capitol.texas.gov/docviewer/?docName=ES.ES.114.htm)).
 
+You can [write your Texas transfer on death deed](tod-deed.html) with Tovakin. You answer a few questions, then sign it before a notary and record it with the county clerk.
+
 **Community property survivorship agreements.** Married couples can agree in writing that community property passes to the survivor without probate ([Estates Code chapter 112](https://statutes.capitol.texas.gov/docviewer/?docName=ES.ES.112.htm)).
 
 ## Beneficiary designations
