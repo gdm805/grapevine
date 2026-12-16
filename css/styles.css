@@ -71,13 +71,14 @@ a { color: var(--grape); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: var(--header-h); }
 .brand { display: block; flex: none; }
 /* the header logo (images/tovakin-logo.svg since 13 Oct 2026; was images/grapevine-logo-header.svg at 72px) */
-.brand img { height: 81px; width: auto; }
+/* the header logo is drawn inline in each page (16 Dec 2026) instead of loaded as an image file: the browser paints it like text, so it stays as sharp as the words around it. To change it, edit images/tovakin-logo.svg and re-run the inline step */
+.brand .brand-logo { display: block; height: 82px; width: auto; aspect-ratio: 294 / 88; }
 .primary { display: flex; gap: clamp(16px, 2.6vw, 34px); margin-left: auto; }
 .primary a { color: var(--ink-soft); text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 0; border-bottom: 2px solid transparent; white-space: nowrap; }
 /* six menu items since the Signing page (30 Nov 2026): slightly tighter spacing and a slightly smaller logo (81px to 68px) so all six fit on one line */
 /* bigger, clearer logo and menu (16 Dec 2026): the header row gets a wider container (1360px) so the logo can go back up (68px to 84px) and the menu text to 16.5px with all six items still on one line */
 .site-header .container { max-width: 1360px; }
-@media (min-width: 1280px) { .primary { gap: 22px; } .primary a { font-size: 16.5px; } .bar { gap: 24px; } .brand img { height: 84px; } }
+@media (min-width: 1280px) { .primary { gap: 22px; } .primary a { font-size: 16.5px; } .bar { gap: 24px; } .brand .brand-logo { height: 84px; } }
 .primary a:hover { color: var(--ink); border-bottom-color: var(--leaf); }
 
 /* the menu button (phones and tablets only; see js/nav.js) */
@@ -246,7 +247,7 @@ a { color: var(--grape); }
 }
 @media (max-width: 720px) {
   :root { --header-h: 76px; }
-  .brand img { height: 66px; }
+  .brand .brand-logo { height: 66px; }
   .doc-list a { grid-template-columns: 48px minmax(0, 1fr) 20px; padding: 22px 4px; }
   .doc-ico { width: 48px; height: 48px; }
   .doc-tags { display: none; }
@@ -406,7 +407,7 @@ a { color: var(--grape); }
 .plan.picked { outline: 3px solid var(--leaf); outline-offset: 4px; }
 /* small phones: logo, "Get started" and the menu button must fit in one row */
 @media (max-width: 480px) {
-  .brand img { height: 44px; }
+  .brand .brand-logo { height: 44px; }
   .bar { gap: 8px; }
   .bar .btn-sm { padding: 0 14px; font-size: 14px; min-height: 40px; }
   .menu-btn { width: 42px; height: 42px; }
@@ -474,7 +475,7 @@ a { color: var(--grape); }
 .gv-help-btn--bar .gv-help-txt { display: none; }
 .gv-help-btn--bar .gv-help-q { display: inline; }
 @media (max-width: 960px) { .gv-help-btn--bar { padding: 0 14px; } }
-@media (max-width: 400px) { .brand img { height: 34px; width: auto; } .bar .btn-sm, .gv-help-btn--bar { padding: 0 11px; } }
+@media (max-width: 400px) { .brand .brand-logo { height: 34px; width: auto; } .bar .btn-sm, .gv-help-btn--bar { padding: 0 11px; } }
 .gv-help-panel { position: relative; width: min(320px, calc(100vw - 32px)); background: var(--white, #fff); color: var(--ink); border: 2px solid var(--grape); border-radius: 16px; padding: 16px 16px 12px; box-shadow: 0 10px 30px rgba(40, 20, 70, 0.2); }
 .gv-help-panel[hidden] { display: none; }
 .gv-help-h { font: 600 17px/1.3 var(--sans); margin: 0 24px 10px 0; }
