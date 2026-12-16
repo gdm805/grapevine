@@ -30,12 +30,19 @@ var PAYMENT_LINKS = {
   'https://buy.stripe.com/28EdR9d9VdoXfCOaoT2oE0c': { plan: 'trustpaper', household: 'couple' },
   'https://buy.stripe.com/4gMcN5fi384D0HU7cH2oE0e': { plan: 'trustonly', household: 'single' },
   'https://buy.stripe.com/cNi8wP1rdgB962eeF92oE0f': { plan: 'trustonly', household: 'couple' }
-  /* the Trust Package couple link at $479, 16 Dec 2026 (the old $429 couple link above stays so earlier payments still unlock) */
-  , 'https://buy.stripe.com/6oU8wP0n9bgP1LY1Sn2oE0o': { plan: 'trustonly', household: 'couple' }
   /* the lower-priced single documents (9 Oct 2026). tier says which documents a link may unlock (see DOC_TIER) */
   , 'https://buy.stripe.com/00w6oHc5RgB9eyKcx12oE08': { plan: 'doc', household: 'single', tier: 19 }
   , 'https://buy.stripe.com/8x214nedZ5WvfCO8gL2oE09': { plan: 'doc', household: 'single', tier: 29 }
-
+  /* the Companion Animal Trust (pet trust), $79 (20 Nov 2026); also the Transfer on Death Deed at $79 */
+  , 'https://buy.stripe.com/aFa6oH5Htet1bmy7cH2oE0g': { plan: 'doc', household: 'single', tier: 79 }
+  /* the Will Package at $199 / $329 (21 Nov 2026) */
+  , 'https://buy.stripe.com/7sYcN5edZ70zfCOcx12oE0h': { plan: 'essentials', household: 'single' }
+  , 'https://buy.stripe.com/eVqdR95HtdoXfCO54z2oE0i': { plan: 'essentials', household: 'couple' }
+  /* the Living Trust on its own at $249 / $299 (21 Nov 2026) */
+  , 'https://buy.stripe.com/aFafZh2vhacLgGSdB52oE0j': { plan: 'trustdoc', household: 'single' }
+  , 'https://buy.stripe.com/4gM9AT7PBfx51LYcx12oE0k': { plan: 'trustdoc', household: 'couple' }
+  /* the Trust Package couple link at $479 (16 Dec 2026); the old $429 couple link above stays so earlier payments still unlock */
+  , 'https://buy.stripe.com/6oU8wP0n9bgP1LY1Sn2oE0o': { plan: 'trustonly', household: 'couple' }
   /* LIVE links go here when you go live, one per line, same pattern, for example:
   , 'https://buy.stripe.com/abc123': { plan: 'will', household: 'single' } */
 };
@@ -51,10 +58,10 @@ var ALLOWED_SITES = ['https://www.tovakin.com', 'https://tovakin.com', 'https://
 var REQUIRE_TERMS = true;
 
 /* the documents that can be bought one at a time (must match "singles" in js/plans.js) */
-var SINGLE_DOCS = ['dpoa', 'hcd', 'dementia', 'hipaa', 'finalwishes', 'contacts', 'schedulea', 'cert', 'affidavit', 'assignment'];
+var SINGLE_DOCS = ['dpoa', 'hcd', 'dementia', 'hipaa', 'finalwishes', 'contacts', 'schedulea', 'cert', 'affidavit', 'assignment', 'petrust', 'trustamend', 'codicil', 'todd'];
 /* the price of each single document that isn't $49 (must match docTier in js/plans.js). A Payment Link unlocks only the
    documents at its own price ("tier", 49 when not stated), so paying $19 can't unlock a $49 document. */
-var DOC_TIER = { contacts: 19, schedulea: 19, dementia: 29 };
+var DOC_TIER = { contacts: 19, schedulea: 19, dementia: 29, petrust: 79, todd: 79 };
 
 /* ---------- nothing below here needs editing ---------- */
 
