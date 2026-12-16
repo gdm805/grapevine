@@ -15,7 +15,7 @@
   btn.addEventListener('click', function () { set(!header.classList.contains('open')); });
   header.addEventListener('click', function (e) { if (e.target.closest('.primary a')) set(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && header.classList.contains('open')) { set(false); btn.focus(); } });
-  window.addEventListener('resize', function () { if (window.innerWidth > 1279) set(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 899) set(false); });
 })();
 
 /* AD LINKS (15 Oct 2026): a visitor who arrives from one of our tagged ad links (?utm_source=meta&utm_campaign=kids-will)

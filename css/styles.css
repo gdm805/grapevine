@@ -235,6 +235,15 @@ a { color: var(--grape); }
   .site-header.open .primary a:last-child { border-bottom: 0; }
   .site-header.open .primary a[aria-current="page"] { color: var(--grape); border-bottom-color: var(--line); }
 }
+/* the menu shows as a second row under the logo on mid-size windows (900-1279px) instead of hiding behind the menu button (16 Dec 2026) */
+@media (min-width: 900px) and (max-width: 1279px) {
+  :root { --header-h: 148px; }
+  .bar { flex-wrap: wrap; height: auto; padding-top: 8px; row-gap: 2px; }
+  .menu-btn { display: none; }
+  .primary, .site-header.open .primary { display: flex; flex-direction: row; order: 10; flex-basis: 100%; justify-content: center; gap: 30px; margin: 0; padding: 0 0 6px; position: static; background: none; border: 0; box-shadow: none; }
+  .primary a, .site-header.open .primary a { font-size: 16.5px; padding: 8px 0; border-bottom: 2px solid transparent; }
+  .primary a[aria-current="page"], .site-header.open .primary a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--leaf); }
+}
 @media (max-width: 720px) {
   :root { --header-h: 76px; }
   .brand img { height: 66px; }
