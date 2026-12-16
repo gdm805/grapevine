@@ -30,7 +30,7 @@ var PAYMENT_LINKS = {
   'https://buy.stripe.com/28EdR9d9VdoXfCOaoT2oE0c': { plan: 'trustpaper', household: 'couple' },
   'https://buy.stripe.com/4gMcN5fi384D0HU7cH2oE0e': { plan: 'trustonly', household: 'single' },
   'https://buy.stripe.com/cNi8wP1rdgB962eeF92oE0f': { plan: 'trustonly', household: 'couple' }
-  /* the Trust Package couple link at $479, 16 Dec 2026 (the $349 / $429 links above stay so earlier payments still unlock) */
+  /* the Trust Package couple link at $479, 16 Dec 2026 (the old $429 couple link above stays so earlier payments still unlock) */
   , 'https://buy.stripe.com/6oU8wP0n9bgP1LY1Sn2oE0o': { plan: 'trustonly', household: 'couple' }
   /* the lower-priced single documents (9 Oct 2026). tier says which documents a link may unlock (see DOC_TIER) */
   , 'https://buy.stripe.com/00w6oHc5RgB9eyKcx12oE08': { plan: 'doc', household: 'single', tier: 19 }
