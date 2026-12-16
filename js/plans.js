@@ -162,7 +162,8 @@ window.GV_PLANS = {
     health: { single: 129, couple: 199 },
     trustpaper: { single: 129, couple: 129 },
     /* just a living trust, new or a restatement (21 Oct 2026, Greg): one person's trust, or a couple's joint trust */
-    trustonly: { single: 349, couple: 429 },
+    /* raised 16 Dec 2026 (Greg) from $349 / $429, still under LegalZoom ($399 / $499) and Trust & Will ($499 / $599) */
+    trustonly: { single: 389, couple: 479 },
     /* the living trust on its own (21 Nov 2026, Greg): one person's trust, or a couple's joint trust */
     trustdoc: { single: 249, couple: 299 }
   },

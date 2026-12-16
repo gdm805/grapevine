@@ -49,7 +49,7 @@
     doc79: { single: 'https://buy.stripe.com/aFa6oH5Htet1bmy7cH2oE0g', couple: 'https://buy.stripe.com/aFa6oH5Htet1bmy7cH2oE0g' },
     health: { single: 'https://buy.stripe.com/dRm8wP0n94Sr62e9kP2oE0a', couple: 'https://buy.stripe.com/3cIfZhgm72Kj9eqcx12oE0b' },
     trustpaper: { single: 'https://buy.stripe.com/fZu00j2vhckT76iaoT2oE0d', couple: 'https://buy.stripe.com/28EdR9d9VdoXfCOaoT2oE0c' },
-    /* Living Trust on its own ($349 one person / $429 a couple's joint trust) */
+    /* the Trust Package ($349 one person / $429 a couple's joint trust). 16 Dec 2026: raised to $389 / $479; replace these two links with the new $389 / $479 Stripe links (keep the old ones in cloudflare/payment-check.js) */
     trustonly: { single: 'https://buy.stripe.com/4gMcN5fi384D0HU7cH2oE0e', couple: 'https://buy.stripe.com/cNi8wP1rdgB962eeF92oE0f' },
     /* the living trust on its own ($249 one person / $299 a couple's joint trust), 21 Nov 2026 */
     trustdoc: { single: 'https://buy.stripe.com/aFafZh2vhacLgGSdB52oE0j', couple: 'https://buy.stripe.com/4gM9AT7PBfx51LYcx12oE0k' }
