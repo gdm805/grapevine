@@ -155,5 +155,20 @@ window.GVFlow = (function () {
     }
   });
 
+  /* START FROM A LINK (17 Dec 2026, Greg): will.html?plan=essentials or trust.html?plan=trustonly starts that
+     package, the same as its Start button on the pricing page -- so the home page and the ads can send people
+     straight into the questions. Only on the will and trust pages (checkout.html uses ?plan= for something else),
+     and a package of the same kind already under way in this browser is kept. */
+  (function () {
+    try {
+      if (!/(^|\/)(will|trust|trust-joint)\.html$/.test(location.pathname)) return;
+      var p = new URLSearchParams(location.search).get('plan');
+      if (!p || !FLOWS[p] || p === 'doc') return;
+      var f = read();
+      if (f && f.plan === p) return;
+      start(p);
+    } catch (e) { /* ignore */ }
+  })();
+
   return { start: start, rebuild: rebuild, needsAbout: needsAbout, current: current, useTrust: useTrust, markDone: markDone, clear: clear, baseOf: baseOf, baseLabel: function (id) { return LABELS[baseOf(id)] || baseOf(id); }, pageFor: pageFor, labelFor: labelFor, plans: FLOWS };
 })();

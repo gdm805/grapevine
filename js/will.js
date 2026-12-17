@@ -5897,6 +5897,8 @@
     }
     stepEl.innerHTML = backToSum + note + err + (SPOUSE2 && (stepId === 'start' || (startSkip && stepId === startSkip.landing)) ? mirrorBox() : '') + unsupported + KIND.render[stepId]() + nav +
       (stepId === 'review' ? '' : '<p class="tpl-link">Curious what the finished document looks like? <a href="' + esc(blankHref()) + '" target="_blank" rel="noopener">See the blank template</a></p>');
+    /* tell js/save-later.js which screen is showing (the screen's id and this document's kind only, never answers) */
+    try { window.GV_STEP = { kind: kindKey, step: stepId, blank: BLANK }; document.dispatchEvent(new CustomEvent('gv:step', { detail: window.GV_STEP })); } catch (e) { /* old browser */ }
     /* the county list depends on the state, so a screen that asks the county shows the state right above it,
        even when the state was answered on an earlier screen or carried over (8 Dec 2026, Greg) */
     var cSel = stepEl.querySelector('select[data-k="county"]');

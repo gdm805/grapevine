@@ -90,6 +90,8 @@
      receipt number is the event ID, and it is remembered in this browser so reloading this page doesn't count the
      same order twice. If the Pixel didn't load (blocked), nothing happens. */
   function trackPurchase(value) {
+    /* Google Ads purchase conversion (js/track.js): sent only once a Google Ads ID is filled in there */
+    try { if (window.GVAds && session) window.GVAds.purchase(value, session); } catch (x) { /* never break this page */ }
     try {
       if (typeof window.fbq !== 'function' || !session) return;
       var KEY = 'grapevine.fbpurchase.v1', sent = [];

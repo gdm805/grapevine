@@ -384,3 +384,12 @@ textarea.input { min-height: 92px; padding: 12px 14px; line-height: 1.5; font-fa
   .will-work:has(.will-layout[data-step="blank"]) .pane-tabs, .will-work:has(.will-layout[data-step="review"]) .pane-tabs { display: none !important; }
   .will-layout[data-step="blank"] .preview, .will-layout[data-step="review"] .preview { margin-top: 8px; }
 }
+/* "Not finishing today?" box under the questions (js/save-later.js, 17 Dec 2026) */
+.save-later { margin-top: 18px; padding: 16px 18px; background: var(--sand); border-radius: var(--r-md); }
+.save-later[hidden] { display: none; }
+.save-later .sl-head { margin: 0 0 10px; font-size: 15px; color: var(--ink); line-height: 1.45; }
+.save-later .sl-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.save-later .sl-row .input { flex: 1 1 220px; }
+.save-later .sl-fine { margin: 8px 0 0; font-size: 13px; color: var(--ink-mute); }
+.save-later .sl-msg { margin: 6px 0 0; font-size: 14px; color: var(--ink-soft); }
+.save-later .sl-msg:empty { display: none; }
