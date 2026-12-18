@@ -7,7 +7,7 @@
         purchaseLabel: looks like 'AbCdEfGhIjKlMnOp'   (the part after the slash in send_to: 'AW-123456789/AbCd...')
    2. START BUTTONS. Any link with data-start="<plan>" (the home page's "Start your will" / "Start a living
       trust") tells the Meta Pixel and Google that someone started, like the pricing page's Start buttons do. */
-window.GV_GOOGLE_ADS = { id: '', purchaseLabel: '' };
+window.GV_GOOGLE_ADS = { id: 'AW-18641647736', purchaseLabel: 'Qct1CPKk784dEPjwg7lF' };
 
 window.GVAds = (function () {
   var c = window.GV_GOOGLE_ADS || {}, on = /^AW-\d+$/.test(c.id || '');
