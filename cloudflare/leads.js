@@ -13,12 +13,26 @@
        Microsoft Graph APPLICATION permission Mail.Send (admin consent granted); SEND_FROM = support@tovakin.com;
        NOTIFY_TO = gdm@tovakin.com (optional). Never set NOTIFY_TO to support@ (its auto-reply flow would answer).
      - Trigger: Cron "0 17 * * *" (once a day, 9 AM Pacific)
-   Then put this Worker's address (https://tovakin-leads.gdm805.workers.dev) in js/save-later.js. */
+   Then put this Worker's address (https://tovakin-leads.gdm805.workers.dev) in js/save-later.js AND js/lead-form.js.
+
+   FREE CHECKLIST (18 Dec 2026, Greg) -- POST /checklist from js/lead-form.js (free-checklist.html, Learn articles):
+     day 0: the Will and Trust Checklist PDF link (and the reader's state guides, if they picked a state);
+     day 2: what happens without a will (their state's article if known);
+     day 5: will or living trust, the differences, and how Tovakin works; then the address is deleted (always
+            within 10 days). Every email has a one-click unsubscribe that deletes the address at once.
+   Days 2 and 5 are marketing emails, so CAN-SPAM requires a postal address in them: set the variable
+   POSTAL_ADDRESS (e.g. "Tovakin, PO Box 123, City, ST 12345"). Until it is set, only the day-0 email goes out. */
 const ALLOWED = ['https://www.tovakin.com', 'https://tovakin.com'];
 const SITE = 'https://www.tovakin.com/';
 const PAGES = { will: 'will.html', trust: 'trust.html' };
 const NAMES = { will: 'Will', trust: 'Living Trust' };
 const DAY = 86400000;
+const STATES = ['Alaska', 'Arkansas', 'Delaware', 'District of Columbia', 'Hawaii', 'Idaho', 'Indiana', 'Iowa', 'Kansas',
+  'Maine', 'Maryland', 'Massachusetts', 'Michigan', 'Montana', 'Nebraska', 'Nevada', 'New Mexico', 'New York',
+  'North Dakota', 'Oklahoma', 'Oregon', 'South Carolina', 'South Dakota', 'Tennessee', 'Texas', 'Utah', 'Vermont',
+  'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming'];
+const STATE_BY_SLUG = Object.fromEntries(STATES.map(n => [n.toLowerCase().replace(/ /g, '-'), n]));
+const PDF = SITE + 'free/tovakin-will-and-trust-checklist.pdf';
 
 function cors(origin) {
   return { 'Access-Control-Allow-Origin': ALLOWED.includes(origin) ? origin : ALLOWED[0], 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Vary': 'Origin' };
@@ -64,6 +78,55 @@ function letter(lead, workerUrl, reminder) {
   };
 }
 
+/* ---- free checklist emails (facts only: describe, never suggest what or whom to choose) ---- */
+const BTN = 'display:inline-block;background:#2f6fdb;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold';
+function u(path, step) { return SITE + path + (path.includes('?') ? '&' : '?') + 'utm_source=email&utm_medium=checklist&utm_campaign=step' + step; }
+function saleLine(now) {
+  const d = new Date(now), end = Date.UTC(2027, 0, 1, 8); /* HOLIDAY26 ends Dec 31, 2026, Pacific time */
+  return d.getTime() < end ? '<p>Through December 31, every Tovakin document is 20% off; the discount is applied at checkout.</p>' : '';
+}
+function checklistLetter(lead, workerUrl, step, env) {
+  const stop = workerUrl + '/stop?id=' + lead.id;
+  const st = STATE_BY_SLUG[lead.state] || '', sl = lead.state;
+  let subject, body;
+  if (step === 0) {
+    subject = 'Your free Will and Trust Checklist';
+    body = '<p>Hi,</p><p>Here is your Will and Trust Checklist from Tovakin: two pages listing the names, property and papers that go into a will or living trust, and the main differences between the two.</p>' +
+      '<p><a href="' + esc(PDF) + '" style="' + BTN + '">Download the checklist (PDF)</a></p>' +
+      (st ? '<p>Guides for ' + st + ':</p><ul>' +
+        '<li><a href="' + esc(u('learn/how-to-make-a-will-in-' + sl + '.html', 0)) + '">How to make a will in ' + st + '</a></li>' +
+        '<li><a href="' + esc(u('learn/how-to-make-a-living-trust-in-' + sl + '.html', 0)) + '">How to make a living trust in ' + st + '</a></li>' +
+        '<li><a href="' + esc(u('learn/how-to-avoid-probate-in-' + sl + '.html', 0)) + '">How to avoid probate in ' + st + '</a></li></ul>' : '') +
+      '<p>Over the next week we\'ll send two short emails about wills and trusts. You can stop them with the link below.</p>';
+  } else if (step === 1) {
+    subject = st ? 'What happens without a will in ' + st : 'What happens if you die without a will';
+    const art = st ? 'learn/what-happens-if-you-die-without-a-will-in-' + sl + '.html' : 'learn/dying-without-a-will.html';
+    body = '<p>Hi,</p><p>When someone dies without a will, state law decides who inherits, in a fixed order of relatives. A court appoints someone to settle the estate, and if there are children under 18 and no parent able to care for them, a court decides who raises them.</p>' +
+      '<p>People the law doesn\'t treat as family, such as an unmarried partner, a close friend, a stepchild who was never adopted or a charity, generally receive nothing under these rules.</p>' +
+      '<p><a href="' + esc(u(art, 1)) + '" style="' + BTN + '">' + (st ? 'Read how it works in ' + st : 'Read how it works') + '</a></p>' +
+      '<p>A will names who receives your property, who settles your estate and who you nominate as guardian for your children. At Tovakin you can complete and read a will for free; you pay only to download it.</p>' +
+      '<p><a href="' + esc(u('will.html', 1)) + '">Start a will</a></p>' + saleLine(Date.now());
+  } else {
+    subject = 'Will or living trust: the differences';
+    body = '<p>Hi,</p><p>Both a will and a living trust say who receives your property. Here is how they differ:</p><ul>' +
+      '<li><strong>Probate:</strong> property passing under a will generally goes through probate court; property held in a living trust generally does not.</li>' +
+      '<li><strong>Privacy:</strong> a will usually becomes a public court record after death; a trust generally stays private.</li>' +
+      '<li><strong>If you can\'t manage your affairs:</strong> a will takes effect only at death; a successor trustee can manage trust property during your lifetime.</li>' +
+      '<li><strong>Children:</strong> a will nominates a guardian; a living trust is paired with a pour-over will for that.</li>' +
+      '<li><strong>After signing:</strong> a trust controls only property retitled into it ("funding").</li></ul>' +
+      '<p><a href="' + esc(u('learn/will-vs-living-trust.html', 2)) + '">Read the full comparison</a></p>' +
+      '<p>Tovakin offers both, for your state, along with powers of attorney and health care directives. You answer plain questions, read your whole document for free, and pay only to download it. Every purchase has a 30-day money-back guarantee.</p>' +
+      '<p><a href="' + esc(u('pricing.html', 2)) + '" style="' + BTN + '">See documents and prices</a></p>' + saleLine(Date.now()) +
+      '<p>This is the last email in this series.</p>';
+  }
+  const foot = '<p style="font-size:12px;color:#777">You asked for the Will and Trust Checklist at tovakin.com. ' +
+    'Tovakin is not a law firm and does not give legal advice. ' +
+    '<a href="' + esc(stop) + '" style="color:#777">Unsubscribe</a> (one click; we delete your address).' +
+    (env.POSTAL_ADDRESS ? '<br>' + esc(env.POSTAL_ADDRESS) : '') + '</p>';
+  return { subject, html: '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:560px">' + body +
+    '<p>Questions? Just reply to this email.</p><p>Tovakin<br>support@tovakin.com</p>' + foot + '</div>' };
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
@@ -74,6 +137,36 @@ export default {
       const id = (url.searchParams.get('id') || '').replace(/[^a-f0-9]/g, '');
       if (id) await env.LEADS.delete('lead:' + id);
       return new Response('<!doctype html><meta name="viewport" content="width=device-width"><body style="font-family:Arial,sans-serif;padding:40px;max-width:520px;margin:auto"><h1>Done</h1><p>We won\'t email you again, and we\'ve deleted your address.</p><p><a href="' + SITE + '">Back to Tovakin</a></p></body>', { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+    }
+    if (request.method === 'POST' && url.pathname === '/checklist') {
+      if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
+      if (!env.LEADS || !env.MS_CLIENT_SECRET) return json({ error: 'setup' }, 500, origin);
+      let b = {}; try { b = await request.json(); } catch (e) { /* bad json */ }
+      const email = String(b.email || '').trim().toLowerCase();
+      const state = STATE_BY_SLUG[b.state] ? b.state : '';
+      if (email.length > 200 || !/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/.test(email)) return json({ error: 'email' }, 400, origin);
+      const ipK = 'ip:' + await sha((request.headers.get('CF-Connecting-IP') || '') + new Date().toISOString().slice(0, 13));
+      const c = parseInt(await env.LEADS.get(ipK), 10) || 0;
+      if (c >= 5) return json({ error: 'busy' }, 429, origin);
+      await env.LEADS.put(ipK, String(c + 1), { expirationTtl: 3700 });
+      /* one series per address: a repeat sign-up within 10 days just gets OK */
+      const onceK = 'cl:' + await sha(email);
+      if (await env.LEADS.get(onceK)) return json({ ok: true }, 200, origin);
+      await env.LEADS.put(onceK, '1', { expirationTtl: 10 * 86400 });
+      const lead = { id: rid(), kind: 'checklist', email, state, at: Date.now(), step: 0 };
+      try {
+        const token = await graphToken(env), m = checklistLetter(lead, base, 0, env);
+        await sendMail(env, token, email, m.subject, m.html);
+        if (env.NOTIFY_TO && !/^support@/i.test(env.NOTIFY_TO)) {
+          await sendMail(env, token, env.NOTIFY_TO, 'New checklist sign-up', '<p>' + esc(email) + ' downloaded the Will and Trust Checklist' + (state ? ' (' + STATE_BY_SLUG[state] + ')' : '') + ' from ' + esc(String(b.from || '').slice(0, 80)) + '. Two follow-up emails go out automatically.</p>');
+        }
+      } catch (e) {
+        console.log('checklist send failed', String(e));
+        await env.LEADS.delete(onceK);
+        return json({ error: 'send' }, 502, origin);
+      }
+      await env.LEADS.put('lead:' + lead.id, JSON.stringify(lead), { expirationTtl: 10 * 86400 });
+      return json({ ok: true }, 200, origin);
     }
     if (request.method !== 'POST' || url.pathname !== '/save') return json({ error: 'not found' }, 404, origin);
     if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
@@ -108,7 +201,8 @@ export default {
     return json({ ok: true }, 200, origin);
   },
 
-  /* daily: one reminder to each address saved 2+ days ago, then delete it */
+  /* daily: save-for-later -- one reminder to each address saved 2+ days ago, then delete it;
+     free checklist -- the day-2 and day-5 emails */
   async scheduled(event, env) {
     if (!env.LEADS || !env.MS_CLIENT_SECRET) return;
     const base = env.WORKER_URL || 'https://tovakin-leads.gdm805.workers.dev';
@@ -118,6 +212,21 @@ export default {
       cursor = page.list_complete ? null : page.cursor;
       for (const k of page.keys) {
         const lead = JSON.parse(await env.LEADS.get(k.name) || 'null');
+        if (lead && lead.kind === 'checklist') {
+          /* day 2 and day 5 follow-ups; marketing emails need POSTAL_ADDRESS (CAN-SPAM) */
+          const due = lead.step === 0 ? 2 : 5, age = Date.now() - lead.at;
+          if (!env.POSTAL_ADDRESS || age < due * DAY - 3600000) continue;
+          try {
+            token = token || await graphToken(env);
+            const m = checklistLetter(lead, base, lead.step + 1, env);
+            await sendMail(env, token, lead.email, m.subject, m.html);
+          } catch (e) { console.log('checklist follow-up failed', String(e)); continue; }
+          if (lead.step === 0) {
+            lead.step = 1;
+            await env.LEADS.put(k.name, JSON.stringify(lead), { expirationTtl: Math.max(60, Math.round((lead.at + 10 * DAY - Date.now()) / 1000)) });
+          } else await env.LEADS.delete(k.name);
+          continue;
+        }
         if (!lead || Date.now() - lead.at < 2 * DAY - 3600000) continue;
         try {
           token = token || await graphToken(env);
