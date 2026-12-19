@@ -55,6 +55,6 @@ document.addEventListener('click', function (e) {
 (function () {
   if (!/\/learn\/[^\/]+\.html$/.test(location.pathname) || document.querySelector('script[src*="lead-form.js"]')) return;
   var s = document.createElement('script');
-  s.src = '../js/lead-form.js?v=20261218a'; s.defer = true;
+  s.src = '../js/lead-form.js?v=20261218b'; s.defer = true;
   document.head.appendChild(s);
 })();

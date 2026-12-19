@@ -13,7 +13,7 @@
 
    Uses the same program address as the save-for-later box: window.GV_LEADS_URL in js/save-later.js, copied below.
    While it is '' the form is replaced by a plain download button, so the page still works before the program is live. */
-window.GV_LEADS_URL = window.GV_LEADS_URL || '';
+window.GV_LEADS_URL = window.GV_LEADS_URL || 'https://tovakin-leads.gdm805.workers.dev';
 
 (function () {
   var PDF = 'free/tovakin-will-and-trust-checklist.pdf';

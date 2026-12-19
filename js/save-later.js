@@ -4,7 +4,7 @@
    them a link from support@tovakin.com and one reminder two days later. Nothing else is sent: never their
    answers, name or anything they typed into the document. Their answers stay saved in this browser only.
    Set the program's web address below; while it is '' the box doesn't show. */
-window.GV_LEADS_URL = '';
+window.GV_LEADS_URL = 'https://tovakin-leads.gdm805.workers.dev';
 
 (function () {
   var URL_ = window.GV_LEADS_URL, KEY = 'grapevine.savelater.v1', SHOW_ON = { will: 'Will', trust: 'Living Trust', trustjoint: 'Living Trust' };
