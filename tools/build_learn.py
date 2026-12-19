@@ -232,7 +232,13 @@ def main():
         page = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s">' % esc(title), page)
         page = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % esc(a['summary']), page)
         page = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="%s">' % esc(image), page)
-        extra = '<meta property="og:url" content="%s">\n<script type="application/ld+json">%s</script>\n' % (url, json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'))
+        # breadcrumb trail (18 Dec 2026, SEO): lets Google show "Tovakin > Learn > article" in search results
+        crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Learn', 'item': SITE + 'learn.html'},
+            {'@type': 'ListItem', 'position': 3, 'name': a['title'], 'item': url}]}
+        extra = '<meta property="og:url" content="%s">\n<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n' % (
+            url, json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'), json.dumps(crumbs, ensure_ascii=False).replace('</', '<\\/'))
         if a['date'] > today:   # scheduled: stay hidden until its date, like the Learn page does
             extra += ('<script>(function(){var d=new Date(),t=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2);'
                       'if(t<"%s"&&!/[?&]preview=1\\b/.test(location.search))location.replace("../learn.html");})();</script>\n' % a['date'])
