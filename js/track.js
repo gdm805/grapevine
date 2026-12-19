@@ -11,7 +11,7 @@
       (Goals > Conversions > New > Website > Sign-up). Until it is filled in, sign-ups are sent to Google only as a
       plain "generate_lead" event. The Meta Pixel gets a standard "Lead" event. Never the email address.
       On Learn articles this file also loads js/lead-form.js, which adds the free-checklist box. */
-window.GV_GOOGLE_ADS = { id: 'AW-18641647736', purchaseLabel: 'Qct1CPKk784dEPjwg7lF', leadLabel: '' };
+window.GV_GOOGLE_ADS = { id: 'AW-18641647736', purchaseLabel: 'Qct1CPKk784dEPjwg7lF', leadLabel: 'Og7ECPqQzM8dEPjwg7lF' };
 
 window.GVAds = (function () {
   var c = window.GV_GOOGLE_ADS || {}, on = /^AW-\d+$/.test(c.id || '');
