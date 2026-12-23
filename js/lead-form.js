@@ -20,7 +20,7 @@ window.GV_LEADS_URL = window.GV_LEADS_URL || 'https://tovakin-leads.gdm805.worke
   var STATES = ['Alaska', 'Arkansas', 'Delaware', 'District of Columbia', 'Hawaii', 'Idaho', 'Indiana', 'Iowa', 'Kansas',
     'Maine', 'Maryland', 'Massachusetts', 'Michigan', 'Montana', 'Nebraska', 'Nevada', 'New Mexico', 'New York',
     'North Dakota', 'Oklahoma', 'Oregon', 'South Carolina', 'South Dakota', 'Tennessee', 'Texas', 'Utah', 'Vermont',
-    'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming'];
+    'Virginia', 'West Virginia', 'Wisconsin', 'Wyoming'];
   function slug(s) { return s.toLowerCase().replace(/ /g, '-'); }
   var inLearn = /\/learn\//.test(location.pathname), root = inLearn ? '../' : '';
   var KEY = 'tovakin.checklist.v1';

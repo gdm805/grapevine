@@ -13,6 +13,11 @@ The article text is turned into HTML the same way js/learn.js does it, so the pa
 An article dated in the future gets its page now but stays out of the sitemap and the list;
 its page sends visitors back to the Learn page until that date. Run this again on or after
 that date so the article joins the sitemap.
+
+An article with a "place:" line is only about that state. While the state is in GV_CLOSED_STATES
+(js/plans.js), its page shows just that state's "not available yet" notice, search engines are told
+not to list it, and it stays out of the list and the sitemap. Delete the state's line there and run
+this again to bring the article back.
 """
 import datetime
 import html
@@ -59,7 +64,7 @@ def parse(raw):
         cut = re.search(r'^---\s*$', rest, re.M)
         if not cut:
             continue
-        a = {'slug': slug, 'title': slug, 'category': 'General', 'date': '', 'summary': '', 'image': '', 'alt': '', 'cta': '',
+        a = {'slug': slug, 'title': slug, 'category': 'General', 'date': '', 'summary': '', 'image': '', 'alt': '', 'cta': '', 'place': '',
              'body': re.sub(r'^---\s*\n', '', rest[cut.start():]).strip()}
         for line in rest[:cut.start()].split('\n'):
             mm = re.match(r'^(\w+):\s*(.*)$', line.strip())
@@ -197,11 +202,28 @@ def prefix_paths(page):
     return re.sub(r'\b(href|src)=(["\'])([^"\']*)\2', fix, page)
 
 
+def closed_states():
+    """The states Tovakin doesn't serve and the notice for each, from GV_CLOSED_STATES in js/plans.js."""
+    block = re.search(r'window\.GV_CLOSED_STATES = \{(.*?)\n\};', read('js/plans.js'), re.S).group(1)
+    return {k: v.replace('\\u2019', '\u2019') for k, v in re.findall(r"^\s*'([^']+)': '([^']*)'", block, re.M)}
+
+
+def closed_html(notice):
+    return ('<article class="article"><div class="container narrow">'
+            '<a class="back" href="../learn.html"><svg class="ico flip" aria-hidden="true"><use href="#i-arrow"/></svg> All articles</a>'
+            '<h1>Not available yet</h1><p class="lead">%s</p>'
+            '<p style="margin-top:28px"><a class="btn btn-primary" href="../learn.html">See all articles <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>'
+            '</div></article>' % esc(notice))
+
+
 def main():
     today = datetime.date.today().isoformat()
     learn = read('learn.html')
     version = re.search(r'\?v=(\w+)', learn).group(1)
-    articles = parse(read('learn/articles.js'))
+    closed = closed_states()
+    every = parse(read('learn/articles.js'))
+    articles = [a for a in every if a['place'] not in closed]
+    offline = [a for a in every if a['place'] in closed]
     published = [a for a in articles if not a['date'] or a['date'] <= today]
     pub_slugs = {a['slug'] for a in published}
     inline = make_inline(pub_slugs)
@@ -250,6 +272,21 @@ def main():
         write('learn/%s.html' % a['slug'], page)
         written.append(a['slug'])
 
+    # articles about a state Tovakin doesn't serve: the same address, with only that state's notice
+    for a in offline:
+        page = shell
+        title = 'Not available in %s yet | Tovakin' % a['place']
+        for pattern, value in ((r'<title>.*?</title>', '<title>%s</title>' % esc(title)),
+                               (r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % esc(closed[a['place']])),
+                               (r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s">' % esc(title)),
+                               (r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % esc(closed[a['place']])),
+                               (r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%slearn/%s.html">' % (SITE, a['slug']))):
+            page = re.sub(pattern, value, page)
+        page = page.replace('</head>', '<meta name="robots" content="noindex">\n</head>', 1).replace('{{ARTICLE}}', closed_html(closed[a['place']]))
+        page = page.replace('<!doctype html>\n', '<!doctype html>\n<!-- Made by tools/build_learn.py from learn/articles.js. Edit the article there, then run the tool again. -->\n', 1)
+        write('learn/%s.html' % a['slug'], page)
+        written.append(a['slug'])
+
     # remove pages for articles that no longer exist
     for f in os.listdir(os.path.join(ROOT, 'learn')):
         if f.endswith('.html') and f[:-5] not in written and 'build_learn.py' in read('learn/' + f)[:300]:
@@ -269,8 +306,8 @@ def main():
     sm = sm.replace('\n</urlset>', lines + '\n</urlset>')
     write('sitemap.xml', sm)
 
-    print('%d article pages written (%d published, %d scheduled). learn.html list and sitemap.xml updated.'
-          % (len(written), len(published), len(written) - len(published)))
+    print('%d article pages written (%d published, %d scheduled, %d offline). learn.html list and sitemap.xml updated.'
+          % (len(written), len(published), len(articles) - len(published), len(offline)))
 
 
 if __name__ == '__main__':

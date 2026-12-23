@@ -54,7 +54,10 @@ window.GV_CA_LDA = { registered: false, county: '', clerkAddress: '', clerkPhone
 
 /* STATES WHERE TOVAKIN ISN'T AVAILABLE: a customer who lives in one of these can't finish a document or pay.
    Checked on each document's first screen and at checkout (which asks every buyer's state). To open a state,
-   delete its line. */
+   delete its line, then update the places that name or count the states: NOT_SERVED in js/learn.js, STATES in
+   js/lead-form.js, questions.html, the "30 states and DC" lines (index, living-trust, make-a-will, pet-trust), the
+   state links on index.html and make-a-will.html, and cloudflare/help-chat.js. Then run python3 tools/build_learn.py,
+   which brings back that state's Learn articles (the ones with a "place:" line in learn/articles.js). */
 window.GV_CLOSED_STATES = {
   'California': 'Tovakin isn\u2019t available in California yet. We\u2019re confirming California\u2019s rules for online document services and hope to offer California documents soon.',
   'Arizona': 'Tovakin isn\u2019t available in Arizona yet. We\u2019re confirming Arizona\u2019s rules for online document services and hope to offer Arizona documents soon.',
@@ -74,7 +77,8 @@ window.GV_CLOSED_STATES = {
   'Colorado': 'Tovakin isn\u2019t available in Colorado yet. We\u2019re confirming Colorado\u2019s rules for online document services and hope to offer Colorado documents soon.',
   'Pennsylvania': 'Tovakin isn\u2019t available in Pennsylvania yet. We\u2019re confirming Pennsylvania\u2019s rules for online document services and hope to offer Pennsylvania documents soon.',
   'New Hampshire': 'Tovakin isn\u2019t available in New Hampshire yet. We\u2019re confirming New Hampshire\u2019s rules for online document services and hope to offer New Hampshire documents soon.',
-  'Alabama': 'Tovakin isn\u2019t available in Alabama yet. We\u2019re confirming Alabama\u2019s rules for online document services and hope to offer Alabama documents soon.'
+  'Alabama': 'Tovakin isn\u2019t available in Alabama yet. We\u2019re confirming Alabama\u2019s rules for online document services and hope to offer Alabama documents soon.',
+  'Washington': 'Tovakin isn\u2019t available in Washington yet. We\u2019re confirming Washington\u2019s rules for online document services and hope to offer Washington documents soon.'
 };
 /* OWNER MODE (3 Nov 2026): on Greg's own computer only (the site running at 127.0.0.1 or localhost), every document
    unlocks without paying, with no preview watermark, and closed states open, so documents can be worked on and

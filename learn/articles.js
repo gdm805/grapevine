@@ -20,6 +20,8 @@ window.LEARN_ARTICLES = String.raw`
 //      summary: One or two sentences for the article list.
 //      image: learn-pets        (optional photo, a file name in images/photos without -800/-1600)
 //      alt: A short description of the photo, for screen readers
+//      place: Oregon           (optional: this article is only about one state. It comes off the site
+//                               while that state is in GV_CLOSED_STATES in js/plans.js)
 //      ---
 //      Your article text. Leave a blank line between paragraphs.
 //
@@ -571,7 +573,7 @@ Several other states let married couples choose community property treatment, us
 
 Each community property state has its own ways for property to pass to the surviving spouse when the first spouse dies. They are not the same, and a tool that works in one state may not exist in another. For example:
 
-- **Washington** lets spouses and registered domestic partners sign a community property agreement (RCW 26.16.120) that can pass community property to the survivor. See [Washington community property agreements](learn.html#washington-community-property-agreements).
+- **Washington** lets spouses and registered domestic partners sign a [community property agreement](learn.html#washington-community-property-agreements) (RCW 26.16.120) that can pass community property to the survivor.
 - **Arizona, California, Idaho and Nevada** let spouses hold property as "community property with right of survivorship," a form of ownership written into a deed or other document (Arizona: A.R.S. 33-431; California: Civil Code 682.1; Idaho: Idaho Code 15-6-401 and following; Nevada: NRS 111.064).
 - **Texas** lets spouses sign a written community property survivorship agreement (Texas Estates Code, chapter 112).
 - **Wisconsin** lets spouses sign a marital property agreement (Wis. Stat. 766.58), which can say how property passes at death.
@@ -593,6 +595,7 @@ Community property rules vary by state and change over time. Tovakin does not pr
 
 === washington-community-property-agreements
 title: Washington community property agreements
+place: Washington
 category: Wills
 date: 2026-10-27
 summary: Washington lets spouses and registered domestic partners sign an agreement about their community property, including what happens to it when one of them dies. Here is what the law provides.
@@ -1130,6 +1133,7 @@ Your download comes with step-by-step [signing instructions](signing.html) for V
 
 === how-to-make-a-will-in-washington
 title: How to make a will in Washington
+place: Washington
 category: State guides
 date: 2026-12-11
 summary: Washington will rules in plain English: two witnesses, no notary required, handwritten wills, community property, and whether a living trust makes sense.
@@ -3735,6 +3739,7 @@ A will goes through probate after you die. A funded living trust generally skips
 
 === how-to-make-a-living-trust-in-washington
 title: How to make a living trust in Washington
+place: Washington
 category: Trust guides
 date: 2026-12-14
 summary: Washington living trust rules in plain English: why it must say "revocable," moving your home in without excise tax, community property and estate tax.
@@ -6269,6 +6274,7 @@ Read [how to make a will in Virginia](learn.html#how-to-make-a-will-in-virginia)
 
 === what-happens-if-you-die-without-a-will-in-washington
 title: What happens if you die without a will in Washington
+place: Washington
 category: No-will guides
 date: 2026-12-14
 summary: Who inherits in Washington when there is no will, in plain English: your spouse, children, parents and other relatives, and what a will changes.
@@ -8434,6 +8440,7 @@ A funded living trust is the most complete way to avoid probate in Virginia. You
 
 === how-to-avoid-probate-in-washington
 title: How to avoid probate in Washington
+place: Washington
 category: Probate guides
 date: 2026-12-14
 summary: Ways to keep your property out of probate in Washington: small estate rules, transfer on death options, beneficiary designations and a living trust.

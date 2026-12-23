@@ -18,7 +18,7 @@
       var slug = chunk.slice(0, nl).trim();
       var rest = chunk.slice(nl + 1), cut = rest.search(/^---\s*$/m);
       if (cut < 0) return;
-      var a = { slug: slug, title: slug, category: 'General', date: '', summary: '', image: '', alt: '', body: rest.slice(cut).replace(/^---\s*\n/, '').trim() };
+      var a = { slug: slug, title: slug, category: 'General', date: '', summary: '', image: '', alt: '', place: '', body: rest.slice(cut).replace(/^---\s*\n/, '').trim() };
       rest.slice(0, cut).split('\n').forEach(function (l) {
         var m = /^(\w+):\s*(.*)$/.exec(l.trim());
         if (m && a.hasOwnProperty(m[1])) a[m[1]] = m[2].trim();
@@ -33,7 +33,11 @@
      written ahead and appear one at a time. Add ?preview=1 to the Learn page to see scheduled ones too. */
   var preview = /[?&]preview=1\b/.test(location.search);
   var today = (function () { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); })();
-  var articles = parse(window.LEARN_ARTICLES).filter(function (a) { return preview || !a.date || a.date <= today; });
+  /* the states Tovakin doesn't serve (keep matching GV_CLOSED_STATES in js/plans.js). An article about only one of
+     them (its "place:" line) stays off the Learn page. */
+  var NOT_SERVED = ['Alabama', 'Arizona', 'California', 'Colorado', 'Connecticut', 'Florida', 'Georgia', 'Illinois', 'Kentucky', 'Louisiana',
+    'Minnesota', 'Mississippi', 'Missouri', 'New Hampshire', 'New Jersey', 'North Carolina', 'Ohio', 'Pennsylvania', 'Rhode Island', 'Washington'];
+  var articles = parse(window.LEARN_ARTICLES).filter(function (a) { return NOT_SERVED.indexOf(a.place) < 0 && (preview || !a.date || a.date <= today); });
 
   /* ---------- article text -> html ---------- */
   function inline(s) {
@@ -110,8 +114,6 @@
     'Minnesota', 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire', 'New Jersey', 'New Mexico', 'New York',
     'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'South Dakota',
     'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'Washington, DC', 'West Virginia', 'Wisconsin', 'Wyoming'];
-  var NOT_SERVED = ['Alabama', 'Arizona', 'California', 'Colorado', 'Connecticut', 'Florida', 'Georgia', 'Illinois', 'Kentucky', 'Louisiana',
-    'Minnesota', 'Mississippi', 'Missouri', 'New Hampshire', 'New Jersey', 'North Carolina', 'Ohio', 'Pennsylvania', 'Rhode Island'];
   var GUIDES = { will: {}, trust: {}, nowill: {}, probate: {} };
   function statePicker() {
     GUIDES = { will: {}, trust: {}, nowill: {}, probate: {} };
