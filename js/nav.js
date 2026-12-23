@@ -82,9 +82,10 @@
   var f = null;
   try { f = JSON.parse(localStorage.getItem('grapevine.flow.v1') || 'null'); } catch (e) { f = null; }
   if (!f || !f.docs || !f.docs.length) { oneDoc(); return; }
+  if (f.docs.every(function (k) { return /^todd(:|$)/.test(String(k)); })) return;   /* no longer sold (22 Dec 2026) */
   var PAGES = { will: 'will.html', pourover: 'pour-over.html', dpoa: 'dpoa.html', hcd: 'hcd.html', dementia: 'dementia.html', hipaa: 'hipaa.html',
     trust: 'trust.html', trustjoint: 'trust-joint.html', cert: 'cert.html', affidavit: 'affidavit.html', assignment: 'assignment.html',
-    finalwishes: 'finalwishes.html', contacts: 'contacts.html', schedulea: 'schedulea.html', petrust: 'petrust.html', trustamend: 'trust-amendment.html', codicil: 'codicil.html', todd: 'tod-deed.html' };
+    finalwishes: 'finalwishes.html', contacts: 'contacts.html', schedulea: 'schedulea.html', petrust: 'petrust.html', trustamend: 'trust-amendment.html', codicil: 'codicil.html' };
   var NAMES = { will: 'Last Will', essentials: 'Will', complete: 'Complete', health: 'Powers of Attorney and Health Care', trustpaper: 'Trust Paperwork', trustonly: 'Trust', trustdoc: 'Living Trust' };
   var done = f.done || [];
   var nextId = f.docs.filter(function (k) { return done.indexOf(k) === -1; })[0];
@@ -112,7 +113,7 @@
   function oneDoc() {
     var d = null, s = null;
     try { d = JSON.parse(localStorage.getItem('grapevine.lastdoc.v1') || 'null'); } catch (e) { d = null; }
-    if (!d || !d.ls || !/^[\w-]+\.html$/.test(d.page || '')) return;
+    if (!d || !d.ls || !/^[\w-]+\.html$/.test(d.page || '') || d.page === 'tod-deed.html') return;
     try { s = JSON.parse(localStorage.getItem(d.ls) || 'null'); } catch (e) { s = null; }
     if (!s || !s.answers || !s.step || s.step === 'start') return;
     var hdr = document.querySelector('.site-header');
