@@ -269,7 +269,7 @@ A power of attorney lets you name someone, called your agent, to handle your fin
 A health care directive covers medical decisions. It usually has two parts:
 
 - **A health care agent.** This is the person you name to make medical decisions for you if you can't.
-- **Your treatment wishes.** This is sometimes called a living will. It records your preferences about things like life support and pain relief.
+- **Your treatment wishes.** This is sometimes called a living will. It records your preferences about things like life support and pain relief. See [how to make a living will](learn.html#how-to-make-a-living-will).
 
 ## HIPAA authorization
 
@@ -381,7 +381,7 @@ Depending on the powers you give, your agent may be able to:
 ## What an agent can't do
 
 - **Act against your interests.** An agent must act in your best interest, keep your money separate from their own, and keep records.
-- **Act after you die.** A power of attorney ends at death. After that, your will or trust controls.
+- **Act after you die.** A power of attorney ends at death. After that, your will or trust controls. See [how long a power of attorney lasts](learn.html#how-long-does-a-power-of-attorney-last).
 - **Make medical decisions.** Those are covered by a health care directive. See [the difference between the two](learn.html#power-of-attorney-and-health-care-directive).
 - **Some acts need express permission.** In many states, an agent can only make gifts, change beneficiaries or change your estate plan if the document specifically allows it.
 
@@ -10726,4 +10726,358 @@ The Trust Package includes a living trust and a pour-over will made to work toge
 **Should I sign the trust or the will first?** Sign the trust first. The pour-over will refers to it, so the trust should already exist. You can sign both on the same day.
 
 **Do I still need a power of attorney?** A trust covers only the property in it. A [power of attorney](learn.html#what-a-power-of-attorney-lets-someone-do) lets someone handle other money matters if you can't.
+
+=== living-will-vs-will
+title: Living will vs. will: what's the difference?
+category: Incapacity
+date: 2026-12-23
+summary: A living will covers medical care while you're alive. A will covers your property after you die. Here is how they differ, and where a living trust fits.
+image: learn-living-will-vs-will
+alt: Illustration of a living will with a comparison badge
+cta: Start your health care directive free | hcd.html
+---
+A living will says what medical care you want if you're alive but can't speak for yourself. A last will and testament says who gets your property after you die. They sound alike, but they do different jobs, and one can't replace the other.
+
+## Side by side
+
+| Question | Living will | Last will and testament | Living trust |
+|---|---|---|---|
+| What it covers | Medical treatment | Your property, and guardians for children | Property you put in the trust |
+| When it works | While you're alive, if you can't decide for yourself | After you die | While you're alive and after you die |
+| Who follows it | Your doctors and health care agent | Your executor and the probate court | Your trustee |
+| Avoids probate | Doesn't apply | Generally no | Generally yes, for property in the trust |
+
+## What a living will does
+
+A living will records your wishes about treatment such as CPR, breathing machines, feeding tubes and comfort care. It's used only if you can't make or communicate your own decisions. It says nothing about money or property.
+
+A living will by itself usually doesn't name anyone to speak for you. That is the job of a health care agent, sometimes called a health care proxy or a medical power of attorney. Many states put both parts in one document, often called an advance directive or health care directive.
+
+## What a last will does
+
+A last will names who receives your property, who handles your estate and who you want to raise your children under 18. It has no effect while you're alive. If you're in the hospital and can't speak, your will can't help your family make medical decisions or pay your bills. See [What is a will?](learn.html#what-is-a-will)
+
+## Where a living trust fits
+
+A living trust is another name that causes confusion. It holds property, not medical wishes. It can let someone you choose manage that property if you can't, and it can pass the property on without probate. See [What is a living trust?](learn.html#what-is-a-living-trust)
+
+## Which ones do you need?
+
+They cover different gaps, so many adults have more than one:
+
+- **Medical decisions:** a health care directive, which can include your living will and name your agent.
+- **Money and bills while you're alive:** a [durable power of attorney](learn.html#what-a-power-of-attorney-lets-someone-do).
+- **Property after you die:** a will, or a living trust with a pour-over will.
+
+Tovakin's Will Package includes a will, a durable power of attorney, a health care directive and other documents for $199 for one person or $329 for a couple. A health care directive on its own is $49, or $79 for a couple. See [pricing](pricing.html).
+
+## Frequently asked questions
+
+**Is a living will the same as a will?** No. A living will is about medical care while you're alive. A will is about property after you die.
+
+**Is a living will the same as an advance directive?** It's usually one part of it. "Advance directive" is a broader name that can also include naming a health care agent.
+
+**Is a living will the same as a DNR?** No. A do-not-resuscitate order is a medical order signed by a doctor or other health care professional. A living will is a document you write yourself.
+
+**Can I put my medical wishes in my will?** You could write them there, but it's the wrong place. A will is often not read until after a death, when medical wishes no longer matter.
+
+## Sources
+
+- [MedlinePlus: advance care directives](https://medlineplus.gov/ency/patientinstructions/000472.htm)
+- [National POLST: advance directives and medical orders](https://polst.org/advance-care-plans)
+
+=== how-to-make-a-living-will
+title: How to make a living will
+category: Incapacity
+date: 2026-12-23
+summary: What to put in a living will, how to choose a health care agent, how signing works, and who should get a copy. You don't need a lawyer to make one.
+image: learn-make-living-will
+alt: Illustration of a health care directive with a checkmark badge
+cta: Start your health care directive free | hcd.html
+---
+To make a living will, you decide what medical care you'd want if you couldn't speak for yourself, write it in a document that fits your state's rules, and sign it the way your state requires. You don't need a lawyer. Most people make it together with naming a health care agent, in one document called a health care directive or advance directive.
+
+## Step 1: Think about what matters to you
+
+Start with the big question. If you were seriously ill and not expected to recover, would you want every treatment that might keep you alive, only some, or care focused on comfort? Your doctor can explain what each treatment involves.
+
+## Step 2: Decide what to cover
+
+A living will commonly addresses:
+
+- **CPR,** if your heart or breathing stops.
+- **Breathing machines,** and for how long.
+- **Feeding tubes and IV fluids.**
+- **Dialysis** and other major treatment.
+- **Antibiotics** near the end of life.
+- **Comfort care,** including pain relief.
+- **Organ and tissue donation.**
+
+You don't have to have an answer for everything. You can leave a choice to your agent.
+
+## Step 3: Choose a health care agent
+
+No document can predict every situation. A health care agent is the person who makes medical decisions for you when you can't, using your wishes as a guide. Choose someone who is calm under pressure, will follow your wishes even if they disagree, and can be reached. Name a backup, too.
+
+Then talk with them. A conversation now makes a hard decision easier later.
+
+## Step 4: Use a document that fits your state
+
+The name and rules differ. In New York the main document is a health care proxy. In Texas there is a directive to physicians and a medical power of attorney. In Massachusetts, the health care proxy is the legally recognized document, and a living will is not binding on doctors but still gives them [clear evidence of your wishes](https://www.mass.gov/info-details/massachusetts-law-about-health-care-proxies-and-living-wills).
+
+Many states and hospitals offer free forms. An online service builds the document from your answers and gives you signing steps.
+
+## Step 5: Sign it correctly
+
+This is the step that trips people up. Three examples:
+
+| State | Who must be there |
+|---|---|
+| [Texas](https://statutes.capitol.texas.gov/docviewer/?docName=HS.166.htm) | A notary, or two witnesses. Some people can't be a witness |
+| [Virginia](https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2983/) | Two adult witnesses |
+| [New York](https://www.nysenate.gov/legislation/laws/PBH/2981) | Two adult witnesses, for a health care proxy. Your agent can't be one of them |
+
+As a rule of thumb, don't use your agent, your heirs or your doctor as a witness. A few states don't require any witness or notary, but a signature someone watched is easier to trust.
+
+## Step 6: Give out copies
+
+A living will locked in a safe can't help. Give a copy to your agent, your backup agent, your doctors and your hospital. Keep the original somewhere easy to find, and tell your family where it is.
+
+## Step 7: Review it
+
+Look at it again after a serious diagnosis, a marriage or divorce, a move to another state, or a change in how you feel. To change it, sign a new one and replace the old copies.
+
+## Making yours at Tovakin
+
+Tovakin's health care directive names your agent and backups and records your treatment wishes, using wording for your state. It's $49 for one person or $79 for a couple. The [Powers of Attorney and Health Care Package](pricing.html) adds a durable power of attorney, a HIPAA authorization, dementia care preferences and final wishes for $129, or $199 for a couple. You can answer the questions and read the document free, and pay only when you download.
+
+## Frequently asked questions
+
+**Do I need a lawyer to make a living will?** No. You can use a state form or an online service. Talk to a lawyer if you expect your family to disagree or have questions about your own situation.
+
+**When does a living will take effect?** Only when you can't make or communicate your own medical decisions. Until then, you decide.
+
+**Can I change my mind?** Yes. You can change or cancel it while you're able to make your own decisions.
+
+**Do I also need a POLST?** Usually not if you're healthy. A POLST is a medical order for people who are seriously ill or frail, completed with a health care professional. It works alongside a living will.
+
+**Does my living will let my family see my records?** Not necessarily. A [HIPAA authorization](learn.html#what-is-a-hipaa-authorization) lets the people you name get your medical information.
+
+## Sources
+
+- [MedlinePlus: advance care directives](https://medlineplus.gov/ency/patientinstructions/000472.htm)
+- [Mayo Clinic: living wills and advance directives](https://www.mayoclinic.org/living-wills/ART-20046303?p=1)
+- [National POLST: who a POLST form is for](https://polst.org/advance-care-plans)
+- [Commonwealth of Massachusetts: health care proxies and living wills](https://www.mass.gov/info-details/massachusetts-law-about-health-care-proxies-and-living-wills)
+
+=== how-much-does-a-power-of-attorney-cost
+title: How much does a power of attorney cost?
+category: Incapacity
+date: 2026-12-23
+summary: What a power of attorney costs with a lawyer, online or with a free state form, plus the notary and other costs to expect.
+image: learn-cost-poa
+alt: Illustration of a durable power of attorney with a price badge
+cta: Start your power of attorney free | dpoa.html
+---
+A power of attorney can cost nothing if you fill in a free state form, or about $150 to $450 if a lawyer drafts it. At Tovakin, a durable power of attorney is $49 for one person or $79 for a couple. You'll usually pay a small notary fee on top.
+
+## Cost by how you make it
+
+| Option | Typical cost | What to know |
+|---|---|---|
+| Tovakin | $49 for one person, $79 for a couple | One-time price. Built from your answers for your state. You read the whole document free before you pay |
+| Lawyer | About $150 to $450 | Includes legal advice. Often cheaper as part of a full estate plan |
+| Free state form | $0 | Many states publish one. You choose the powers and follow the signing rules yourself |
+
+The lawyer range comes from [FindLaw](https://www.findlaw.com/estate/planning-an-estate/what-does-an-average-estate-plan-cost-detailed-price-analysis.html), which notes that costs vary by state.
+
+## Other costs to expect
+
+- **Notary.** Most states call for a notary, and it's a good idea everywhere because banks expect one. Fees are usually small, and some banks do it free for customers.
+- **Witnesses.** Some states also require witnesses. They don't usually charge.
+- **Recording.** If your agent will sell or manage your real estate, the county may need to record the power of attorney, for a fee.
+- **Updates.** If you change your agent or move to another state, you may want to sign a new one.
+
+## Is a health care power of attorney extra?
+
+Usually, yes. A financial power of attorney covers money and property. Medical decisions go in a separate document, called a health care directive, health care proxy or medical power of attorney. FindLaw puts a lawyer's price for one at about $300 to $600.
+
+At Tovakin a health care directive is also $49, or $79 for a couple. The Powers of Attorney and Health Care Package has both, plus a HIPAA authorization, dementia care preferences and final wishes, for $129 for one person or $199 for a couple. See all prices, including any current sale, on the [pricing page](pricing.html).
+
+## What it can cost not to have one
+
+If you can't manage your money and no one has authority to act for you, your family may have to ask a court to appoint a guardian or conservator. That can mean filing fees, lawyers, medical evidence and ongoing reports to the court. The U.S. Department of Justice describes guardianship as a [last resort](https://www.justice.gov/elderjustice/guardianship-overview), and lists a power of attorney as one of the alternatives.
+
+You can sign a power of attorney only while you understand what you're signing. After that, it's too late.
+
+## When a lawyer is worth the price
+
+- You own a business or property in several states.
+- You want your agent to make large gifts or change your estate plan.
+- You're planning for long-term care costs or government benefits.
+- Your family disagrees about who should be in charge.
+- You have questions about your own situation. Online services, including Tovakin, can't give legal advice.
+
+## Frequently asked questions
+
+**Can I get a power of attorney for free?** Often, yes. Many states publish a free form. You're responsible for filling it in and signing it correctly.
+
+**Can I make one without a lawyer?** Yes. You sign it yourself, following your state's rules on notaries and witnesses.
+
+**Can I get power of attorney over my parent?** Only your parent can give it, and only while they understand the document. You can't sign up for it on your own.
+
+**Is it a one-time cost?** Usually. There's no yearly fee to keep a power of attorney in effect.
+
+## Sources
+
+- [FindLaw: what an average estate plan costs](https://www.findlaw.com/estate/planning-an-estate/what-does-an-average-estate-plan-cost-detailed-price-analysis.html)
+- [U.S. Department of Justice: guardianship overview](https://www.justice.gov/elderjustice/guardianship-overview)
+
+=== how-long-does-a-power-of-attorney-last
+title: How long does a power of attorney last?
+category: Incapacity
+date: 2026-12-23
+summary: A durable power of attorney usually lasts until you cancel it or die. Here is what ends one early, and what happens to it after death.
+image: learn-poa-lasts
+alt: Illustration of a durable power of attorney with a clock badge
+cta: Start your power of attorney free | dpoa.html
+---
+A durable power of attorney usually lasts until you cancel it or die, unless it lists an end date. It doesn't expire just because it's old. It always ends at death: after that, your agent has no authority, and your will or trust takes over.
+
+## What ends a power of attorney
+
+State laws differ, but these are the common reasons:
+
+- **You die.**
+- **You cancel it,** while you still understand what you're doing.
+- **It reaches an end date** or finishes the job it was made for, such as one house sale.
+- **You become incapacitated and it isn't durable.**
+- **Your agent can't serve,** and there is no backup.
+- **You divorce your agent.** In many states a divorce ends your ex-spouse's authority unless the document says otherwise. In some, filing for divorce is enough.
+- **A court steps in.**
+
+[West Virginia's law](https://code.wvlegislature.gov/39b-1-110/) is a good example, and it's based on a model law that many states have adopted.
+
+## Why "durable" matters
+
+A durable power of attorney keeps working if you lose the ability to make decisions, which is when most families need it. In many states a power of attorney is durable unless it says it isn't. Others, such as [Texas](https://texas.public.law/statutes/tex._est._code_section_751.0021), need wording in the document that says so. To be safe, the document should say it clearly.
+
+## When does it start?
+
+Most take effect as soon as you sign. You can still handle your own affairs, and your agent simply can too. Some start only if you become incapacitated. Those can be slower to use, because someone has to confirm your condition first.
+
+## What happens after death?
+
+The agent's authority stops. They can't pay bills from your account, sell your house or move money, even to cover the funeral. From then on:
+
+- **Property under your will** is handled by your executor, once the court appoints them.
+- **Property in a living trust** is handled by your successor trustee.
+- **Accounts with a named beneficiary** go to that person.
+- **If there is no will,** a court appoints someone. See [what happens if you die without a will](learn.html#dying-without-a-will).
+
+Your agent and your executor can be the same person, but each role needs its own document.
+
+## Can a power of attorney get too old to use?
+
+Not legally, in most cases. In practice, a bank may hesitate over one signed many years ago. A few habits help:
+
+- Give your bank a copy now, and ask if it needs anything else.
+- Review it every few years, and after a marriage, divorce or move.
+- Name a backup agent in case the first can't serve.
+
+If a bank turns down a valid document, the [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-cfpb/what-is-a-durable-power-of-attorney-en-1151/) suggests asking for a manager or the bank's attorney.
+
+## How to cancel one
+
+Put it in writing, sign it the way your state requires, and tell your agent. Then notify every bank or company that has a copy, and ask for the old copies back. If it was recorded with a county, record the cancellation there too. Signing a new power of attorney doesn't always cancel the old one, so the new one should say that it does.
+
+## Frequently asked questions
+
+**Does a power of attorney end at death?** Yes, always. No wording in the document can change that.
+
+**Does a power of attorney expire after a certain number of years?** Not usually. It lasts until something ends it, unless it lists an end date.
+
+**Does it end if I get dementia?** Not if it's durable. But you can't sign a new one once you no longer understand it, so it's worth doing early.
+
+**Can an agent keep acting if they don't know I died?** In many states, something an agent does in good faith before learning of the death can still count. They must stop once they know.
+
+You can read more about [what a power of attorney lets someone do](learn.html#what-a-power-of-attorney-lets-someone-do) or [what one costs](learn.html#how-much-does-a-power-of-attorney-cost).
+
+## Sources
+
+- [West Virginia Code 39B-1-110](https://code.wvlegislature.gov/39b-1-110/): when a power of attorney ends
+- [West Virginia Code 39B-1-104](https://code.wvlegislature.gov/39B-1-104/): when a power of attorney is durable
+- [Texas Estates Code 751.0021](https://texas.public.law/statutes/tex._est._code_section_751.0021): what makes one durable in Texas
+- [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-cfpb/what-is-a-durable-power-of-attorney-en-1151/): powers of attorney and banks
+
+=== does-my-spouse-have-power-of-attorney
+title: Does my spouse automatically have power of attorney?
+category: Incapacity
+date: 2026-12-23
+summary: No. Marriage doesn't give your spouse power of attorney. Here is what a husband or wife can and can't do without one, for money and for medical care.
+image: learn-spouse-poa
+alt: Illustration of a durable power of attorney with a wedding rings badge
+cta: Start your power of attorney free | dpoa.html
+---
+No. Being married doesn't give your spouse power of attorney. Your spouse can use accounts you own together, and in most states can help with medical decisions, but can't automatically manage property that's in your name alone. For that, you each need to sign a document naming the other.
+
+## What your spouse can and can't do without one
+
+| Situation | Without a power of attorney |
+|---|---|
+| Joint bank account | Can usually keep using it |
+| Bank or investment account in your name only | Generally can't get into it |
+| Your IRA or 401(k) | Generally can't manage it or take money out for you |
+| A home you own together | Generally can't sell or refinance it without your signature |
+| Your Social Security benefits | Has to apply to Social Security to manage them |
+| Medical decisions | Often can, but state rules differ |
+
+## Money and property
+
+A joint account helps with everyday bills, but most couples also have something in one name: a retirement account, a car, a business or a house. If you were in a serious accident, your spouse might have to ask a court to be named your guardian or conservator before they could deal with it. A durable power of attorney can avoid that.
+
+**One exception.** Social Security doesn't accept a power of attorney. Someone who will manage your benefits has to [apply to be your representative payee](https://www.ssa.gov/payee/faqrep.htm), even if you're married and share a bank account.
+
+## Medical decisions
+
+Most states have a list of who can make medical decisions if you can't and haven't named anyone. A spouse is [typically first](https://www.merckmanuals.com/home/special-subjects/legal-and-ethical-issues/default-surrogate-decision-making). But the rules aren't the same everywhere, some states have no such law, and the list doesn't tell anyone what you'd want. It can also break down when family members disagree.
+
+A health care directive settles it. You name your spouse, choose a backup and write down your wishes.
+
+**Can the doctor talk to my spouse?** Federal privacy rules [allow a doctor](https://www.hhs.gov/hipaa/for-professionals/faq/488/does-hipaa-permit-a-doctor-to-discuss-a-patients-health-status-with-the-patients-family-and-friends/index.html) to share information with family involved in your care, but don't require it. A [HIPAA authorization](learn.html#what-is-a-hipaa-authorization) makes it clear who may be told.
+
+## If you aren't married
+
+Unmarried partners have even less to rely on. A partner may be far down the medical list or not on it, and has no authority over your accounts. If you want your partner to act for you, put it in writing.
+
+## Should you name your spouse?
+
+Many people do, but you don't have to. Think about whether your spouse is comfortable with money and paperwork, and whether you'd both be affected by the same accident or illness. Always name a backup, such as an adult child or a trusted friend. In many states, a divorce ends your ex-spouse's authority, so review your documents if your marriage changes.
+
+## What each of you needs
+
+One document doesn't cover two people. Each of you signs your own:
+
+- **A durable power of attorney** for money and property.
+- **A health care directive** for medical decisions.
+- **A HIPAA authorization** for medical information.
+
+Tovakin's [Powers of Attorney and Health Care Package](pricing.html) includes all three for both of you, plus dementia care preferences and final wishes, for $199 per couple. It's $129 for one person. You can answer the questions and read everything free, and pay only when you download.
+
+## Frequently asked questions
+
+**Can my wife or husband sign my name if I'm sick?** Not without legal authority. With a power of attorney, they sign as your agent.
+
+**Is a marriage certificate enough at the bank?** It proves you're married. It doesn't give your spouse authority over an account in your name only.
+
+**We own everything jointly. Do we still need one?** It still helps. Selling a jointly owned home usually takes both signatures, and retirement accounts can't be jointly owned.
+
+**Does a power of attorney take away my control?** No. You can keep making your own decisions, and you can cancel it while you understand what you're doing.
+
+## Sources
+
+- [Social Security Administration: representative payee questions](https://www.ssa.gov/payee/faqrep.htm)
+- [Merck Manual: who decides when no one is named](https://www.merckmanuals.com/home/special-subjects/legal-and-ethical-issues/default-surrogate-decision-making)
+- [U.S. Department of Health and Human Services: talking with family](https://www.hhs.gov/hipaa/for-professionals/faq/488/does-hipaa-permit-a-doctor-to-discuss-a-patients-health-status-with-the-patients-family-and-friends/index.html)
+- [U.S. Department of Justice: guardianship overview](https://www.justice.gov/elderjustice/guardianship-overview)
 `;
