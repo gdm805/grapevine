@@ -345,6 +345,8 @@ If you die with property still in your own name, that property may have to go th
 - **Retirement accounts.** IRAs and 401(k)s are usually not retitled to a trust. Instead, you name beneficiaries on the account. Changing the owner of a retirement account can have tax consequences.
 - **Life insurance.** You can name the trust, or individual people, as beneficiary.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Schedule A
 
 A Schedule A lists the property you intend to hold in your trust. It helps your successor trustee find everything, but listing an item on it doesn't replace a deed or an account change where one is needed.
@@ -741,7 +743,7 @@ Some property doesn't follow your will at all. Life insurance, retirement accoun
 - **Retirement accounts.** IRAs, 401(k)s, 403(b)s and similar plans pass to the beneficiaries named with the plan or account custodian.
 - **Payable-on-death (POD) bank accounts.** A bank account with a POD beneficiary passes to that person at death.
 - **Transfer-on-death (TOD) accounts.** Brokerage accounts can name a TOD beneficiary in the same way.
-- **Transfer-on-death deeds and vehicle titles.** Some states allow a home or a vehicle to name a beneficiary. Whether this is available depends on the state.
+- **Transfer-on-death deeds and vehicle titles.** Some states allow a home or a vehicle to name a beneficiary. Whether this is available depends on the state. For a deed, [DeedClaim](https://www.deedclaim.com/) prepares them online in many of the states that allow them. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Why it matters
 
@@ -3435,6 +3437,8 @@ A trust only controls property that is actually in it. To move your Texas home i
 
 **Community property.** Texas is a [community property state](learn.html#community-property-states). Married couples often use a joint trust so both halves of their community property are covered.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings such as furniture and jewelry are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust) for each kind of property.
@@ -3539,6 +3543,8 @@ A New York trust is valid only as to the assets transferred into it. Simply list
 
 See [how to fund a living trust](learn.html#how-to-fund-a-living-trust) for each kind of property.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Estate tax
 
 New York has its own estate tax. For deaths in 2026, an estate must file if the federal gross estate plus certain gifts is more than $7,350,000 ([NY Tax Department](https://www.tax.ny.gov/pit/estate/etidx.htm)). A revocable living trust on its own does not reduce estate tax, because you still control the property.
@@ -3616,6 +3622,8 @@ A Michigan trust made on or after April 1, 2010 is revocable unless it expressly
 You sign a new deed from yourself to yourself as trustee and record it with the county register of deeds.
 
 **Your taxable value.** Michigan caps how fast a home's taxable value can rise until it changes hands. A deed into a trust is not a transfer of ownership when you, your spouse or both make the transfer and the trust's only current beneficiaries are you, your spouse or both. That means the move does not uncap your taxable value ([MCL 211.27a](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-211-27a)).
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -3695,6 +3703,8 @@ A Virginia trust can be revoked or amended unless its terms expressly say it is 
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee, and record it with the clerk of the circuit court for the city or county where the home is. Ask the clerk's office about any recording fees and forms before you file.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -3776,6 +3786,8 @@ You can change or revoke a revocable trust the way the trust says. If the trust 
 
 You sign a new deed from yourself to yourself as trustee and record it with the county auditor. A transfer into any revocable trust is a change in form only, so it is exempt from real estate excise tax ([WAC 458-61A-211](https://app.leg.wa.gov/wac/default.aspx?cite=458-61A-211)). You still file the excise tax affidavit claiming the exemption.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -3856,6 +3868,8 @@ You can change or revoke the trust the way it says. If it names no exclusive met
 
 You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is. Ask the register's office about recording fees and forms before you file.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -3929,6 +3943,8 @@ You change or revoke the trust the way it says. If it names no method, you can u
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it at the registry of deeds for the county where the home is. If you have recorded a homestead declaration, ask the registry or an attorney whether you need to record a new one after the transfer, so your homestead protection continues.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -4008,6 +4024,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 
 You sign a new deed from yourself to yourself as trustee and record it with the recorder in the county where the home is. Check with your county auditor that your homestead deduction carries over after the transfer.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -4080,6 +4098,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it in the land records of the county where the home is. Ask the clerk's office about recording requirements and any transfer or recordation tax forms before you file.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -4161,6 +4181,8 @@ You change or revoke the trust the way it says. If it names no method, you can a
 
 You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is. Ask the register's office about the electronic real estate transfer return and any fee exemption before you file.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -4228,6 +4250,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the register of deeds, or the clerk of court in some counties, where the home is. Check with your county assessor that your legal residence assessment carries over after the transfer.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -4300,6 +4324,8 @@ You change or revoke the trust the way it says. If it names no method, you can u
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county where the home is.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -4375,6 +4401,8 @@ You sign a new deed from yourself to yourself as trustee and record it with the 
 
 **Memorandum of trust.** When real estate is transferred to the trust, the trustee files a memorandum of trust with the county clerk where the property is. It states the date the trust was created and the trustee's name. People who buy from the trustee in good faith can then rely on the trustee's authority ([60 O.S. 175.6a](https://oklegislature.gov/OK_Statutes/CompleteTitles/os60.pdf)).
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -4443,6 +4471,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Check with your county assessor that your primary residential exemption carries over after the transfer.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -4516,6 +4546,8 @@ Most people sign their trust in front of a notary so banks and title companies a
 
 You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Ask the recorder's office about the declaration of value and any transfer tax exemption before you file.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -4588,6 +4620,8 @@ You change or revoke the trust the way it says. Unless the trust makes its metho
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Check with your county assessor that your homestead credit carries over after the transfer.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -4663,6 +4697,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 
 You sign a new deed from yourself to yourself as trustee and record it in the county where the home is. Check with your county assessor that your homestead credit carries over after the transfer.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -4735,6 +4771,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -4811,6 +4849,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 
 You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county where the home is.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -4883,6 +4923,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 
 You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is. Check with your county assessor that any homestead exemption carries over after the transfer.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -4953,6 +4995,8 @@ You change or revoke the trust the way it says. If it names no method, you can u
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county commission where the home is. Check with your county assessor that your homestead exemption carries over after the transfer.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -5026,6 +5070,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it at the registry of deeds for the county where the home is. Check with your town assessor that your homestead exemption carries over after the transfer.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -5105,6 +5151,8 @@ You change or revoke the trust the way it says. If it names no method, you deliv
 
 You sign a new deed from yourself to yourself as trustee and record it with the clerk and recorder of the county where the home is.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -5180,6 +5228,8 @@ Changes and revocations follow the same rule: a writing you sign, witnessed by o
 
 You sign a new deed from yourself to yourself as trustee and record it with the recorder of deeds in the county where the home is. Ask the recorder's office about transfer tax forms before you file.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -5247,6 +5297,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the clerk of the town where the home is. Ask the town clerk about the property transfer tax return and any exemption before you file.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -5330,6 +5382,8 @@ Follow the method your trust describes for amendments and revocation, and put ev
 
 You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is. Check with your county assessor that your homeowner's exemption carries over after the transfer.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -5401,6 +5455,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the recorder of the county where the home is.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -5474,6 +5530,8 @@ You change or revoke the trust the way it says. Unless the trust makes its metho
 
 You sign a new deed from yourself to yourself as trustee and record it with the state recorder's office for the district where the home is.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -5544,6 +5602,8 @@ Follow the method your trust describes for amendments and revocation, and put ev
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the register of deeds in the county where the home is.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -5618,6 +5678,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 
 You sign a new deed from yourself to yourself as trustee and record it with the clerk of the county where the home is.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Bank accounts and other property
 
 Your bank or brokerage retitles each account in the trust's name or opens a new trust account. Retirement accounts usually stay in your name with beneficiaries named on them. Belongings are moved with a written assignment. See [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
@@ -5688,6 +5750,8 @@ You change or revoke the trust the way it says. If it names no exclusive method,
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the DC Recorder of Deeds. Ask the Recorder's office about transfer and recordation tax forms, and check that your homestead deduction carries over.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states and DC. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -5844,6 +5908,8 @@ You change or revoke the trust the way it says. If it names no method, you can u
 ## Moving your home into the trust
 
 You sign a new deed from yourself to yourself as trustee and record it with the Bureau of Conveyances. If your home is Land Court registered land, it is filed with the Land Court instead. Check with your county real property assessment office that your home exemption carries over after the transfer.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Bank accounts and other property
 
@@ -8200,6 +8266,8 @@ Texas allows a transfer on death deed. You sign it, have it acknowledged before 
 
 **Community property survivorship agreements.** Married couples can agree in writing that community property passes to the survivor without probate ([Estates Code chapter 112](https://statutes.capitol.texas.gov/docviewer/?docName=ES.ES.112.htm)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Texas online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -8268,6 +8336,8 @@ Probate in New York goes through Surrogate's Court and can take many months. You
 
 New York now allows a transfer on death deed. It must be signed in front of two witnesses, acknowledged before a notary, and recorded with the county clerk before you die. You can revoke it only by recording a revocation ([Real Property Law 424](https://www.nysenate.gov/legislation/laws/RPP/424)).
 
+**Need help with a deed?** For a transfer on death deed in New York, ask a local real estate attorney, since deed rules vary by state and sometimes by county. To move your home into a living trust instead, [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -8333,6 +8403,8 @@ Michigan probate can take months and costs money. You can keep most of your prop
 ## Transfer on death deeds
 
 Michigan has no transfer on death deed law. Many Michigan owners instead use an enhanced life estate deed, often called a lady bird deed, which passes the home at death without probate. Because it is not set out in a statute, have it prepared carefully ([MSU Extension: lady bird deeds](https://www.canr.msu.edu/news/overview-of-lady-bird-deeds-in-michigan)). A living trust is the other common way to keep a Michigan home out of probate.
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares lady bird deeds for Michigan online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -8400,6 +8472,8 @@ Virginia probate starts with qualifying an executor before the circuit court cle
 ## Transfer on death deeds
 
 Virginia allows a transfer on death deed under the Real Property Transfer on Death Act. It must be recorded before you die, and you can revoke it ([Code of Virginia 64.2-621](https://law.lis.virginia.gov/vacode/title64.2/chapter6/section64.2-621/)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Virginia online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -8469,6 +8543,8 @@ Washington probate is usually simpler than in many states, especially with a non
 Washington allows a transfer on death deed. It must be recorded before you die, and you can change or revoke it ([RCW 64.80](https://app.leg.wa.gov/rcw/default.aspx?cite=64.80)).
 
 **Community property agreements.** Married couples and registered domestic partners can sign an agreement that passes community property to the survivor without probate. See [Washington community property agreements](learn.html#washington-community-property-agreements).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Washington online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -8548,6 +8624,8 @@ Property you own with someone as joint tenants with right of survivorship passes
 
 A funded living trust is the most complete way to avoid probate in Tennessee. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Tennessee](learn.html#how-to-make-a-living-trust-in-tennessee) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Which should you use?
 
 - **Bank, brokerage and retirement accounts:** name beneficiaries.
@@ -8613,6 +8691,8 @@ Property you own with someone as joint tenants with right of survivorship passes
 
 A funded living trust is the most complete way to avoid probate in Massachusetts. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Massachusetts](learn.html#how-to-make-a-living-trust-in-massachusetts) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Which should you use?
 
 - **Bank, brokerage and retirement accounts:** name beneficiaries.
@@ -8665,6 +8745,8 @@ Indiana probate can take a year or more. Indiana makes it easy to avoid with tra
 ## Transfer on death deeds
 
 Indiana allows transfer on death deeds and transfer on death designations for other property under its Transfer on Death Property Act. A deed must be recorded before you die ([Indiana Code 32-17-14](https://law.justia.com/codes/indiana/title-32/article-17/chapter-14/)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Indiana online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -8731,6 +8813,8 @@ Maryland probate goes through the Register of Wills and the Orphans' Court. A ne
 ## Transfer on death deeds
 
 Starting October 1, 2026, Maryland allows a transfer on death deed. It must be recorded in the county land records before you die ([Chapter 751 of 2026, HB 738](https://mgaleg.maryland.gov/mgawebsite/legislation/details/hb0738?ys=2026RS)).
+
+**Need help with a deed?** For a transfer on death deed in Maryland, ask a local real estate attorney, since deed rules vary by state and sometimes by county. To move your home into a living trust instead, [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it.
 
 ## Beneficiary designations
 
@@ -8799,6 +8883,8 @@ Wisconsin probate can be formal or informal, but both take time. You can keep mo
 Wisconsin allows a transfer on death deed. It must be recorded before you die ([Wis. Stat. 705.15](https://docs.legis.wisconsin.gov/document/statutes/705.15)).
 
 **Survivorship marital property.** Married couples can hold property as survivorship marital property, which passes to the surviving spouse without probate.
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Wisconsin online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -8878,6 +8964,8 @@ Property you own with someone as joint tenants with right of survivorship passes
 
 A funded living trust is the most complete way to avoid probate in South Carolina. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in South Carolina](learn.html#how-to-make-a-living-trust-in-south-carolina) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Which should you use?
 
 - **Bank, brokerage and retirement accounts:** name beneficiaries.
@@ -8930,6 +9018,8 @@ Oklahoma probate goes through the district court and can take months. Oklahoma l
 ## Transfer on death deeds
 
 Oklahoma allows a transfer on death deed. It must be recorded with the county clerk before you die ([58 O.S. 1252](https://law.justia.com/codes/oklahoma/title-58/section-58-1252/)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Oklahoma online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -8997,6 +9087,8 @@ Oregon probate goes through the circuit court and usually takes at least several
 
 Oregon allows a transfer on death deed. It must be recorded before you die ([ORS 93.948](https://www.oregonlegislature.gov/bills_laws/ors/ors093.html)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Oregon online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -9062,6 +9154,8 @@ Utah probate is often informal, but it still means court filings and waiting. Ut
 ## Transfer on death deeds
 
 Utah allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([Utah Code 75-6-401 and following](https://le.utah.gov/xcode/Title75/Chapter6/C75-6-P4_2019051420190514.pdf)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Utah online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -9130,6 +9224,8 @@ Nevada probate goes through the district court. Nevada's deed upon death and gen
 Nevada allows a deed upon death, its version of a transfer on death deed. It must be recorded before you die ([NRS 111.655 to 111.699](https://www.leg.state.nv.us/NRS/NRS-111.html#NRS111Sec655)).
 
 **Community property with right of survivorship.** Married couples can hold community property with right of survivorship, which passes to the surviving spouse without probate.
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Nevada online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -9209,6 +9305,8 @@ Property you own with someone as joint tenants with right of survivorship passes
 
 A funded living trust is the most complete way to avoid probate in Iowa. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Iowa](learn.html#how-to-make-a-living-trust-in-iowa) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Which should you use?
 
 - **Bank, brokerage and retirement accounts:** name beneficiaries.
@@ -9261,6 +9359,8 @@ Alaska probate goes through the superior court. Alaska's transfer on death deed 
 ## Transfer on death deeds
 
 Alaska allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([AS 13.48](https://www.akleg.gov/basis/statutes.asp#13.48.010)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Alaska online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -9329,6 +9429,8 @@ Arkansas probate goes through the circuit court and can take many months. A bene
 
 Arkansas allows a beneficiary deed, its version of a transfer on death deed. It must be recorded before you die ([Arkansas Code 18-12-608](https://law.justia.com/codes/arkansas/title-18/subtitle-2/chapter-12/subchapter-6/section-18-12-608/)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Arkansas online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -9394,6 +9496,8 @@ Delaware probate goes through the Register of Wills. A new Delaware law lets you
 ## Transfer on death deeds
 
 Delaware allows a transfer on death deed for deaths on or after December 4, 2025. It must be signed before a notary and two witnesses, at least one of whom is not a beneficiary, and recorded with the county recorder of deeds before you die ([25 Del. C. 201 to 221](https://delcode.delaware.gov/title25/c002/index.html)).
+
+**Need help with a deed?** For a transfer on death deed in Delaware, ask a local real estate attorney, since deed rules vary by state and sometimes by county. To move your home into a living trust instead, [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it.
 
 ## Beneficiary designations
 
@@ -9461,6 +9565,8 @@ DC probate goes through the Probate Division of the Superior Court. Beneficiary 
 
 DC allows a transfer on death deed. It must be recorded before you die ([D.C. Code 19-604.01 and following](https://code.dccouncil.gov/us/dc/council/code/sections/19-604.01)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for DC online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -9526,6 +9632,8 @@ Hawaii probate goes through the circuit court and can take a year or more. Hawai
 ## Transfer on death deeds
 
 Hawaii allows a transfer on death deed. It must be recorded before you die ([HRS chapter 527](https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0527/HRS_0527-.htm)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Hawaii online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -9607,6 +9715,8 @@ Property you own with someone as joint tenants with right of survivorship passes
 
 A funded living trust is the most complete way to avoid probate in Idaho. You keep control while you're alive, and your successor trustee transfers everything at your death without court involvement. It only covers property you actually put in it. See [how to make a living trust in Idaho](learn.html#how-to-make-a-living-trust-in-idaho) and [how to fund a living trust](learn.html#how-to-fund-a-living-trust).
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Which should you use?
 
 - **Bank, brokerage and retirement accounts:** name beneficiaries.
@@ -9659,6 +9769,8 @@ Kansas probate goes through the district court. A transfer on death deed and the
 ## Transfer on death deeds
 
 Kansas allows a transfer on death deed. It takes effect only if recorded during your lifetime ([K.S.A. 59-3501](https://www.ksrevisor.gov/statutes/chapters/ch59/059_035_0001.html)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Kansas online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -9726,6 +9838,8 @@ Maine probate goes through the county probate court. Maine's transfer on death d
 
 Maine allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([18-C M.R.S. 6-401 and following](https://legislature.maine.gov/statutes/18-C/title18-Cch6sec0.html)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Maine online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -9792,6 +9906,8 @@ Montana probate goes through the district court. Montana's transfer on death dee
 
 Montana allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([MCA 72-6-401 and following](https://mca.legmt.gov/bills/mca/title_0720/chapter_0060/part_0040/sections_index.html)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Montana online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -9857,6 +9973,8 @@ Nebraska probate goes through the county court. A transfer on death deed and the
 ## Transfer on death deeds
 
 Nebraska allows a transfer on death deed under its Uniform Real Property Transfer on Death Act. It must be recorded before you die ([Neb. Rev. Stat. 76-3401 and following](https://nebraskalegislature.gov/laws/statutes.php?statute=76-3405)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Nebraska online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -9926,6 +10044,8 @@ New Mexico allows a transfer on death deed. It must be recorded before you die (
 
 **Community property matters.** New Mexico is a [community property state](learn.html#community-property-states).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for New Mexico online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -9991,6 +10111,8 @@ North Dakota probate goes through the district court. A transfer on death deed a
 ## Transfer on death deeds
 
 North Dakota allows a transfer on death deed. It must be recorded before you die ([N.D.C.C. chapter 30.1-32.1](https://www.ndlegis.gov/cencode/t30-1c32-1.pdf)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for North Dakota online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -10058,6 +10180,8 @@ South Dakota probate goes through the circuit court. A transfer on death deed an
 
 South Dakota allows a transfer on death deed. It must be recorded before you die ([SDCL 29A-6-401 and following](https://sdlegislature.gov/Statutes/29A-6-403)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for South Dakota online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -10123,6 +10247,8 @@ Vermont probate goes through the Probate Division of the Superior Court. Vermont
 ## Transfer on death deeds
 
 Vermont does not have a transfer on death deed, but it does have an enhanced life estate deed. You keep full ownership and control for life, can sell or change it without the beneficiary's consent, and the property passes at your death without probate ([27 V.S.A. 651 to 660](https://legislature.vermont.gov/statutes/fullchapter/27/006)).
+
+**Need help with a deed?** For an enhanced life estate deed in Vermont, ask a local real estate attorney, since deed rules vary by state and sometimes by county. To move your home into a living trust instead, [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it.
 
 ## Beneficiary designations
 
@@ -10190,6 +10316,8 @@ West Virginia probate goes through the county commission. A transfer on death de
 
 West Virginia allows a transfer on death deed. It must be recorded before you die ([W. Va. Code 36-12](https://code.wvlegislature.gov/36-12/)).
 
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for West Virginia online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
+
 ## Beneficiary designations
 
 Retirement accounts, life insurance and annuities go to the beneficiaries you name, not through probate. You can also add a payable on death beneficiary to bank accounts and a transfer on death beneficiary to brokerage accounts. Keep these up to date, and name a backup.
@@ -10255,6 +10383,8 @@ Wyoming probate goes through the district court. Wyoming's small estate limit is
 ## Transfer on death deeds
 
 Wyoming allows a deed or title that transfers property on death. It must be recorded before you die ([W.S. 2-18-103](https://wyoleg.gov/statutes/compress/title02.pdf)).
+
+**Need a deed for your home?** [DeedClaim](https://www.deedclaim.com/) prepares transfer on death deeds for Wyoming online, as well as deeds that move a home into a living trust. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## Beneficiary designations
 
@@ -10331,6 +10461,8 @@ A trust only controls property that is actually in it, so budget for moving prop
 - **Bank and investment accounts.** Banks usually don't charge to retitle an account.
 
 See [how to put your house in a living trust](learn.html#how-to-put-your-house-in-a-living-trust) for the steps.
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## What it costs to keep a trust
 
@@ -10423,7 +10555,7 @@ You can prepare it yourself in many places, and some counties offer forms. A mis
 
 Tovakin makes the trust, not the deed. Your living trust comes with steps for moving your home and accounts into it.
 
-**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. A local real estate attorney can also help.
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## What changes once your house is in the trust?
 
@@ -10505,6 +10637,8 @@ Many people sign in front of a notary even where it's optional, because banks an
 - **There is no backup.** If your only successor trustee can't serve, a court may have to appoint someone.
 - **It was never updated.** A divorce, a new child or a new home can leave the trust out of date.
 - **There is no will.** A trust doesn't replace a will for everything. See [if you have a trust, do you still need a will?](learn.html#do-you-need-a-will-if-you-have-a-trust)
+
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. Deed rules vary by state and sometimes by county, so a local real estate attorney can also help.
 
 ## When a lawyer is worth it
 
