@@ -6018,6 +6018,7 @@
           : 'Read it over. When your package is finished, you\u2019ll pay once, then download everything.';
       }
       signingHelp();
+      deedReferral();
       reviewBeforePay();
       /* next to the Download button on every document's last screen (28 Oct 2026, Greg) */
       var dlBtn = stepEl.querySelector('[data-pdf]'), dlRow = dlBtn && dlBtn.closest('.actions');
@@ -6278,6 +6279,14 @@
       sheet().then(function (blob) { saveBlob(blob, FILE); msg.textContent = 'Your signing steps are downloading to your Downloads folder.'; })
         .catch(function () { msg.textContent = 'We could not build the signing steps PDF. Please reload the page and try again.'; });
     });
+  }
+  /* a home moves into a trust by a new deed, which Tovakin doesn't make: the living trust's last screen says where to get
+     one (22 Dec 2026, Greg). On the screen only, never in the document or its signing steps. Same words in js/package.js. */
+  function deedReferral() {
+    if (BLANK || (kindKey !== 'trust' && kindKey !== 'trustjoint')) return;
+    var after = stepEl.querySelector('.sign-line, .pkg-sign-note') || stepEl.querySelector('.sum');
+    if (after) after.insertAdjacentHTML('afterend', '<div class="sign-line deed-help"><p><strong>Need a deed to move your home into your trust?</strong> ' +
+      '<a href="https://www.deedclaim.com/" target="_blank" rel="noopener">DeedClaim</a> prepares deeds online for all 50 states. It\u2019s a separate company, and we don\u2019t receive a fee for mentioning it. A local real estate attorney can also help.</p></div>');
   }
   /* the blank template of this document, set to the person's state (never blurred) */
   function blankHref() {

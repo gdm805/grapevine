@@ -98,7 +98,11 @@
     /* the will on its own: the Will Package as the other choice (22 Dec 2026, Greg) */
     (f.plan === 'will' && !paid && !open.length && window.GVUpgrade ? window.GVUpgrade('essentials', household, price) : '') +
     '<h2 class="pkg-sum-h">Your documents</h2><p class="pkg-sum-sub">Choose \u201cCheck or change\u201d to look over a document or change an answer.' + (paid ? ' Each also has its own Download PDF button.' : '') + '</p>' +
-    '<div class="pkg-sum-list">' + rows + '</div></div>';
+    '<div class="pkg-sum-list">' + rows + '</div>' +
+    /* packages with a living trust: where to get the deed for the home (22 Dec 2026, Greg). Same words in js/will.js */
+    (f.docs.some(function (k) { return /^trust(joint)?(:|$)/.test(String(k)); }) ? '<div class="sign-line deed-help"><p><strong>Need a deed to move your home into your trust?</strong> ' +
+      '<a href="https://www.deedclaim.com/" target="_blank" rel="noopener">DeedClaim</a> prepares deeds online for all 50 states. It\u2019s a separate company, and we don\u2019t receive a fee for mentioning it. A local real estate attorney can also help.</p></div>' : '') +
+    '</div>';
 
   /* ---------- Download all: one PDF built from every document ---------- */
   function status(msg, bad) {

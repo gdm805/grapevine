@@ -10416,6 +10416,8 @@ You can prepare it yourself in many places, and some counties offer forms. A mis
 
 Tovakin makes the trust, not the deed. Your living trust comes with steps for moving your home and accounts into it.
 
+**Need a deed to move your home into your trust?** [DeedClaim](https://www.deedclaim.com/) prepares deeds online for all 50 states. It's a separate company, and we don't receive a fee for mentioning it. A local real estate attorney can also help.
+
 ## What changes once your house is in the trust?
 
 Day to day, very little. As trustee of your own revocable trust, you can still live in the home, sell it, refinance it or take it back out.
