@@ -10989,7 +10989,7 @@ If a bank turns down a valid document, the [Consumer Financial Protection Bureau
 
 ## How to cancel one
 
-Put it in writing, sign it the way your state requires, and tell your agent. Then notify every bank or company that has a copy, and ask for the old copies back. If it was recorded with a county, record the cancellation there too. Signing a new power of attorney doesn't always cancel the old one, so the new one should say that it does.
+Put it in writing, sign it the way your state requires, and tell your agent. Then notify every bank or company that has a copy, and ask for the old copies back. If it was recorded with a county, record the cancellation there too. Signing a new power of attorney [doesn't always cancel the old one](https://code.wvlegislature.gov/39b-1-110/), so the new one should say that it does.
 
 ## Frequently asked questions
 
@@ -10999,7 +10999,7 @@ Put it in writing, sign it the way your state requires, and tell your agent. The
 
 **Does it end if I get dementia?** Not if it's durable. But you can't sign a new one once you no longer understand it, so it's worth doing early.
 
-**Can an agent keep acting if they don't know I died?** In many states, something an agent does in good faith before learning of the death can still count. They must stop once they know.
+**Can an agent keep acting if they don't know I died?** In many states, something an agent does in good faith before learning of the death [can still count](https://code.wvlegislature.gov/39b-1-110/). They must stop once they know.
 
 You can read more about [what a power of attorney lets someone do](learn.html#what-a-power-of-attorney-lets-someone-do) or [what one costs](learn.html#how-much-does-a-power-of-attorney-cost).
 
