@@ -56,7 +56,7 @@ window.GV_CA_LDA = { registered: false, county: '', clerkAddress: '', clerkPhone
    Checked on each document's first screen and at checkout (which asks every buyer's state). To open a state,
    delete its line, then update the places that name or count the states: NOT_SERVED in js/learn.js, STATES in
    js/lead-form.js, questions.html, the "30 states and DC" lines (index, living-trust, make-a-will, pet-trust), the
-   state links on index.html and make-a-will.html, and cloudflare/help-chat.js. Then run python3 tools/build_learn.py,
+   state links on index.html, make-a-will.html and living-trust.html, and cloudflare/help-chat.js. Then run python3 tools/build_learn.py,
    which brings back that state's Learn articles (the ones with a "place:" line in learn/articles.js). */
 window.GV_CLOSED_STATES = {
   'California': 'Tovakin isn\u2019t available in California yet. We\u2019re confirming California\u2019s rules for online document services and hope to offer California documents soon.',
