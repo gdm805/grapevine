@@ -21,7 +21,12 @@
      day 5: will or living trust, the differences, and how Tovakin works; then the address is deleted (always
             within 10 days). Every email has a one-click unsubscribe that deletes the address at once.
    Days 2 and 5 are marketing emails, so CAN-SPAM requires a postal address in them: set the variable
-   POSTAL_ADDRESS (e.g. "Tovakin, PO Box 123, City, ST 12345"). Until it is set, only the day-0 email goes out. */
+   POSTAL_ADDRESS (e.g. "Tovakin, PO Box 123, City, ST 12345"). Until it is set, only the day-0 email goes out.
+
+   CUSTOMER RATINGS (24 Dec 2026, Greg) -- POST /rating from js/rating.js (the payment-received page):
+     saves the stars and comments in LEADS as "rating:..." (one per Stripe receipt, kept until deleted by hand) and
+     emails them to NOTIFY_TO. If that email fails, the daily Cron Trigger tries again. Nothing is posted anywhere
+     automatically. The receipt number isn't checked here: look it up in Stripe before posting a comment. */
 const ALLOWED = ['https://www.tovakin.com', 'https://tovakin.com'];
 const SITE = 'https://www.tovakin.com/';
 const PAGES = { will: 'will.html', trust: 'trust.html' };
@@ -127,6 +132,26 @@ function checklistLetter(lead, workerUrl, step, env) {
     '<p>Questions? Just reply to this email.</p><p>Tovakin<br>support@tovakin.com</p>' + foot + '</div>' };
 }
 
+/* ---- customer ratings ---- */
+function ratingLetter(r) {
+  const row = (k, v) => '<p><strong>' + k + ':</strong> ' + esc(v).replace(/\n/g, '<br>') + '</p>';
+  return {
+    subject: 'New customer rating: ' + r.stars + ' of 5 stars',
+    html: '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:560px">' +
+      row('Rating', r.stars + ' of 5 stars') + row('Liked', r.liked || '(blank)') + row('Disliked', r.disliked || '(blank)') +
+      row('OK to post publicly', r.mayPost ? 'YES, as ' + r.name + ', ' + r.state : 'NO, keep this private') +
+      (r.free ? row('Note', 'This order was free. If you post the comment, it must say "Received free access".') : '') +
+      row('Stripe receipt', r.session) +
+      '<p style="font-size:13px;color:#777">Look the receipt up in Stripe before posting a comment, and post the words exactly as written.</p></div>'
+  };
+}
+async function mailRating(env, key, r, token) {
+  if (!env.NOTIFY_TO || /^support@/i.test(env.NOTIFY_TO)) throw new Error('NOTIFY_TO is not set');
+  const m = ratingLetter(r);
+  await sendMail(env, token || await graphToken(env), env.NOTIFY_TO, m.subject, m.html);
+  await env.LEADS.put(key, JSON.stringify(r), { metadata: { emailed: true } });
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
@@ -166,6 +191,27 @@ export default {
         return json({ error: 'send' }, 502, origin);
       }
       await env.LEADS.put('lead:' + lead.id, JSON.stringify(lead), { expirationTtl: 10 * 86400 });
+      return json({ ok: true }, 200, origin);
+    }
+    if (request.method === 'POST' && url.pathname === '/rating') {
+      if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
+      if (!env.LEADS) return json({ error: 'setup' }, 500, origin);
+      let b = {}; try { b = await request.json() || {}; } catch (e) { /* bad json */ }
+      const text = (v, max) => String(v == null ? '' : v).trim().slice(0, max);
+      const session = String(b.session || ''), stars = Number(b.stars), mayPost = b.mayPost === true;
+      if (!/^cs_(test|live)_[A-Za-z0-9]{10,200}$/.test(session) || ![1, 2, 3, 4, 5].includes(stars)) return json({ error: 'rating' }, 400, origin);
+      const r = { stars, liked: text(b.liked, 1000), disliked: text(b.disliked, 1000), mayPost,
+        name: mayPost ? text(b.name, 40) : '', state: mayPost ? text(b.state, 40) : '', free: b.free === true, session, at: new Date().toISOString() };
+      if (mayPost && (!r.name || !r.state)) return json({ error: 'name' }, 400, origin);
+      const ipR = 'ipr:' + await sha((request.headers.get('CF-Connecting-IP') || '') + new Date().toISOString().slice(0, 13));
+      const c = parseInt(await env.LEADS.get(ipR), 10) || 0;
+      if (c >= 5) return json({ error: 'busy' }, 429, origin);
+      await env.LEADS.put(ipR, String(c + 1), { expirationTtl: 3700 });
+      /* one rating per order: a repeat just gets OK */
+      const key = 'rating:' + await sha(session);
+      if (await env.LEADS.get(key)) return json({ ok: true }, 200, origin);
+      await env.LEADS.put(key, JSON.stringify(r), { metadata: { emailed: false } });
+      try { await mailRating(env, key, r); } catch (e) { console.log('rating email failed, will retry daily', String(e)); }
       return json({ ok: true }, 200, origin);
     }
     if (request.method !== 'POST' || url.pathname !== '/save') return json({ error: 'not found' }, 404, origin);
@@ -234,6 +280,20 @@ export default {
           await sendMail(env, token, lead.email, m.subject, m.html);
         } catch (e) { console.log('reminder failed', String(e)); continue; }
         await env.LEADS.delete(k.name);
+      }
+    } while (cursor);
+
+    /* customer ratings whose email to Greg didn't go through */
+    cursor = undefined;
+    do {
+      const page = await env.LEADS.list({ prefix: 'rating:', cursor });
+      cursor = page.list_complete ? null : page.cursor;
+      for (const k of page.keys) {
+        if (k.metadata && k.metadata.emailed) continue;
+        try {
+          token = token || await graphToken(env);
+          await mailRating(env, k.name, JSON.parse(await env.LEADS.get(k.name)), token);
+        } catch (e) { console.log('rating email failed', String(e)); }
       }
     } while (cursor);
   }

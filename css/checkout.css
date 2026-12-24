@@ -112,3 +112,30 @@
 /* refund policy line above the Terms checkbox (shown before payment) */
 .refund-note { margin: 4px 0 10px; padding: 10px 14px; border-left: 3px solid var(--grape); background: var(--white); font: 400 14px/1.5 var(--sans); color: var(--ink); }
 .refund-note strong { font-weight: 700; }
+
+/* the customer rating box on the payment-received page (js/rating.js) */
+.rate-card { max-width: 520px; margin: 40px auto 0; padding: clamp(22px, 4vw, 32px); border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--white); box-shadow: var(--shadow-card); text-align: center; }
+.rate-card:focus { outline: none; }
+.rate-card h2 { font-size: 26px; }
+.rate-card [hidden] { display: none; }
+.rate-lead { margin-top: 6px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); }
+.rate-stars { display: flex; justify-content: center; gap: 2px; margin: 14px 0 0; padding: 0; border: 0; }
+.rate-star { position: relative; display: block; padding: 5px; border-radius: 8px; cursor: pointer; }
+.rate-star input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.rate-star svg { display: block; width: 38px; height: 38px; fill: var(--white); stroke: var(--field-line); stroke-width: 1.5; stroke-linejoin: round; }
+.rate-star.on svg { fill: #f5a623; stroke: #b87400; }
+.rate-star:focus-within { outline: 3px solid var(--grape); }
+.rate-word { min-height: 1.5em; font-size: 15px; line-height: 1.5; color: var(--ink-mute); }
+.rate-more { display: grid; gap: 8px; margin-top: 16px; text-align: left; }
+.rate-more label { font-size: 15.5px; font-weight: 600; line-height: 1.4; }
+.rate-more label > span { font-weight: 400; }
+.rate-who label { display: block; margin-bottom: 8px; }
+.rate-input { display: block; width: 100%; min-height: 48px; padding: 11px 14px; border: 1.5px solid var(--field-line); border-radius: 10px; background: var(--white); color: var(--ink); font: 400 16px/1.45 var(--sans); }
+textarea.rate-input { resize: vertical; margin-bottom: 8px; }
+.rate-more .rate-ok { display: flex; gap: 12px; align-items: flex-start; margin: 8px 0; padding: 14px; border-radius: var(--r-md); background: var(--grape-tint); cursor: pointer; }
+.rate-ok input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--grape); }
+.rate-who { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 8px; }
+.rate-fine { font-size: 13.5px; line-height: 1.5; color: var(--ink-mute); }
+.rate-msg { font-size: 14.5px; color: #b3261e; }
+.rate-msg:empty { display: none; }
+@media (max-width: 480px) { .rate-who { grid-template-columns: 1fr; } }

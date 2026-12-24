@@ -162,5 +162,7 @@
       '</div>' +
       '<p class="paid-note"><strong>Save your files right away.</strong> Your purchase is remembered only in this browser on this device. If you switch devices or clear your browser data, email support@tovakin.com with your Stripe receipt and we’ll help you get back in.</p>' +
       '</div>';
+    /* the 1 to 5 star rating box (js/rating.js), only for payments Stripe has confirmed */
+    if (verified && window.GVRating) window.GVRating.show(root.querySelector('.paid-card'), { session: session, free: wasFree });
   }
 })();
