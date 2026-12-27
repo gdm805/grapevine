@@ -70,22 +70,36 @@ async function sendMail(env, token, to, subject, html) {
   });
   if (r.status !== 202) throw new Error('sendMail ' + r.status + ' ' + (await r.text()).slice(0, 200));
 }
+/* THE LOOK OF EVERY CUSTOMER EMAIL (27 Dec 2026): the logo on top, the message, "Tovakin Team", then the same company
+   wording as the support@ signature in Outlook. note = the small print for that one email (why they got it, how to stop).
+   If the company wording changes, change it here and in the Outlook signature. */
+const COMPANY = 'Tovakin is a service of Grapevine Docs LLC, a Washington limited liability company. Tovakin is not a law firm and does not give legal advice. ' +
+  'We will never ask you to email a password, a full card number or a Social Security number.';
+function frame(body, note) {
+  return '<div style="background:#eef2f8;padding:24px 12px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222">' +
+    '<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" width="100%" style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:12px">' +
+    '<tr><td align="center" bgcolor="#ffffff" style="padding:32px 24px 12px;border-radius:12px 12px 0 0">' +
+    '<a href="' + SITE + '"><img src="' + SITE + 'images/tovakin-email-logo.png" width="300" alt="Tovakin" style="display:block;width:300px;max-width:100%;height:auto;border:0;font:bold 34px Arial,sans-serif;color:#17181c"></a></td></tr>' +
+    '<tr><td style="padding:12px 28px 28px">' + body +
+    '<p style="margin:0 0 16px">Tovakin Team<br><a href="' + SITE + '" style="color:#2f6fdb">www.tovakin.com</a><br><a href="mailto:support@tovakin.com" style="color:#2f6fdb">support@tovakin.com</a></p>' +
+    '<p style="margin:0 0 8px;font-size:12px;color:#666">' + note + '</p>' +
+    '<p style="margin:0;font-size:12px;color:#666">' + COMPANY + '</p></td></tr></table></div>';
+}
 function letter(lead, workerUrl, reminder) {
   const link = SITE + PAGES[lead.doc] + '?utm_source=email&utm_medium=' + (reminder ? 'reminder' : 'savelater');
   const stop = workerUrl + '/stop?id=' + lead.id;
   const name = NAMES[lead.doc];
   return {
     subject: reminder ? 'Your ' + name + ' is waiting for you' : 'Your link back to your ' + name,
-    html: '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:560px">' +
-      '<p>Hi,</p>' +
+    html: frame('<p>Hi,</p>' +
       (reminder ? '<p>Just a reminder that your ' + name + ' on Tovakin is saved and ready when you are.</p>'
                 : '<p>Here is your link to pick up your ' + name + ' where you left off.</p>') +
       '<p><a href="' + esc(link) + '" style="display:inline-block;background:#2f6fdb;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Continue my ' + name + '</a></p>' +
       '<p>Your answers are saved in the browser you started in, so open the link on that same device and browser. ' +
       'It\'s free to finish and read your whole document; you pay only when you download it, and every purchase has a 30-day money-back guarantee.</p>' +
-      '<p>Questions? Just reply to this email.</p><p>Tovakin<br>support@tovakin.com</p>' +
-      '<p style="font-size:12px;color:#777">You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : 'We\'ll send one reminder in two days. ') +
-      '<a href="' + esc(stop) + '" style="color:#777">Don\'t email me again</a>. Grapevine Docs LLC, Washington.</p></div>'
+      '<p>Questions? Just reply to this email.</p>',
+      'You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : 'We\'ll send one reminder in two days. ') +
+      '<a href="' + esc(stop) + '" style="color:#666">Don\'t email me again</a>.')
   };
 }
 
@@ -130,12 +144,10 @@ function checklistLetter(lead, workerUrl, step, env) {
       '<p><a href="' + esc(u('pricing.html', 2)) + '" style="' + BTN + '">See documents and prices</a></p>' + saleLine(Date.now()) +
       '<p>This is the last email in this series.</p>';
   }
-  const foot = '<p style="font-size:12px;color:#777">You asked for the Will and Trust Checklist at tovakin.com. ' +
-    'Tovakin is not a law firm and does not give legal advice. ' +
-    '<a href="' + esc(stop) + '" style="color:#777">Unsubscribe</a> (one click; we delete your address).' +
-    (env.POSTAL_ADDRESS ? '<br>' + esc(env.POSTAL_ADDRESS) : '') + '</p>';
-  return { subject, html: '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:560px">' + body +
-    '<p>Questions? Just reply to this email.</p><p>Tovakin<br>support@tovakin.com</p>' + foot + '</div>' };
+  const note = 'You asked for the Will and Trust Checklist at tovakin.com. ' +
+    '<a href="' + esc(stop) + '" style="color:#666">Unsubscribe</a> (one click; we delete your address).' +
+    (env.POSTAL_ADDRESS ? '<br>' + esc(env.POSTAL_ADDRESS) : '');
+  return { subject, html: frame(body + '<p>Questions? Just reply to this email.</p>', note) };
 }
 
 /* ---- thank-you email after a purchase ---- */
@@ -156,11 +168,7 @@ function thanksLetter(order) {
   const P = '<p style="margin:0 0 16px">';
   return {
     subject: 'Open your Tovakin documents',
-    html: '<div style="background:#eef2f8;padding:24px 12px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#222">' +
-      '<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" width="100%" style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:12px">' +
-      '<tr><td align="center" bgcolor="#ffffff" style="padding:32px 24px 12px;border-radius:12px 12px 0 0">' +
-      '<a href="' + SITE + '"><img src="' + SITE + 'images/tovakin-email-logo.png" width="300" alt="Tovakin" style="display:block;width:300px;max-width:100%;height:auto;border:0;font:bold 34px Arial,sans-serif;color:#17181c"></a></td></tr>' +
-      '<tr><td style="padding:12px 28px 28px">' +
+    html: frame(
       P + 'Hi' + (name ? ' ' + esc(name) : '') + ',</p>' +
       P + 'Thank you for your purchase. We know these documents matter to you and your family, and we appreciate you choosing Tovakin.</p>' +
       '<p style="margin:24px 0;text-align:center"><a href="' + open + '" style="' + BTN + ';font-size:18px;padding:16px 32px">Open my documents</a></p>' +
@@ -169,10 +177,8 @@ function thanksLetter(order) {
       P + '<strong>Before you sign,</strong> read the <a href="' + SITE + 'signing.html">signing steps</a>. Each document has its own, such as who must be there when you sign.</p>' +
       P + 'Keep this email, and please don\'t forward it. Anyone with the button can use your purchase.</p>' +
       P + 'If you have a question or something isn\'t right, just reply to this email.</p>' +
-      P + 'Tovakin Team<br>support@tovakin.com</p>' +
-      '<p style="margin:0 0 16px;font-size:14px">How did it go? Good or bad, <a href="' + esc(SITE + 'rate.html?session_id=' + encodeURIComponent(order.session)) + '">your honest star rating</a> helps us improve.</p>' +
-      '<p style="margin:0;font-size:12px;color:#666">You\'re getting this one email because you bought from tovakin.com. Your receipt comes separately. ' +
-      'Tovakin is not a law firm and does not give legal advice.</p></td></tr></table></div>'
+      '<p style="margin:0 0 16px">How did it go? Good or bad, <a href="' + esc(SITE + 'rate.html?session_id=' + encodeURIComponent(order.session)) + '">your honest star rating</a> helps us improve.</p>',
+      'You\'re getting this one email because you bought from tovakin.com. Your receipt comes separately.')
   };
 }
 async function sendThanks(request, env) {
