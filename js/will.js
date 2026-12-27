@@ -6392,6 +6392,8 @@
       if (dlRow && !stepEl.querySelector('.buy-disclaimer')) dlRow.insertAdjacentHTML('afterend', '<p class="buy-disclaimer"><strong>Tovakin is not a law firm.</strong> This document is not a substitute for the advice of an attorney.</p>');
       /* PRINT AND MAIL (5 Dec 2026, Greg): a single paid document gets "We print it and mail it" under Download;
          inside a package it lives on the package summary instead (js/mailorder.js) */
+      /* EMAIL ME A LINK (27 Dec 2026, Greg): a single paid document (js/email-docs.js) */
+      if (dlRow && !inFlow && paidUp() && !closedState() && window.GVEmailDocs) window.GVEmailDocs.add(stepEl.querySelector('.buy-disclaimer') || dlRow, kindKey, function () { return window.GVExport.pdf(docBlocks(), exportOptions()); }, caGate);
       if (dlRow && !inFlow && paidUp() && !closedState()) withMail(function () {
         if (!window.GVMail.on() || stepEl.querySelector('[data-mail-box]')) return;
         var after = stepEl.querySelector('.buy-disclaimer') || dlRow;

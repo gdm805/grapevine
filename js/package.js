@@ -223,6 +223,10 @@
       if (window.GVCaConsent && window.GVCaConsent.needed()) window.GVCaConsent.require(fn); else fn();
     });
   });
+  /* EMAIL ME A LINK (27 Dec 2026, Greg): above "We print it and mail it", once paid (js/email-docs.js) */
+  if (paid && window.GVEmailDocs) window.GVEmailDocs.add(root.querySelector('.pkg-save'), f.plan, function () { return buildPackage().then(function (r) { return r.blob; }); }, function (fn) {
+    if (window.GVCaConsent && window.GVCaConsent.needed()) window.GVCaConsent.require(fn); else fn();
+  });
   function sheetPartsFrom(out) {
     return out.map(function (r, i) { return { label: F.labelFor(f.docs[i]), html: r && r.signing }; })
       .filter(function (p, i) { return p.html && done.indexOf(f.docs[i]) > -1; });

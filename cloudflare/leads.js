@@ -33,6 +33,20 @@
      this Worker over a private Cloudflare "service binding" (never over the public internet: see THANKS_HOST). This
      Worker sends the email and remembers only a scrambled receipt number ("thanks:...", 90 days), so nobody is
      thanked twice. Edit the wording in thanksLetter below. */
+/* EMAILED DOCUMENTS (27 Dec 2026, Greg) -- /docs/... from js/email-docs.js and js/my-documents.js:
+     a customer who has paid can ask for a link to their finished PDF. They must tick the consent box first.
+     - The PDF is encrypted before it is stored. The key is in the emailed link and nowhere else, so the stored file
+       can't be opened from the Cloudflare dashboard.
+     - The link goes only to the email address on the Stripe order, never to one typed on the page.
+     - It stops working after DOCS_HOURS; the 15-minute Cron Trigger deletes the file. "Delete my copy now" is on the page.
+     - A record that they agreed (a scrambled receipt number, the date and the wording's version) is kept 2 years.
+     Setup: R2 bucket "tovakin-doc-links" bound as DOCS, with a lifecycle rule deleting objects after 3 days (a
+     backstop); service binding CHECK to grapevine-payment-check; a second Cron Trigger, exactly DOCS_CRON below.
+     The wording is in js/email-docs.js; privacy.html section 2 says the same. Change them together. */
+const DOCS_HOURS = 48;
+const DOCS_CRON = '*/15 * * * *';
+const DOCS_MAX = 25 * 1024 * 1024;
+const DOCS_A_DAY = 5;   /* per order */
 const ALLOWED = ['https://www.tovakin.com', 'https://tovakin.com'];
 const SITE = 'https://www.tovakin.com/';
 const PAGES = { will: 'will.html', trust: 'trust.html' };
@@ -46,7 +60,7 @@ const STATE_BY_SLUG = Object.fromEntries(STATES.map(n => [n.toLowerCase().replac
 const PDF = SITE + 'free/tovakin-will-and-trust-checklist.pdf';
 
 function cors(origin) {
-  return { 'Access-Control-Allow-Origin': ALLOWED.includes(origin) ? origin : ALLOWED[0], 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Vary': 'Origin' };
+  return { 'Access-Control-Allow-Origin': ALLOWED.includes(origin) ? origin : ALLOWED[0], 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type, X-Tovakin-Session, X-Tovakin-Agree', 'Vary': 'Origin' };
 }
 function json(obj, status, origin) { return new Response(JSON.stringify(obj), { status, headers: { 'Content-Type': 'application/json', ...cors(origin) } }); }
 function rid() { const b = crypto.getRandomValues(new Uint8Array(12)); return [...b].map(x => x.toString(16).padStart(2, '0')).join(''); }
@@ -202,6 +216,94 @@ async function sendThanks(request, env) {
   return reply({ ok: true }, 200);
 }
 
+/* ---- emailed documents ---- */
+const enc = new TextEncoder();
+async function hash(s) { return new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(s))); }
+function hex(b) { return [...b].map(x => x.toString(16).padStart(2, '0')).join(''); }
+async function docKeys(t) {
+  return { file: 'docs/' + hex(await hash('file:' + t)), key: await crypto.subtle.importKey('raw', await hash('key:' + t), 'AES-GCM', false, ['encrypt', 'decrypt']) };
+}
+function docsLetter(name, link, until) {
+  const when = new Date(until).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' Pacific time';
+  const P = '<p style="margin:0 0 16px">';
+  return {
+    subject: 'Your Tovakin documents are ready to download',
+    html: frame(P + 'Hi' + (name ? ' ' + esc(name) : '') + ',</p>' +
+      P + 'Here is the link you asked for. It opens a page where you can download your documents as a PDF, on any phone or computer.</p>' +
+      '<p style="margin:24px 0;text-align:center"><a href="' + esc(link) + '" style="' + BTN + ';font-size:18px;padding:16px 32px">Get my documents</a></p>' +
+      P + '<strong>The link works until ' + esc(when) + '.</strong> Then it stops working and we delete our copy. Save the PDF before then.</p>' +
+      P + '<strong>Please don\'t forward this email.</strong> Anyone with the link can open your documents until it expires. You can delete our copy sooner on the same page.</p>' +
+      P + '<strong>Before you sign,</strong> read the <a href="' + SITE + 'signing.html">signing steps</a>.</p>' +
+      P + 'If you didn\'t ask for this, reply to this email and we\'ll help.</p>',
+      'You\'re getting this email because you asked for a link to your documents at tovakin.com.')
+  };
+}
+async function docsRequest(request, env, url, origin) {
+  if (!env.DOCS || !env.LEADS) return json({ error: 'setup' }, 500, origin);
+  const t = url.searchParams.get('t') || '', goodT = /^[a-f0-9]{64}$/.test(t);
+
+  if (request.method === 'POST' && url.pathname === '/docs/send') {
+    if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
+    if (!env.CHECK || !env.MS_CLIENT_SECRET) return json({ error: 'setup' }, 500, origin);
+    const agree = request.headers.get('X-Tovakin-Agree') || '', session = request.headers.get('X-Tovakin-Session') || '';
+    if (!/^v\d{1,3}$/.test(agree)) return json({ error: 'consent' }, 400, origin);
+    if (!/^cs_(test|live)_[A-Za-z0-9]{10,200}$/.test(session)) return json({ error: 'session' }, 400, origin);
+    if (Number(request.headers.get('Content-Length') || 0) > DOCS_MAX) return json({ error: 'too large' }, 413, origin);
+    const who = await (await env.CHECK.fetch('https://payment-check.internal/?session_id=' + session)).json().catch(() => ({}));
+    if (!who.ok) return json({ error: 'not_paid' }, 402, origin);
+    if (!/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(who.email || '')) return json({ error: 'no_email' }, 409, origin);
+    const order = hex(await hash('order:' + session)).slice(0, 32), now = Date.now();
+    const dayK = 'docsday:' + order + ':' + new Date(now).toISOString().slice(0, 10), n = parseInt(await env.LEADS.get(dayK), 10) || 0;
+    if (n >= DOCS_A_DAY) return json({ error: 'busy' }, 429, origin);
+    const body = await request.arrayBuffer();
+    if (body.byteLength > DOCS_MAX) return json({ error: 'too large' }, 413, origin);
+    if (String.fromCharCode(...new Uint8Array(body.slice(0, 5))) !== '%PDF-') return json({ error: 'not a pdf' }, 400, origin);
+    await env.LEADS.put(dayK, String(n + 1), { expirationTtl: 2 * 86400 });
+
+    const token = hex(crypto.getRandomValues(new Uint8Array(32))), k = await docKeys(token), iv = crypto.getRandomValues(new Uint8Array(12));
+    const until = now + DOCS_HOURS * 3600000;
+    /* only one copy per order: asking again replaces the last one, and its link stops working */
+    const lastK = 'docslast:' + order, last = await env.LEADS.get(lastK);
+    if (last) await env.DOCS.delete(last);
+    await env.DOCS.put(k.file, await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, k.key, body), { customMetadata: { until: String(until), iv: hex(iv) } });
+    await env.LEADS.put(lastK, k.file, { expirationTtl: DOCS_HOURS * 3600 });
+    await env.LEADS.put('docsagreed:' + order + ':' + now, JSON.stringify({ at: new Date(now).toISOString(), wording: agree }), { expirationTtl: 730 * 86400 });
+    try {
+      const m = docsLetter(firstName(who.name), SITE + 'my-documents.html#' + token, until);
+      await sendMail(env, await graphToken(env), who.email, m.subject, m.html);
+    } catch (e) {
+      console.log('document link email failed', String(e));
+      await env.DOCS.delete(k.file);
+      return json({ error: 'send' }, 502, origin);
+    }
+    return json({ ok: true, to: who.email.replace(/^(.)[^@]*/, '$1•••'), until }, 200, origin);
+  }
+
+  if (!goodT) return json({ error: 'gone' }, 410, origin);
+  const k = await docKeys(t);
+  if (request.method === 'POST' && url.pathname === '/docs/delete') { await env.DOCS.delete(k.file); return json({ ok: true }, 200, origin); }
+  if (request.method !== 'GET') return json({ error: 'not found' }, 404, origin);
+  const info = await env.DOCS.head(k.file), until = info ? Number(info.customMetadata.until) : 0;
+  if (!info || Date.now() >= until) { if (info) await env.DOCS.delete(k.file); return json({ error: 'gone' }, 410, origin); }
+  if (url.pathname === '/docs/info') return json({ ok: true, until }, 200, origin);
+  if (url.pathname === '/docs/file') {
+    const o = await env.DOCS.get(k.file);
+    const iv = new Uint8Array(o.customMetadata.iv.match(/../g).map(x => parseInt(x, 16)));
+    const pdf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, k.key, await o.arrayBuffer());
+    return new Response(pdf, { headers: { 'Content-Type': 'application/pdf', 'Content-Disposition': 'attachment; filename="Tovakin-Documents.pdf"', 'Cache-Control': 'no-store, private', 'Referrer-Policy': 'no-referrer', 'X-Robots-Tag': 'noindex' } });
+  }
+  return json({ error: 'not found' }, 404, origin);
+}
+async function purgeDocs(env) {
+  if (!env.DOCS) return;
+  let cursor;
+  do {
+    const page = await env.DOCS.list({ prefix: 'docs/', cursor, include: ['customMetadata'] });
+    for (const o of page.objects) if (!(Number((o.customMetadata || {}).until) > Date.now())) await env.DOCS.delete(o.key);
+    cursor = page.truncated ? page.cursor : null;
+  } while (cursor);
+}
+
 /* ---- customer ratings ---- */
 function ratingLetter(r) {
   const row = (k, v) => '<p><strong>' + k + ':</strong> ' + esc(v).replace(/\n/g, '<br>') + '</p>';
@@ -228,6 +330,8 @@ export default {
     const url = new URL(request.url), base = url.origin;
     if (url.hostname === THANKS_HOST) return request.method === 'POST' && url.pathname === '/thanks' ? sendThanks(request, env) : json({ error: 'not found' }, 404, origin);
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
+
+    if (url.pathname.startsWith('/docs/')) return docsRequest(request, env, url, origin);
 
     if (request.method === 'GET' && url.pathname === '/stop') {
       const id = (url.searchParams.get('id') || '').replace(/[^a-f0-9]/g, '');
@@ -321,6 +425,8 @@ export default {
   /* daily: save-for-later -- one reminder to each address saved 2+ days ago, then delete it;
      free checklist -- the day-2 and day-5 emails */
   async scheduled(event, env) {
+    await purgeDocs(env);
+    if (event.cron === DOCS_CRON) return;   /* the 15-minute run only deletes expired documents */
     if (!env.LEADS || !env.MS_CLIENT_SECRET) return;
     const base = env.WORKER_URL || 'https://tovakin-leads.gdm805.workers.dev';
     let token = null, cursor;

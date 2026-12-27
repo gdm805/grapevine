@@ -74,8 +74,14 @@ var DOC_TIER = { contacts: 19, schedulea: 19, dementia: 29, petrust: 79, todd: 7
 
 /* ---------- nothing below here needs editing ---------- */
 
+/* EMAILED DOCUMENTS (27 Dec 2026): the "tovakin-leads" program asks here, over a private service binding, for the email
+   address on a paid order. Requests from the internet always arrive under the Worker's real address, never this
+   made-up one, so nobody outside can look up a customer's email. */
+var BUYER_HOST = 'payment-check.internal';
+
 export default {
   async fetch(request, env) {
+    var wantsBuyer = new URL(request.url).hostname === BUYER_HOST;
     var origin = request.headers.get('Origin') || '';
     var cors = {
       'Access-Control-Allow-Origin': ALLOWED_SITES.indexOf(origin) > -1 ? origin : ALLOWED_SITES[0],
@@ -116,6 +122,8 @@ export default {
       if (SINGLE_DOCS.indexOf(parts[2]) > -1) doc = parts[2];
       if (doc && (DOC_TIER[doc] || 49) !== (sold.tier || 49)) return reply({ ok: false, reason: 'wrong_document' }, 402);
     }
+
+    if (wantsBuyer) return reply({ ok: true, plan: sold.plan, email: (s.customer_details || {}).email || '', name: (s.customer_details || {}).name || '' });
 
     /* free = paid $0 with a 100%-off code (beta testers); the site then retires that browser's beta discount */
     return reply({ ok: true, plan: sold.plan, household: sold.household, doc: doc, session: session, free: s.amount_total === 0 });
