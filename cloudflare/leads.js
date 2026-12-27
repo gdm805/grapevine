@@ -169,7 +169,7 @@ function thanksLetter(order) {
       P + '<strong>Before you sign,</strong> read the <a href="' + SITE + 'signing.html">signing steps</a>. Each document has its own, such as who must be there when you sign.</p>' +
       P + 'Keep this email, and please don\'t forward it. Anyone with the button can use your purchase.</p>' +
       P + 'If you have a question or something isn\'t right, just reply to this email.</p>' +
-      P + 'Greg<br>Tovakin<br>support@tovakin.com</p>' +
+      P + 'Tovakin Team<br>support@tovakin.com</p>' +
       '<p style="margin:0 0 16px;font-size:14px">How did it go? Good or bad, <a href="' + esc(SITE + 'rate.html?session_id=' + encodeURIComponent(order.session)) + '">your honest star rating</a> helps us improve.</p>' +
       '<p style="margin:0;font-size:12px;color:#666">You\'re getting this one email because you bought from tovakin.com. Your receipt comes separately. ' +
       'Tovakin is not a law firm and does not give legal advice.</p></td></tr></table></div>'
