@@ -26,7 +26,12 @@
     /* the transfer on death deed (14 Dec 2026) */
     owner1: 'owner’s full name', owner2: 'second owner’s full name', owner1_address: 'owner’s mailing address', owner2_address: 'second owner’s mailing address', owners_text: 'owner’s full name',
     prop_county: 'county where the property is', legal_para: 'legal description of the property', ben_line: 'beneficiary’s full name and mailing address', alt_line: 'backup beneficiary’s full name and mailing address',
-    return_name: 'name', return_address: 'mailing address'
+    return_name: 'name', return_address: 'mailing address',
+    /* the minor travel and medical authorization */
+    child_dob: 'date of birth', child_address: 'child’s home address', p1: 'parent’s full name', p1_contact: 'phone and email', p1_address: 'address', p1_phone: 'phone',
+    p2: 'second parent’s full name', p2_contact: 'phone and email', p2_address: 'address', p2_phone: 'phone', adult: 'adult’s full name', adult_rel: 'relationship', adult_phone: 'phone', adult_address: 'address',
+    depart: 'departure date', 'return': 'return date', travel_end: 'return date plus 7 days', medical_end: 'end date', caregiver_rel: 'relationship', caregiver_phone: 'phone', caregiver_address: 'address',
+    backup: 'backup’s full name', backup_rel: 'relationship', backup_phone: 'phone', backup_address: 'address', block_signers: 'names of the people signing', block_doc: 'document title', one_reason_travel: 'reason', one_reason_medical: 'reason'
   };
   var MARK = { fill: '\u0001', close: '\u0002', blank: '\u0003', refOpen: '\u0004', refClose: '\u0005', drop: '\u0006', ans: '\u0007' };
   /* MARK.ans tags each line that is in the document because of an answer (an optional [[if]], or [[each]]), so the unpaid
@@ -162,7 +167,9 @@
     petrust: { name: 'name', county: 'county', state: 'state', ageOk: 'ageOk', freeOk: 'freeOk' },
     trustamend: { name: 'name1', name2: 'name2', county: 'county', state: 'state', ageOk: 'ageOk', freeOk: 'freeOk' },
     codicil: { name: 'name', county: 'county', state: 'state', ageOk: 'ageOk', freeOk: 'freeOk' },
-    todd: { name: 'name', ageOk: 'ageOk', freeOk: 'freeOk' }
+    todd: { name: 'name', ageOk: 'ageOk', freeOk: 'freeOk' },
+    /* no state here: this document asks the CHILD's home state, which can differ from the parent's */
+    minortravel: { name: 'name', address: 'address', phone: 'phone' }
   };
   function readProfile() {
     try { return JSON.parse(localStorage.getItem(PROFILE_KEY) || '{}') || {}; } catch (e) { return {}; }
@@ -641,7 +648,7 @@
           return MARK.fill + v + MARK.close;
         }).split('\n').filter(function (l) { return l.indexOf(MARK.drop) < 0; }).join('\n');
       } else if (n.t === 'include') {
-        var sh = (window.DPOA_SHARED || {})[n.k] || (window.TRUST_SHARED || {})[n.k] || (window.CERT_SHARED || {})[n.k] || (window.AFFIDAVIT_SHARED || {})[n.k] || (window.FINALWISHES_SHARED || {})[n.k] || (window.ASSIGNMENT_SHARED || {})[n.k];
+        var sh = (window.DPOA_SHARED || {})[n.k] || (window.TRUST_SHARED || {})[n.k] || (window.CERT_SHARED || {})[n.k] || (window.AFFIDAVIT_SHARED || {})[n.k] || (window.FINALWISHES_SHARED || {})[n.k] || (window.ASSIGNMENT_SHARED || {})[n.k] || (window.MINORTRAVEL_SHARED || {})[n.k.replace(/^minortravel_/, '')];
         if (sh) out += '\n\n' + renderNodes(parseTemplate(sh).nodes, scope) + '\n\n';
       } else if (n.t === 'tail') {
         out += renderNodes(scope.__tail || [], scope);
@@ -817,6 +824,8 @@
     var lines = [];
     for (var i = 0; i < blocks.length && blocks[i].k === 'center'; i++) lines.push(blocks[i].t);
     if (!lines.length) lines.push(exportInfo().footer);
+    /* two parts in one file: the cover names both */
+    if (kindKey === 'minortravel' && minorMedical(answers)) lines = ['**MINOR TRAVEL AND**', '**MEDICAL AUTHORIZATION**'];
     var v = {};
     try { v = buildVars(answers, states, tpl.settings) || {}; } catch (e) { v = {}; }
     var subs = answers.state ? [(answers.state === 'District of Columbia' ? 'District of Columbia' : 'State of ' + answers.state)] : [];
@@ -825,7 +834,7 @@
        the wills, power of attorney, dementia preferences, HIPAA, Important Contacts) uses the date given on the
        others, since the documents are signed at one sitting */
     var sd = v.signing_date || '';
-    if (!sd) {
+    if (!sd && kindKey !== 'minortravel') {   /* signed on its own, not at the sitting for the other documents */
       var own = 'signingDate' in answers ? answers.signingDate : readProfile().signingDate;
       if (own && /^\d{4}-\d{2}-\d{2}$/.test(own)) sd = longDate(own);
     }
@@ -997,11 +1006,11 @@
   var root = document.getElementById('will-app');
   if (!root) return;
 
-  var kindKey = { pourover: 'pourover', dpoa: 'dpoa', dementia: 'dementia', hcd: 'hcd', hipaa: 'hipaa', trust: 'trust', trustjoint: 'trustjoint', cert: 'cert', affidavit: 'affidavit', assignment: 'assignment', finalwishes: 'finalwishes', contacts: 'contacts', schedulea: 'schedulea', petrust: 'petrust', trustamend: 'trustamend', codicil: 'codicil', todd: 'todd' }[root.getAttribute('data-kind')] || 'will';
+  var kindKey = { pourover: 'pourover', dpoa: 'dpoa', dementia: 'dementia', hcd: 'hcd', hipaa: 'hipaa', trust: 'trust', trustjoint: 'trustjoint', cert: 'cert', affidavit: 'affidavit', assignment: 'assignment', finalwishes: 'finalwishes', contacts: 'contacts', schedulea: 'schedulea', petrust: 'petrust', trustamend: 'trustamend', codicil: 'codicil', todd: 'todd', minortravel: 'minortravel' }[root.getAttribute('data-kind')] || 'will';
   var SPOUSE2 = false;
   try { SPOUSE2 = new URLSearchParams(location.search).get('spouse') === '2' && ['will', 'pourover', 'dpoa', 'hcd', 'dementia', 'hipaa', 'finalwishes'].indexOf(kindKey) > -1; } catch (e) { /* first-person copy */ }
   var docId = kindKey + (SPOUSE2 ? ':2' : '');
-  var GLOBALS = { will: ['WILL_STATES', 'WILL_TEMPLATE', 'WILL_SIGNING'], pourover: ['WILL_STATES', 'WILL_POUR_OVER_TEMPLATE', 'WILL_POUR_OVER_SIGNING'], dpoa: ['WILL_STATES', 'DPOA_TEMPLATE', 'DPOA_SIGNING'], dementia: ['WILL_STATES', 'DEMENTIA_TEMPLATE', 'DEMENTIA_SIGNING'], hcd: ['WILL_STATES', 'HCD_TEMPLATE', 'HCD_SIGNING'], hipaa: ['WILL_STATES', 'HIPAA_TEMPLATE', 'HIPAA_SIGNING'], trust: ['WILL_STATES', 'TRUST_TEMPLATE', 'TRUST_SIGNING'], trustjoint: ['WILL_STATES', 'TRUST_JOINT_TEMPLATE', 'TRUST_SIGNING'], cert: ['WILL_STATES', 'CERT_TEMPLATE', 'CERT_SIGNING'], affidavit: ['WILL_STATES', 'AFFIDAVIT_TEMPLATE', 'AFFIDAVIT_SIGNING'], assignment: ['WILL_STATES', 'ASSIGNMENT_TEMPLATE', 'ASSIGNMENT_SIGNING'], finalwishes: ['WILL_STATES', 'FINALWISHES_TEMPLATE', 'FINALWISHES_SIGNING'], contacts: ['WILL_STATES', 'CONTACTS_TEMPLATE', 'CONTACTS_SIGNING'], schedulea: ['WILL_STATES', 'SCHEDULEA_TEMPLATE', 'SCHEDULEA_SIGNING'], petrust: ['WILL_STATES', 'PETRUST_TEMPLATE', 'PETRUST_SIGNING'], trustamend: ['WILL_STATES', 'TRUSTAMEND_TEMPLATE', 'TRUSTAMEND_SIGNING'], codicil: ['WILL_STATES', 'CODICIL_TEMPLATE', 'CODICIL_SIGNING'], todd: ['WILL_STATES', 'TODD_TEMPLATE', 'TODD_SIGNING'] }[kindKey];
+  var GLOBALS = { will: ['WILL_STATES', 'WILL_TEMPLATE', 'WILL_SIGNING'], pourover: ['WILL_STATES', 'WILL_POUR_OVER_TEMPLATE', 'WILL_POUR_OVER_SIGNING'], dpoa: ['WILL_STATES', 'DPOA_TEMPLATE', 'DPOA_SIGNING'], dementia: ['WILL_STATES', 'DEMENTIA_TEMPLATE', 'DEMENTIA_SIGNING'], hcd: ['WILL_STATES', 'HCD_TEMPLATE', 'HCD_SIGNING'], hipaa: ['WILL_STATES', 'HIPAA_TEMPLATE', 'HIPAA_SIGNING'], trust: ['WILL_STATES', 'TRUST_TEMPLATE', 'TRUST_SIGNING'], trustjoint: ['WILL_STATES', 'TRUST_JOINT_TEMPLATE', 'TRUST_SIGNING'], cert: ['WILL_STATES', 'CERT_TEMPLATE', 'CERT_SIGNING'], affidavit: ['WILL_STATES', 'AFFIDAVIT_TEMPLATE', 'AFFIDAVIT_SIGNING'], assignment: ['WILL_STATES', 'ASSIGNMENT_TEMPLATE', 'ASSIGNMENT_SIGNING'], finalwishes: ['WILL_STATES', 'FINALWISHES_TEMPLATE', 'FINALWISHES_SIGNING'], contacts: ['WILL_STATES', 'CONTACTS_TEMPLATE', 'CONTACTS_SIGNING'], schedulea: ['WILL_STATES', 'SCHEDULEA_TEMPLATE', 'SCHEDULEA_SIGNING'], petrust: ['WILL_STATES', 'PETRUST_TEMPLATE', 'PETRUST_SIGNING'], trustamend: ['WILL_STATES', 'TRUSTAMEND_TEMPLATE', 'TRUSTAMEND_SIGNING'], codicil: ['WILL_STATES', 'CODICIL_TEMPLATE', 'CODICIL_SIGNING'], todd: ['WILL_STATES', 'TODD_TEMPLATE', 'TODD_SIGNING'], minortravel: ['WILL_STATES', 'MINORTRAVEL_TEMPLATE', 'MINORTRAVEL_SIGNING'] }[kindKey];
   var states = parseStates(window[GLOBALS[0]]);
   var tpl = parseTemplate(window[GLOBALS[1]]);
   var sign = parseTemplate(window[GLOBALS[2]]);
@@ -5684,6 +5693,351 @@
     }
     return e;
   }
+  /* ---------- MINOR TRAVEL AND MEDICAL AUTHORIZATION (27 Dec 2026) ---------- */
+  /* minor-travel.html, will/minortravel-template.js. Two parts signed separately: a travel consent (every state) and a
+     medical power of attorney for the child's caregiver. The medical part is left out when the child travels with a
+     parent, who already has that authority, and in MINOR_TRAVEL_ONLY: those states have their own form or rules for it.
+     Notary certificates follow the state where each person signs; witnesses follow the child's home state. */
+  var MINOR_TRAVEL_ONLY = { 'Delaware': 1, 'Tennessee': 1, 'Texas': 1, 'Virginia': 1 };
+  var MINOR_WITNESS_STATES = { 'Massachusetts': 1, 'Maryland': 1, 'New York': 1, 'South Carolina': 1 };
+  /* these states' certificates describe one person, so each signer gets one even when everyone signs together */
+  var MINOR_ONE_PER_SIGNER = { 'Hawaii': 1, 'Massachusetts': 1, 'South Dakota': 1 };
+  var MINOR_MAX_DAYS = 60;   /* the shortest limit of any state served (Massachusetts), used everywhere */
+  var MINOR_ELSEWHERE = 'ELSEWHERE';
+  var EMPTY_MINOR = {
+    state: '', travelWith: '', parentOk: false, ageOk: false, freeOk: false,
+    childName: '', childDob: '', childBirthplace: '', childAddress: '', passport: '',
+    name: '', p1Same: '', address: '', phone: '', email: '',
+    signers: '', oneReason: '', court: '', orderDate: '', whyUnavailable: '',
+    p2Name: '', p2Same: '', p2Address: '', p2Phone: '', p2Email: '',
+    adultName: '', adultRel: '', adultPhone: '', adultAddress: '', carrier: '',
+    destinations: '', abroad: '', depart: '', ret: '', flights: '', staying: '',
+    careSame: '', careName: '', careRel: '', carePhone: '', careAddress: '',
+    hasBackup: '', backupName: '', backupRel: '', backupPhone: '', backupAddress: '',
+    routine: '', hasActivities: '', activities: '', noActivities: '', limits: '', medicalEnd: '',
+    mAllergies: '', mMedications: '', mConditions: '', mTetanus: '', mDoctor: '', mDentist: '', mInsurance: '', mContact: '',
+    parentsTogether: '', careTogether: '', placeParents: '', placeP1: '', placeP2: '', placeCare: '', placeBackup: ''
+  };
+  function minorWithParent(a) { return a.travelWith === 'PARENT'; }
+  function minorMedical(a) { return !minorWithParent(a) && !MINOR_TRAVEL_ONLY[a.state]; }
+  function minorTwoSign(a) { return !minorWithParent(a) && a.signers !== 'ONE'; }
+  function minorApart(a) { return minorTwoSign(a) && a.parentsTogether === 'no'; }
+  function minorCareApart(a) { return minorMedical(a) && (minorApart(a) || a.careTogether === 'no'); }
+  function minorDate(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || ''); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+  function minorAddDays(iso, n) {
+    var d = minorDate(iso); if (!d) return '';
+    d.setDate(d.getDate() + n);
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  }
+  function minorToday() { var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  /* the child's age on a date (dates written yyyy-mm-dd) */
+  function minorAge(dob, on) {
+    if (!minorDate(dob) || !minorDate(on)) return null;
+    return (+on.slice(0, 4)) - (+dob.slice(0, 4)) - (on.slice(5) < dob.slice(5) ? 1 : 0);
+  }
+  function minorEnd(a) { return a.medicalEnd || a.ret; }
+  function minorConsents(a) { var n = minorAge(a.childDob, a.depart || minorToday()); return minorMedical(a) && n !== null && n >= 14; }
+  function minorCare(a) {
+    return a.careSame === 'no' ? { name: clean(a.careName), rel: clean(a.careRel), phone: clean(a.carePhone), address: clean(a.careAddress) }
+      : { name: clean(a.adultName), rel: clean(a.adultRel), phone: clean(a.adultPhone), address: clean(a.adultAddress) };
+  }
+  var STEPS_MINOR = [
+    { id: 'start', label: 'The trip and the child’s home' },
+    { id: 'child', label: 'The child' },
+    { id: 'parents', label: 'The parents' },
+    { id: 'adult', label: 'The adult', show: function (a) { return !minorWithParent(a); } },
+    { id: 'trip', label: 'The trip' },
+    { id: 'caregiver', label: 'Medical caregiver', show: minorMedical },
+    { id: 'powers', label: 'What the caregiver may do', show: minorMedical },
+    { id: 'facts', label: 'Medical facts', show: minorMedical },
+    { id: 'signing', label: 'Signing' },
+    { id: 'review', label: 'Review and sign' }
+  ];
+  /* one notary certificate for each signing: groups is a list of { names, place } */
+  function minorNotary(groups, home, doc) {
+    var out = [];
+    groups.forEach(function (g) {
+      var place = g.place || home, names = g.names.filter(Boolean);
+      var slug = !place ? '' : place === MINOR_ELSEWHERE ? MINOR_ELSEWHERE : trustSlug(place);
+      (MINOR_ONE_PER_SIGNER[place] && names.length ? names.map(function (n) { return [n]; }) : [names]).forEach(function (list) {
+        out.push({ block_state: slug, block_signers: list.length > 2 ? list.slice(0, -1).join(', ') + ' and ' + list[list.length - 1] : list.join(' and '), block_doc: doc });
+      });
+    });
+    return out;
+  }
+  function buildVarsMinor(a, states) {
+    var v = {}, st = states.map[a.state] || null, HAND = '______________________________';
+    var home = st ? st.name : '', two = minorTwoSign(a), apart = minorApart(a), med = minorMedical(a);
+    function same(k, own) { return a[k] === 'no' ? clean(own) : clean(a.childAddress); }
+    v.state = home; v.home_state = home ? trustSlug(home) : '';
+    v.child = clean(a.childName); v.child_dob = longDate(a.childDob); v.child_birthplace = clean(a.childBirthplace);
+    v.child_address = clean(a.childAddress); v.passport = clean(a.passport);
+    v.p1 = clean(a.name); v.p1_phone = clean(a.phone); v.p1_address = same('p1Same', a.address);
+    v.p1_contact = [v.p1_phone, clean(a.email)].filter(Boolean).join(', ');
+    v.p2 = clean(a.p2Name); v.p2_phone = clean(a.p2Phone); v.p2_address = same('p2Same', a.p2Address);
+    v.p2_contact = [v.p2_phone, clean(a.p2Email)].filter(Boolean).join(', ');
+    v.with_parent = minorWithParent(a); v.two_sign = two; v.two_named = two || v.with_parent; v.one_signer = !two;
+    v.travel_with = a.travelWith || 'ADULT';
+    v.adult = clean(a.adultName); v.adult_rel = clean(a.adultRel); v.adult_phone = clean(a.adultPhone); v.adult_address = clean(a.adultAddress);
+    v.carrier = clean(a.carrier);
+    v.destinations = clean(a.destinations); v.abroad = a.abroad === 'yes';
+    v.depart = longDate(a.depart); v['return'] = longDate(a.ret); v.travel_end = longDate(minorAddDays(a.ret, 7));
+    v.flights = clean(a.flights).replace(/\.$/, ''); v.staying = clean(a.staying);
+    var why = { CUSTODY: 'I have sole legal custody under an order of ' + (clean(a.court) || '[court]') + ', dated ' + (longDate(a.orderDate) || '[date]') + ', a copy of which is attached',
+      DIED: 'the other parent has died', ENDED: 'the other parent’s rights have been ended by a court',
+      UNAVAILABLE: 'the other parent cannot be found, or is not willing and able to care for the child: ' + (clean(a.whyUnavailable).replace(/\.$/, '') || '[explanation]') }[a.oneReason] || '';
+    v.one_reason_travel = v.with_parent ? 'the other parent is traveling with the child' : why;
+    v.one_reason_medical = why;
+    v.custody_order = v.one_signer && !v.with_parent && a.oneReason === 'CUSTODY';
+    v.has_medical = med;
+    var c = minorCare(a);
+    v.caregiver = c.name; v.caregiver_rel = c.rel; v.caregiver_phone = c.phone; v.caregiver_address = c.address;
+    v.has_backup = med && a.hasBackup === 'yes';
+    v.backup = clean(a.backupName); v.backup_rel = clean(a.backupRel); v.backup_phone = clean(a.backupPhone); v.backup_address = clean(a.backupAddress);
+    v.routine_care = a.routine === 'yes';
+    v.activities = clean(a.activities).replace(/\.$/, ''); v.has_activities = a.hasActivities === 'yes' && !!v.activities;
+    v.no_activities = clean(a.noActivities).replace(/\.$/, '');
+    v.limits = clean(a.limits).replace(/\.$/, '') || 'None';
+    v.medical_end = longDate(minorEnd(a));
+    v.sign_after = minorEnd(a) ? longDate(minorAddDays(minorEnd(a), -MINOR_MAX_DAYS)) : '';
+    v.m_allergies = clean(a.mAllergies) || HAND; v.m_medications = clean(a.mMedications) || HAND; v.m_conditions = clean(a.mConditions) || HAND;
+    v.m_tetanus = clean(a.mTetanus) || HAND; v.m_doctor = clean(a.mDoctor) || HAND; v.m_dentist = clean(a.mDentist) || HAND;
+    v.m_insurance = clean(a.mInsurance) || HAND; v.m_contact = clean(a.mContact) || HAND;
+    v.child_consents = minorConsents(a);
+    v.parents_apart = apart; v.any_apart = apart || minorCareApart(a);
+    /* the notary certificates: one for the travel consent's signers, and its own set for the medical part */
+    var parents = apart ? [{ names: [v.p1], place: a.placeP1 }, { names: [v.p2], place: a.placeP2 }] : [{ names: two ? [v.p1, v.p2] : [v.p1], place: a.placeParents }];
+    v.travel_blocks = minorNotary(parents, home, 'Consent for a Minor to Travel');
+    var others = [{ names: [v.caregiver], place: a.placeCare }].concat(v.has_backup ? [{ names: [v.backup], place: a.placeBackup }] : []);
+    var groups = minorCareApart(a) ? parents.concat(others) : [{ names: parents[0].names.concat(others.map(function (o) { return o.names[0]; })), place: a.placeParents }];
+    v.medical_blocks = med ? minorNotary(groups, home, 'Power of Attorney for a Minor’s Medical Care') : [];
+    v.other_place = v.travel_blocks.concat(v.medical_blocks).some(function (b) { return b.block_state === MINOR_ELSEWHERE; });
+    v.has_witness = med && !!MINOR_WITNESS_STATES[home];
+    v.wit_address = home === 'New York';
+    v.witness_blocks = !v.has_witness ? [] : (apart ? [v.p1, v.p2] : [two ? '' : v.p1]).map(function (n) { return { wit_parent: n || 'Each parent', wit_parent_mid: n || 'each parent' }; });
+    return v;
+  }
+  function minorPerson(k, label, relHint) {
+    return field(label, text(k + 'Name', 'Full name')) +
+      field('Relationship to the child', text(k + 'Rel', relHint || 'For example, grandmother')) +
+      field('Phone, day and night', '<input class="input" type="tel" data-k="' + k + 'Phone" value="' + val(answers[k + 'Phone']) + '" placeholder="(555) 555-0100" autocomplete="off">') +
+      field('Address', text(k + 'Address', 'Street, city, state and ZIP'));
+  }
+  function minorDateField(k, label, hint) { return field(label, '<input class="input" type="date" data-k="' + k + '" value="' + val(answers[k]) + '">', hint); }
+  function minorPlace(k, label) {
+    var cur = answers[k] || answers.state;
+    return field(label, '<select class="input" data-k="' + k + '" autocomplete="off">' + states.list.filter(function (s) { return s.supported; }).map(function (s) {
+      return '<option value="' + esc(s.name) + '"' + (cur === s.name ? ' selected' : '') + '>' + esc(s.name) + '</option>';
+    }).join('') + '<option value="' + MINOR_ELSEWHERE + '"' + (cur === MINOR_ELSEWHERE ? ' selected' : '') + '>Another state or country</option></select>');
+  }
+  var RENDER_MINOR = {
+    start: function () {
+      var a = answers;
+      var opts = '<option value="">Choose the state</option>' + states.list.map(function (s) {
+        var ok = s.supported || s.closed;
+        return '<option value="' + esc(s.name) + '"' + (a.state === s.name ? ' selected' : '') + (ok ? '' : ' disabled') + '>' + esc(s.name) + (ok ? '' : ' (not available yet)') + '</option>';
+      }).join('');
+      return stepHead('Where does the child live, and who are they traveling with?', 'Make one authorization for each child.') +
+        field('The child’s home state', '<select class="input" data-k="state" autocomplete="off" data-rerender>' + opts + '</select>') +
+        field('Who is the child traveling with?', cards('travelWith', [
+          ['ADULT', 'Another adult', 'A grandparent, relative, friend, coach or teacher'],
+          ['PARENT', 'One parent', 'The other parent gives permission'],
+          ['ALONE', 'No one', 'The child travels alone and is met by an adult']])) +
+        (a.travelWith && a.state ? '<p class="hint">' + (minorWithParent(a) ? 'You’ll get a travel consent. The traveling parent can already make medical decisions, so no medical power of attorney is included.'
+          : MINOR_TRAVEL_ONLY[a.state] ? 'You’ll get a travel consent. ' + esc(a.state) + ' has its own rules for letting another adult make a child’s medical decisions, so our medical power of attorney isn’t offered there.'
+          : 'You’ll get a travel consent, and a medical power of attorney so the adult can get care for the child.') + '</p>' : '') +
+        '<div class="checks">' +
+        '<label class="check"><input type="checkbox" data-k="parentOk"' + (a.parentOk ? ' checked' : '') + '><span>I am the child’s parent or legal guardian.</span></label>' +
+        (ABOUT_OK ? '' : '<label class="check"><input type="checkbox" data-k="ageOk"' + (a.ageOk ? ' checked' : '') + '><span>I am 18 or older.</span></label>' +
+        '<label class="check"><input type="checkbox" data-k="freeOk"' + (a.freeOk ? ' checked' : '') + '><span>I am making this authorization of my own free will.</span></label>') +
+        '</div>';
+    },
+    child: function () {
+      return stepHead('About the child', 'Use the name on the child’s passport or birth certificate.') +
+        field('Child’s full legal name', text('childName', 'Full name')) +
+        minorDateField('childDob', 'Date of birth') +
+        field('Home address', text('childAddress', 'Street, city, state and ZIP')) +
+        field('Place of birth <em>(optional)</em>', text('childBirthplace', 'City and state, or country')) +
+        field('Passport <em>(optional)</em>', text('passport', 'Number and country'), 'Helpful for travel outside the country.');
+    },
+    parents: function () {
+      var a = answers, wp = minorWithParent(a);
+      function contact(phoneK, emailK) {
+        return field('Phone, day and night', '<input class="input" type="tel" data-k="' + phoneK + '" value="' + val(a[phoneK]) + '" placeholder="(555) 555-0100" autocomplete="off">') +
+          field('Email <em>(optional)</em>', '<input class="input" type="email" data-k="' + emailK + '" value="' + val(a[emailK]) + '" placeholder="name@example.com" autocomplete="off">');
+      }
+      function addr(sameK, k) {
+        return minorMedical(a) ? field('Same home address as the child?', pills(sameK, [['yes', 'Yes'], ['no', 'No']], true)) + (a[sameK] === 'no' ? field('Address', text(k, 'Street, city, state and ZIP')) : '') : '';
+      }
+      var h = stepHead(wp ? 'The parent giving permission' : 'The parents or legal guardians', wp ? 'The parent who isn’t traveling signs the consent.' : 'Everyone with legal custody of the child should sign.') +
+        field('Your full legal name', text('name', 'Full name')) + addr('p1Same', 'address') + contact('phone', 'email');
+      if (wp) return h + field('Name of the parent who is traveling with the child', text('p2Name', 'Full name')) + contact('p2Phone', 'p2Email');
+      h += field('Who will sign?', pills('signers', [['TWO', 'Both parents or guardians'], ['ONE', 'Only me']], true), 'Divorced or separated parents can sign on different days and in different places.');
+      if (a.signers === 'TWO') h += field('The other parent’s full legal name', text('p2Name', 'Full name')) + addr('p2Same', 'p2Address') + contact('p2Phone', 'p2Email');
+      if (a.signers === 'ONE') {
+        h += field('Why is only one parent signing?', cards('oneReason', [
+          ['CUSTODY', 'I have sole legal custody', 'By court order. You’ll attach a copy.'],
+          ['DIED', 'The other parent has died', ''],
+          ['ENDED', 'A court ended the other parent’s rights', ''],
+          ['UNAVAILABLE', 'The other parent isn’t available', 'They can’t be found, or aren’t willing and able to care for the child']]), 'If none of these is true, both parents need to sign.');
+        if (a.oneReason === 'CUSTODY') h += field('Court', text('court', 'For example, Ada County District Court, Idaho')) + minorDateField('orderDate', 'Date of the order');
+        if (a.oneReason === 'UNAVAILABLE') h += field('Explain in a few words', text('whyUnavailable', 'For example, no contact since 2021 and address unknown'));
+      }
+      return h;
+    },
+    adult: function () {
+      var alone = answers.travelWith === 'ALONE';
+      return stepHead(alone ? 'Who will meet the child?' : 'Who is the child traveling with?', alone ? 'The adult who picks the child up when they arrive.' : 'The adult who will be with the child on the trip.') +
+        minorPerson('adult', 'Adult’s full legal name') +
+        (alone ? field('Airline, train or bus company <em>(optional)</em>', text('carrier', 'For example, Alaska Airlines')) : '');
+    },
+    trip: function () {
+      return stepHead('About the trip', 'The consent ends when the child gets home, and no later than 7 days after the return date, to allow for delays.') +
+        field('Where is the child going?', text('destinations', 'For example, Paris and Rome')) +
+        field('Is any of the trip outside the United States?', pills('abroad', [['yes', 'Yes'], ['no', 'No']], true)) +
+        minorDateField('depart', 'Departure date') + minorDateField('ret', 'Return date') +
+        field('Flights or other travel details <em>(optional)</em>', text('flights', 'For example, Delta 123 on June 3')) +
+        field('Where will the child stay? <em>(optional)</em>', text('staying', 'Name, address and phone'));
+    },
+    caregiver: function () {
+      var a = answers, who = clean(a.adultName) || 'the adult you named';
+      return stepHead('Who can get medical care for the child?', 'The caregiver can consent to care if the child is sick or hurt. You keep all of your rights as a parent.') +
+        field('Should this be ' + esc(who) + '?', pills('careSame', [['yes', 'Yes'], ['no', 'No, someone else']], true)) +
+        (a.careSame === 'no' ? minorPerson('care', 'Caregiver’s full legal name') : '') +
+        field('Name a backup caregiver?', pills('hasBackup', [['yes', 'Yes'], ['no', 'No']], true), 'The backup acts only if the first caregiver can’t.') +
+        (a.hasBackup === 'yes' && a.state === 'Nevada' ? '<p class="hint">In Nevada, the short-term guardianship in this document names only the first caregiver, so a backup may not have authority there.</p>' : '') +
+        (a.hasBackup === 'yes' ? minorPerson('backup', 'Backup caregiver’s full legal name', 'For example, aunt') : '');
+    },
+    powers: function () {
+      var a = answers;
+      return stepHead('What may the caregiver do?', 'The caregiver can always consent to emergency and urgent care that a licensed provider recommends.') +
+        field('May the caregiver also consent to routine care for minor illness or injury?', pills('routine', [['yes', 'Yes'], ['no', 'No']], true)) +
+        field('May the caregiver sign permission forms for activities, such as skiing or ziplining?', pills('hasActivities', [['yes', 'Yes'], ['no', 'No']], true)) +
+        (a.hasActivities === 'yes' ? field('Activities you allow', text('activities', 'For example, skiing, ziplining and swimming')) +
+          field('Activities you don’t allow <em>(optional)</em>', text('noActivities', 'For example, scuba diving')) : '') +
+        field('Other instructions or limits <em>(optional)</em>', textarea('limits', 'For example, religious or personal objections to a treatment')) +
+        minorDateField('medicalEnd', 'Last day of the caregiver’s medical authority <em>(optional)</em>', 'Leave blank to use the return date' + (a.ret ? ', ' + longDate(a.ret) : '') + '. It can’t last more than ' + MINOR_MAX_DAYS + ' days after the first parent signs.');
+    },
+    facts: function () {
+      return stepHead('Medical facts for a doctor', 'All optional. Anything you leave blank prints as a line you can fill in by hand.') +
+        field('Allergies', text('mAllergies', 'For example, penicillin, or None known')) +
+        field('Medications and doses', text('mMedications', 'For example, albuterol inhaler, 2 puffs as needed')) +
+        field('Conditions, past surgeries and special needs', text('mConditions', 'For example, asthma')) +
+        field('Date of last tetanus shot', text('mTetanus', 'For example, August 2024')) +
+        field('Regular doctor', text('mDoctor', 'Name and phone')) +
+        field('Dentist', text('mDentist', 'Name and phone')) +
+        field('Health insurance', text('mInsurance', 'Company, policyholder, member number and phone')) +
+        field('Another emergency contact', text('mContact', 'Name, relationship and phone'));
+    },
+    signing: function () {
+      var a = answers, two = minorTwoSign(a), med = minorMedical(a), apart = minorApart(a), bk = a.hasBackup === 'yes', cg = bk ? 'the caregiver and backup' : 'the caregiver';
+      var h = stepHead('How will everyone sign?', 'Everyone signs in front of a notary. Each notary page is written for the state where that person signs.');
+      if (two) h += field('Will both parents sign together, or apart?', pills('parentsTogether', [['yes', 'Together'], ['no', 'Apart']], true), 'Choose Apart if they’ll sign on different days or in different places. Each parent then gets a separate notary page.');
+      if (apart) h += minorPlace('placeP1', 'Where will ' + esc(clean(a.name) || 'the first parent') + ' sign?') + minorPlace('placeP2', 'Where will ' + esc(clean(a.p2Name) || 'the second parent') + ' sign?');
+      else if (!two || a.parentsTogether) h += minorPlace('placeParents', two ? 'Where will the parents sign?' : 'Where will you sign?');
+      if (med && !apart && (!two || a.parentsTogether)) h += field('Will ' + cg + ' sign at the same time as the parent' + (two ? 's' : '') + '?', pills('careTogether', [['yes', 'Yes, together'], ['no', 'No, apart']], true));
+      if (minorCareApart(a)) h += minorPlace('placeCare', 'Where will ' + esc(minorCare(a).name || 'the caregiver') + ' sign?') + (bk ? minorPlace('placeBackup', 'Where will ' + esc(clean(a.backupName) || 'the backup caregiver') + ' sign?') : '');
+      if (med && MINOR_WITNESS_STATES[a.state]) h += '<p class="hint">For a child who lives in ' + esc(a.state) + ', two adult witnesses also watch each parent sign the medical power of attorney. A caregiver can’t be a witness.</p>';
+      if (med && minorEnd(a)) h += '<p class="hint">For medical coverage through ' + longDate(minorEnd(a)) + ', no parent should sign before ' + longDate(minorAddDays(minorEnd(a), -MINOR_MAX_DAYS)) + '.</p>';
+      return h;
+    },
+    review: function () {
+      var v = buildVarsMinor(answers, states);
+      var instr = toHtml(renderNodes(sign.nodes, v), 'signing').replace(/<span class="(?:fill|blank)">/g, '<span>');
+      function row(label, value, goto) {
+        return '<div class="sum-row"><div><span class="sum-l">' + label + '</span><span class="sum-v">' + (value || '<em>Not answered</em>') + '</span></div><button type="button" class="link" data-goto="' + goto + '">Change</button></div>';
+      }
+      return stepHead('Your authorization is ready to review', 'Read every word, then follow your signing steps.') +
+        '<div class="sum">' +
+        row('Includes', v.has_medical ? 'Travel consent and medical power of attorney' : 'Travel consent', 'start') +
+        row('Child', esc(v.child + (v.state ? ', ' + v.state : '')), 'child') +
+        row('Signed by', esc(v.two_sign ? v.p1 + ' and ' + v.p2 : v.p1), 'parents') +
+        (v.with_parent ? row('Traveling with', esc(v.p2), 'parents') : row(v.travel_with === 'ALONE' ? 'Met by' : 'Traveling with', esc(v.adult), 'adult')) +
+        row('Trip', esc([v.destinations, v.depart && v['return'] ? v.depart + ' to ' + v['return'] : ''].filter(Boolean).join(', ')), 'trip') +
+        (v.has_medical ? row('Medical caregiver', esc(v.caregiver + (v.has_backup ? ' (backup: ' + v.backup + ')' : '')), 'caregiver') + row('Medical authority ends', esc(v.medical_end), 'powers') : '') +
+        row('Signing', v.any_apart ? 'Apart' : 'Together', 'signing') + '</div>' +
+        '<div class="actions">' +
+        '<button type="button" class="btn btn-primary" data-pdf>Download PDF</button>' +
+        '<button type="button" class="btn btn-secondary see-doc" data-pane="p">View your document</button></div>' +
+        '<p class="hint export-status" id="export-status" role="status"></p>' +
+        (draft ? '<p class="draft-inline">This is a preview. Your final copy, without the preview mark, downloads after checkout.</p>' : '') +
+        '<div class="instr">' + instr + '</div>' +
+        '<p class="reset"><button type="button" class="link" data-reset>Start over</button></p>';
+    }
+  };
+  function validateMinor(id) {
+    var a = answers, e = [], st = states.map[a.state], med = minorMedical(a);
+    var addrOk = function (x) { return clean(x).length >= 8; }, key = function (n) { return clean(n).toLowerCase(); };
+    function person(k, who) {
+      if (clean(a[k + 'Name']).length < 2) e.push('Enter ' + who + '’s full legal name.');
+      if (!clean(a[k + 'Rel'])) e.push('Enter ' + who + '’s relationship to the child.');
+      if (!isCompletePhone(a[k + 'Phone'])) e.push('Enter a complete phone number for ' + who + '.');
+      if (!addrOk(a[k + 'Address'])) e.push('Enter ' + who + '’s address.');
+    }
+    if (id === 'start') {
+      if (!st) e.push('Choose the child’s home state.');
+      else if (!st.supported) e.push(st.note || 'We can’t offer this document in that state yet.');
+      if (!a.travelWith) e.push('Choose who the child is traveling with.');
+      if (!a.parentOk) e.push('Confirm that you are the child’s parent or legal guardian.');
+      if (!a.ageOk) e.push('Confirm that you are 18 or older.');
+      if (!a.freeOk) e.push('Confirm that you are making this authorization of your own free will.');
+    } else if (id === 'child') {
+      if (clean(a.childName).length < 2) e.push('Enter the child’s full legal name.');
+      if (!minorDate(a.childDob) || a.childDob > minorToday()) e.push('Enter the child’s date of birth.');
+      else if (minorAge(a.childDob, minorToday()) >= 18) e.push('This document is for a child under 18.');
+      if (!addrOk(a.childAddress)) e.push('Enter the child’s home address.');
+    } else if (id === 'parents') {
+      var wp = minorWithParent(a);
+      if (clean(a.name).length < 2) e.push('Enter your full legal name.');
+      if (med && !a.p1Same) e.push('Answer whether you live at the child’s address.');
+      if (med && a.p1Same === 'no' && !addrOk(a.address)) e.push('Enter your address.');
+      if (!isCompletePhone(a.phone)) e.push('Enter your complete phone number.');
+      if (clean(a.email) && !isCompleteEmail(a.email)) e.push('Check your email address.');
+      if (!wp && !a.signers) e.push('Choose who will sign.');
+      if (wp || a.signers === 'TWO') {
+        if (clean(a.p2Name).length < 2) e.push('Enter the other parent’s full legal name.');
+        else if (key(a.p2Name) === key(a.name)) e.push('The two parents have the same name. Check both names.');
+        if (!wp && med && !a.p2Same) e.push('Answer whether the other parent lives at the child’s address.');
+        if (!wp && med && a.p2Same === 'no' && !addrOk(a.p2Address)) e.push('Enter the other parent’s address.');
+        if (!isCompletePhone(a.p2Phone)) e.push('Enter a complete phone number for the other parent.');
+        if (clean(a.p2Email) && !isCompleteEmail(a.p2Email)) e.push('Check the other parent’s email address.');
+      }
+      if (!wp && a.signers === 'ONE') {
+        if (!a.oneReason) e.push('Choose why only one parent is signing. If none of the reasons is true, both parents need to sign.');
+        if (a.oneReason === 'CUSTODY' && !clean(a.court)) e.push('Enter the court that made the custody order.');
+        if (a.oneReason === 'CUSTODY' && !minorDate(a.orderDate)) e.push('Enter the date of the custody order.');
+        if (a.oneReason === 'UNAVAILABLE' && clean(a.whyUnavailable).length < 5) e.push('Explain why the other parent isn’t available.');
+      }
+    } else if (id === 'adult') {
+      person('adult', 'the adult');
+    } else if (id === 'trip') {
+      if (!clean(a.destinations)) e.push('Enter where the child is going.');
+      if (!a.abroad) e.push('Answer whether any of the trip is outside the United States.');
+      if (!minorDate(a.depart)) e.push('Enter the departure date.');
+      if (!minorDate(a.ret)) e.push('Enter the return date.');
+      else if (minorDate(a.depart) && a.ret < a.depart) e.push('The return date is before the departure date.');
+      else if (a.ret < minorToday()) e.push('The return date has already passed.');
+    } else if (id === 'caregiver') {
+      if (!a.careSame) e.push('Choose who can get medical care for the child.');
+      if (a.careSame === 'no') person('care', 'the caregiver');
+      if (!a.hasBackup) e.push('Answer whether to name a backup caregiver.');
+      if (a.hasBackup === 'yes') person('backup', 'the backup caregiver');
+      var c = key(minorCare(a).name);
+      if (c && (c === key(a.name) || (minorTwoSign(a) && c === key(a.p2Name)))) e.push('The caregiver can’t be one of the parents who is signing.');
+      if (a.hasBackup === 'yes' && c && c === key(a.backupName)) e.push('The backup caregiver must be a different person from the caregiver.');
+    } else if (id === 'powers') {
+      if (!a.routine) e.push('Answer whether the caregiver may consent to routine care.');
+      if (!a.hasActivities) e.push('Answer whether the caregiver may sign permission forms for activities.');
+      if (a.hasActivities === 'yes' && !clean(a.activities)) e.push('List the activities you allow, or answer No.');
+      if (a.medicalEnd && a.depart && a.medicalEnd < a.depart) e.push('The medical authority would end before the trip starts. Check the date.');
+      else if (a.depart && minorEnd(a) > minorAddDays(a.depart, MINOR_MAX_DAYS)) e.push('The medical authority can last no more than ' + MINOR_MAX_DAYS + ' days. Enter a last day on or before ' + longDate(minorAddDays(a.depart, MINOR_MAX_DAYS)) + '. For a longer trip, sign a new one before it ends.');
+    } else if (id === 'signing') {
+      if (minorTwoSign(a) && !a.parentsTogether) e.push('Choose whether both parents will sign together or apart.');
+      if (med && !minorApart(a) && !a.careTogether) e.push('Answer whether the caregiver will sign at the same time.');
+    }
+    return e;
+  }
+
   var KINDS = {
     will: { key: 'will', ls: 'grapevine.will.v2', file: 'Last-Will-and-Testament', footer: function (n) { return laPageSign() + 'Last Will and Testament of ' + n; },
       empty: EMPTY_WILL, rows: ROWS_WILL, steps: STEPS_WILL, render: RENDER_WILL, validate: validateWill, buildVars: buildVarsWill },
@@ -5720,7 +6074,9 @@
     codicil: { key: 'codicil', ls: 'grapevine.codicil.v1', file: 'Codicil', footer: function (n) { var v = buildVarsCodicil(answers, states); return v.ordinal + ' Codicil to the Last Will and Testament of ' + (v.name || n || ''); },
       empty: EMPTY_CODICIL, rows: ROWS_CODICIL, steps: STEPS_CODICIL, render: RENDER_CODICIL, validate: validateCodicil, buildVars: buildVarsCodicil },
     todd: { key: 'todd', ls: 'grapevine.todd.v1', file: 'Transfer-on-Death-Deed', footer: function (n) { return 'Transfer on Death Deed of ' + n; },
-      empty: EMPTY_TODD, rows: ROWS_TODD, steps: STEPS_TODD, render: RENDER_TODD, validate: validateTodd, buildVars: buildVarsTodd }
+      empty: EMPTY_TODD, rows: ROWS_TODD, steps: STEPS_TODD, render: RENDER_TODD, validate: validateTodd, buildVars: buildVarsTodd },
+    minortravel: { key: 'minortravel', ls: 'grapevine.minortravel.v1', file: 'Minor-Travel-Authorization', footer: function () { var c = clean(answers.childName); return (minorMedical(answers) ? 'Minor Travel and Medical Authorization' : 'Consent for a Minor to Travel') + (c ? ' for ' + c : ''); },
+      empty: EMPTY_MINOR, rows: {}, steps: STEPS_MINOR, render: RENDER_MINOR, validate: validateMinor, buildVars: buildVarsMinor }
   };
   KIND = KINDS[kindKey];
   buildVars = KIND.buildVars; LS_KEY = KIND.ls + (SPOUSE2 ? '.s2' : '');
@@ -6430,7 +6786,8 @@
      person making the document. Names are read fresh from the saved answers each time; nothing new is stored. ---------- */
   var PERSON_K = { agent: 1, agentName: 1, alt1Name: 1, alt2Name: 1, altAgentName: 1, altGuardian: 1, executor: 1, gAlt1: 1, gAlt2: 1,
     guardian: 1, otherTrustmaker: 1, partner: 1, spouse: 1, petCaretaker: 1, petAltCaretaker: 1, propAlt1: 1, propFidName: 1,
-    affiantName: 1, determiner: 1, name2: 1, tm2Name: 1 };
+    affiantName: 1, determiner: 1, name2: 1, tm2Name: 1,
+    adultName: 1, careName: 1, backupName: 1, p2Name: 1 };
   var PERSON_LISTS = { successors: 1, cotrustees: 1, coPRs: 1, trustees: 1, children: 1, excluded: 1, beneficiaries: 1, residuary: 1,
     coAgents: 1, recipients: 1, contacts: 1, trustmakers: 1 };
   function personRow(list, r) {
@@ -6702,7 +7059,7 @@
   }
   function exportOptions() {
     var info = exportInfo();
-    return { footer: info.footer, draftLabel: draft ? draftLabel : '', title: info.footer, base: info.base, notice: true };
+    return { footer: info.footer, draftLabel: draft ? draftLabel : '', title: info.footer, base: info.base, notice: true, whole: kindKey === 'minortravel' };
   }
   /* Print opens the finished PDF (footer, "Page X of Y" and all) instead of printing the web page: browsers
      like Safari and DuckDuckGo ignore the page-footer instructions the web page's own print mode relies on,

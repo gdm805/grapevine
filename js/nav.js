@@ -85,7 +85,7 @@
   if (f.docs.every(function (k) { return /^todd(:|$)/.test(String(k)); })) return;   /* no longer sold (22 Dec 2026) */
   var PAGES = { will: 'will.html', pourover: 'pour-over.html', dpoa: 'dpoa.html', hcd: 'hcd.html', dementia: 'dementia.html', hipaa: 'hipaa.html',
     trust: 'trust.html', trustjoint: 'trust-joint.html', cert: 'cert.html', affidavit: 'affidavit.html', assignment: 'assignment.html',
-    finalwishes: 'finalwishes.html', contacts: 'contacts.html', schedulea: 'schedulea.html', petrust: 'petrust.html', trustamend: 'trust-amendment.html', codicil: 'codicil.html' };
+    finalwishes: 'finalwishes.html', contacts: 'contacts.html', schedulea: 'schedulea.html', petrust: 'petrust.html', trustamend: 'trust-amendment.html', codicil: 'codicil.html', minortravel: 'minor-travel.html' };
   var NAMES = { will: 'Last Will', essentials: 'Will', complete: 'Complete', health: 'Powers of Attorney and Health Care', trustpaper: 'Trust Paperwork', trustonly: 'Trust', trustdoc: 'Living Trust' };
   var done = f.done || [];
   var nextId = f.docs.filter(function (k) { return done.indexOf(k) === -1; })[0];

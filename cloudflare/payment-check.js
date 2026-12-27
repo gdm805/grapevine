@@ -67,10 +67,10 @@ var ALLOWED_SITES = ['https://www.tovakin.com', 'https://tovakin.com', 'https://
 var REQUIRE_TERMS = true;
 
 /* the documents that can be bought one at a time (must match "singles" in js/plans.js) */
-var SINGLE_DOCS = ['dpoa', 'hcd', 'dementia', 'hipaa', 'finalwishes', 'contacts', 'schedulea', 'cert', 'affidavit', 'assignment', 'petrust', 'trustamend', 'codicil', 'todd'];
+var SINGLE_DOCS = ['dpoa', 'hcd', 'dementia', 'hipaa', 'finalwishes', 'contacts', 'schedulea', 'cert', 'affidavit', 'assignment', 'petrust', 'trustamend', 'codicil', 'todd', 'minortravel'];
 /* the price of each single document that isn't $49 (must match docTier in js/plans.js). A Payment Link unlocks only the
    documents at its own price ("tier", 49 when not stated), so paying $19 can't unlock a $49 document. */
-var DOC_TIER = { contacts: 19, schedulea: 19, dementia: 29, petrust: 79, todd: 79 };
+var DOC_TIER = { contacts: 19, schedulea: 19, dementia: 29, petrust: 79, todd: 79, minortravel: 29 };
 
 /* ---------- nothing below here needs editing ---------- */
 
