@@ -146,7 +146,9 @@
     var what = plan === 'doc' ? esc(window.GVFlow ? window.GVFlow.baseLabel(docKey) : 'Your document') : plan === 'trustdoc' ? 'Your living trust' : 'Your ' + esc(p.name) + ' package';
     var paidPrice = plan === 'doc' && GV.docPrice ? GV.docPrice(docKey, (GV.trustSide || []).indexOf(docKey) > -1 ? 'single' : household) : GV.priceFor(plan, household);
     var amount = wasFree ? '$0 (beta tester)' : money(paidPrice) + ', one-time';
-    if (verified && !wasFree) trackPurchase(paidPrice);
+    /* opened from the "Open my documents" button in our email (cloudflare/leads.js): the sale was already counted */
+    var fromEmail = qs('from') === 'email';
+    if (verified && !wasFree && !fromEmail) trackPurchase(paidPrice);
     root.innerHTML =
       '<div class="paid-card">' +
       '<div class="paid-badge"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>' +
@@ -154,6 +156,7 @@
       '<p class="lead">' + what + ' is unlocked. Download ' + (one ? 'it now, then follow its signing steps.' : 'your documents now, then follow the signing steps for each one.') + '</p>' +
       '<div class="paid-actions"><a class="btn btn-primary btn-lg" href="' + esc(downloadHref) + '">Download your ' + (one ? 'document' : 'documents') + ' <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
       '<a class="btn btn-secondary btn-lg" href="' + esc(signHref) + '">How to sign ' + (one ? 'it' : 'your documents') + '</a></div>' +
+      (verified && !wasFree && !fromEmail ? '<p class="paid-sign"><strong>Check your email.</strong> We’re also sending you a link that brings you back to your documents. It should arrive within a few minutes. If you don’t see it, check your spam folder.</p>' : '') +
       '<p class="paid-sign"><strong>Don’t sign yet.</strong> ' + (one ? 'Your document has' : 'Each document has') + ' its own signing steps, such as who must be there when you sign. Read them first.</p>' +
       '<p class="paid-sign">Your purchase is sold through Link, Stripe’s checkout service, so your receipt and card statement may show “Link” rather than “Tovakin.”</p>' +
       '<div class="paid-summary">' +
