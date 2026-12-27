@@ -40,6 +40,18 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
 /></noscript>
 <!-- End Meta Pixel Code -->
 <script src="js/track.js?v=20261222f"></script>
+<style>
+/* the "Ask your question" box at the top of this page */
+.ask-box{max-width:620px;margin:28px auto 0;text-align:left}
+.ask-box[hidden]{display:none}
+.ask-label{display:block;font-weight:600;margin-bottom:8px}
+.ask-row{display:flex;gap:10px}
+.ask-row input{flex:1;min-width:0;font:inherit;font-size:16px;padding:12px 14px;color:inherit;background:#fff;border:1px solid #8a93a3;border-radius:10px}
+.ask-row input:focus{outline:3px solid rgba(47,111,219,.35);border-color:#2f6fdb}
+.ask-note{font-size:14px;line-height:1.5;margin:10px 0 0}
+.ask-email{margin:16px 0 0}
+@media (max-width:520px){.ask-row{flex-direction:column}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -70,7 +82,18 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
 <section class="page-hero hero-center">
   <div class="container">
     <h1>Questions, <em>answered plainly.</em></h1>
-    <p class="lead">If yours isn’t here, email us at <a href="mailto:support@tovakin.com">support@tovakin.com</a>. Looking for what a word means? See <a href="glossary.html">Terms Explained</a>.</p>
+    <p class="lead">Ask below, or browse the common questions. Looking for what a word means? See <a href="glossary.html">Terms Explained</a>.</p>
+    <!-- ASK BOX (27 Dec 2026): sends the question to the same help assistant as the Help button (js/nav.js).
+         It stays hidden if the assistant is switched off or didn't load, leaving the email line below it. -->
+    <form class="ask-box" id="ask-box" hidden>
+      <label class="ask-label" for="ask-in">Ask your question</label>
+      <div class="ask-row">
+        <input id="ask-in" type="text" maxlength="1500" autocomplete="off" placeholder="For example: How do I get back to my trust?" required>
+        <button type="submit" class="btn btn-primary">Ask</button>
+      </div>
+      <p class="ask-note">An automated assistant answers right away. It helps with using Tovakin and can’t give legal advice. Please don’t type account numbers or Social Security numbers.</p>
+    </form>
+    <p class="ask-email">Prefer email? Write to <a href="mailto:support@tovakin.com">support@tovakin.com</a>.</p>
   </div>
 </section>
 
@@ -102,6 +125,10 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
       <details>
         <summary>Where are my answers saved?</summary>
         <p>In your own web browser, on your device. They aren’t sent to or stored on our servers. On a shared computer, use “Start over” when you’re finished.</p>
+      </details>
+      <details id="get-back">
+        <summary>How do I get back to a document I started?</summary>
+        <p>Open tovakin.com on the same device and in the same browser you used before, then choose the same document on <a href="pricing.html">Documents &amp; Pricing</a>. Your answers are saved in that browser. If you’re on a different device or browser, used a private window, or cleared your browsing data, your answers won’t be there and you’ll need to answer the questions again. Already paid? Check your Downloads folder for your PDF, or see “I changed computers” below.</p>
       </details>
     </div>
   </div>
@@ -207,5 +234,26 @@ src="https://www.facebook.com/tr?id=40920411710890445&amp;ev=PageView&amp;noscri
   <div class="container foot-base"><span class="foot-contact">Questions? Email <a href="mailto:support@tovakin.com">support@tovakin.com</a></span><span class="foot-social"><a href="https://www.facebook.com/tovakinwills" target="_blank" rel="noopener" aria-label="Tovakin on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.9c0-.6.4-.9 1-.9z"/></svg><span>Facebook</span></a><a href="https://www.instagram.com/tovakin.app/" target="_blank" rel="noopener" aria-label="Tovakin on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3"/></svg><span>Instagram</span></a></span><span>© 2026 Tovakin. All rights reserved.</span></div>
 </footer>
 <script src="js/nav.js?v=20261227a"></script>
+<script>
+/* ASK BOX: opens the Help panel and sends the question through it */
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.getElementById('ask-box'), ask = document.getElementById('ask-in');
+  var chatIn = document.getElementById('gv-chat-in'), helpBtn = document.querySelector('.gv-help-btn');
+  var panel = document.getElementById('gv-help-panel');
+  if (!box || !ask || !chatIn || !chatIn.form || !helpBtn || !panel) return;
+  box.hidden = false;
+  /* a click in this box is not a click away from the Help panel, so the answer stays open */
+  box.addEventListener('click', function (e) { e.stopPropagation(); });
+  box.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = ask.value.trim();
+    if (!q) return;
+    if (panel.hidden) helpBtn.click();
+    chatIn.value = q;
+    ask.value = '';
+    chatIn.form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+  });
+});
+</script>
 </body>
 </html>
