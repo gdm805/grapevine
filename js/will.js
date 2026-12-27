@@ -5817,9 +5817,18 @@
     v.witness_blocks = !v.has_witness ? [] : (apart ? [v.p1, v.p2] : [two ? '' : v.p1]).map(function (n) { return { wit_parent: n || 'Each parent', wit_parent_mid: n || 'each parent' }; });
     return v;
   }
+  /* someone who picks "Another adult" and then calls that adult the child's mother or father should choose "One parent"
+     instead (27 Dec 2026). A nudge, not a block. Stepmother, grandmother, godfather and so on don't set it off. */
+  function minorAdultIsParent(a) {
+    return a.travelWith === 'ADULT' && /^(?:(?:the|my|his|her|their|child['\u2019]?s|other|birth|biological|adoptive|natural)\s+)*(?:mother|father|mom|mum|mommy|dad|daddy|parent)$/i.test(clean(a.adultRel).replace(/\.$/, ''));
+  }
+  function minorParentNote(a) {
+    return '<strong>Is ' + esc(clean(a.adultName) || 'this adult') + ' the child’s parent?</strong> If so, change who the child is traveling with to “One parent.” This version is for an adult who isn’t a parent, so the document could contradict itself. <button type="button" class="link" data-goto="start">Change</button>';
+  }
   function minorPerson(k, label, relHint) {
     return field(label, text(k + 'Name', 'Full name')) +
       field('Relationship to the child', text(k + 'Rel', relHint || 'For example, grandmother')) +
+      (k === 'adult' ? '<div role="status"><p class="restored" id="minor-parent-note"' + (minorAdultIsParent(answers) ? '' : ' hidden') + '>' + minorParentNote(answers) + '</p></div>' : '') +
       field('Phone, day and night', '<input class="input" type="tel" data-k="' + k + 'Phone" value="' + val(answers[k + 'Phone']) + '" placeholder="(555) 555-0100" autocomplete="off">') +
       field('Address', text(k + 'Address', 'Street, city, state and ZIP'));
   }
@@ -5956,6 +5965,8 @@
         row('Trip', esc([v.destinations, v.depart && v['return'] ? v.depart + ' to ' + v['return'] : ''].filter(Boolean).join(', ')), 'trip') +
         (v.has_medical ? row('Medical caregiver', esc(v.caregiver + (v.has_backup ? ' (backup: ' + v.backup + ')' : '')), 'caregiver') + row('Medical authority ends', esc(v.medical_end), 'powers') : '') +
         row('Signing', v.any_apart ? 'Apart' : 'Together', 'signing') + '</div>' +
+        (minorAdultIsParent(answers) ? '<p class="restored">' + minorParentNote(answers) + '</p>' : '') +
+        (!v.with_parent && MINOR_TRAVEL_ONLY[answers.state] ? '<p class="restored"><strong>This document gives permission to travel only.</strong> It doesn’t let the adult make medical decisions for your child. ' + esc(v.state) + ' has its own rules for that. Ask your child’s doctor or ' + (/^[AEIOU]/.test(v.state) ? 'an ' : 'a ') + esc(v.state) + ' attorney what they accept, and make sure the adult can reach you at any time.</p>' : '') +
         '<div class="actions">' +
         '<button type="button" class="btn btn-primary" data-pdf>Download PDF</button>' +
         '<button type="button" class="btn btn-secondary see-doc" data-pane="p">View your document</button></div>' +
@@ -6920,6 +6931,10 @@
       else if (t.hasAttribute('data-k')) answers[t.getAttribute('data-k')] = t.value;
       else if (t.hasAttribute('data-list')) answers[t.getAttribute('data-list')][+t.getAttribute('data-i')][t.getAttribute('data-f')] = t.value;
       if (t.getAttribute('data-k') === 'trustName') answers.trustNameAuto = false;
+      if (t.getAttribute('data-k') === 'adultRel' || t.getAttribute('data-k') === 'adultName') {
+        var mpn = document.getElementById('minor-parent-note');
+        if (mpn) { mpn.innerHTML = minorParentNote(answers); mpn.hidden = !minorAdultIsParent(answers); }
+      }
       if (t.getAttribute('data-f') === 'share') {
         var tot = answers.beneficiaries.reduce(function (s, b) { return s + (parseFloat(b.share) || 0); }, 0), p = document.getElementById('pct-total');
         if (p) p.textContent = 'Shares add up to ' + fmtShare(tot) + '%. They need to add up to 100%.';
