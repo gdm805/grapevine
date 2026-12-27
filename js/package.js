@@ -145,10 +145,16 @@
       '<span>If nothing downloaded, click this. The file is named <strong>' + esc(filename) + '</strong> and goes to your Downloads folder.</span>';
     box.hidden = false;
   }
+  /* where the file went, for iPhone and iPad, which have no "Downloads folder" on the screen */
+  var IOS_NOTE = /iphone|ipad|ipod/i.test(navigator.userAgent || '') || (/macintosh/i.test(navigator.userAgent || '') && navigator.maxTouchPoints > 1)
+    ? ' On an iPhone or iPad, tap Download if you\u2019re asked, then open the Files app and look in Downloads.' : '';
   function autoSave(blob, filename) {
     var a = document.createElement('a'), u = URL.createObjectURL(blob);
     a.href = u; a.download = filename; document.body.appendChild(a); a.click();
-    setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1500);
+    /* keep the file for 10 minutes (27 Dec 2026): an iPhone asks before it downloads, and deleting the file after a
+       second left the person with an error instead of their document */
+    setTimeout(function () { a.remove(); }, 1500);
+    setTimeout(function () { URL.revokeObjectURL(u); }, 600000);
   }
   /* build one PDF from every document, one document at a time (so a phone or older computer isn't asked to
      build all of them at once); resolves to { blob, filename } */
@@ -187,7 +193,7 @@
     buildPackage().then(function (r) {
       offerSave(r.blob, r.filename);
       autoSave(r.blob, r.filename);
-      status('Done. Your package PDF is downloading to your Downloads folder. It starts with the signing steps, on their own pages, then every document.');
+      status('Done. Your package PDF is downloading to your Downloads folder. It starts with the signing steps, on their own pages, then every document.' + IOS_NOTE);
     }).catch(function () {
       status('We could not build the combined PDF. Open each document to download it instead.', true);
     }).then(function () { busy(false); });
@@ -242,7 +248,7 @@
   var sp = document.getElementById('sheet-pdf'), spr = document.getElementById('sheet-print');
   if (sp) sp.addEventListener('click', function () {
     if (!window.GVExport || !window.GVExport.signingSheet) { signStatus('The download tools did not load. Please reload the page.', true); return; }
-    sheetFile().then(function (r) { autoSave(r.blob, r.filename); signStatus('Your signing steps are downloading to your Downloads folder.'); })
+    sheetFile().then(function (r) { autoSave(r.blob, r.filename); signStatus('Your signing steps are downloading to your Downloads folder.' + IOS_NOTE); })
       .catch(function () { signStatus('We could not build the signing steps PDF. Please reload the page and try again.', true); });
   });
   if (spr) spr.addEventListener('click', function () {

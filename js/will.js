@@ -6639,7 +6639,10 @@
     function saveBlob(blob, name) {
       var a = document.createElement('a'), u = URL.createObjectURL(blob);
       a.href = u; a.download = name; document.body.appendChild(a); a.click();
-      setTimeout(function () { URL.revokeObjectURL(u); a.remove(); }, 1500);
+      /* keep the file for 10 minutes (27 Dec 2026): an iPhone asks before it downloads, and deleting the file after a
+         second left the person with an error instead of their document */
+      setTimeout(function () { a.remove(); }, 1500);
+      setTimeout(function () { URL.revokeObjectURL(u); }, 600000);
     }
     var FILE = 'Tovakin-How-to-Sign.pdf';
     line.querySelector('[data-sign-pdf]').addEventListener('click', function () {
@@ -7063,9 +7066,15 @@
   function anchorSave(blob, filename) {
     var url = URL.createObjectURL(blob), a = document.createElement('a');
     a.href = url; a.download = filename; document.body.appendChild(a); a.click();
-    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 1000);
+    /* keep the file for 10 minutes (27 Dec 2026): an iPhone asks before it downloads, and deleting the file after a
+       second left the person with an error instead of their document */
+    setTimeout(function () { a.remove(); }, 1000);
+    setTimeout(function () { URL.revokeObjectURL(url); }, 600000);
     return Promise.resolve();
   }
+  /* where the file went, for iPhone and iPad, which have no "Downloads folder" on the screen */
+  var IOS_NOTE = /iphone|ipad|ipod/i.test(navigator.userAgent || '') || (/macintosh/i.test(navigator.userAgent || '') && navigator.maxTouchPoints > 1)
+    ? ' On an iPhone or iPad, tap Download if you\u2019re asked, then open the Files app and look in Downloads.' : '';
   function deliver(blob, filename) {
     if (window.claude && window.claude.use) {
       return window.claude.use('downloads').then(function (d) { return d ? d.save({ filename: filename, data: blob }) : anchorSave(blob, filename); });
@@ -7102,7 +7111,7 @@
     var work = kind === 'pdf' ? window.GVExport.pdf(blocks, opts) : Promise.resolve(window.GVExport.docx(blocks, opts));
     return work
       .then(function (blob) { return deliver(blob, opts.base + (kind === 'pdf' ? '.pdf' : '.docx')); })
-      .then(function () { status(autoDownload ? 'Your download has started. If you don\u2019t see it in your Downloads folder, click Download PDF.' : 'Done. Your file has page numbers on every page.'); autoDownload = false; })
+      .then(function () { status((autoDownload ? 'Your download has started. If you don\u2019t see it in your Downloads folder, click Download PDF.' : 'Done. Your file has page numbers on every page.') + IOS_NOTE); autoDownload = false; })
       .catch(function (e) {
         if (e && e.code === 'declined') status('Cancelled.');
         else status('We could not create the file. Please try Print instead.', true);
