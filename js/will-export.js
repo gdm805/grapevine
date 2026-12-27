@@ -338,6 +338,11 @@
           if (/^(sub|article|plain|section|break|center)$/.test(nb.k)) break;
           var eh = est(nb); full += eh; if (!n) first = eh; n++;
         }
+        /* o.whole: a notary or witness section never splits across pages when it fits on one */
+        if (o.whole && /notar|witness/i.test(blocks[bi].t || '')) {
+          full = blocks.slice(bi + 1, k).reduce(function (h, nb) { return h + (nb.nb ? nlines(nb.t, 0, 0, 0) * 24.2 + (nb.nsig ? 20 : 0) + 4 : (nb.k === 'line' && /_{6}/.test(nb.t) ? 49 : est(nb) + 4)); }, 0);
+          return Math.min(head + full, BOTTOM - M);
+        }
         return full <= 330 ? head + full : head + Math.min(first, 58);
       }
 
