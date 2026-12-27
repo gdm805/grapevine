@@ -10,6 +10,15 @@
    Worker, add your Stripe key as a secret named STRIPE_SECRET_KEY, and paste the Worker's address into
    js/plans.js (GV_PAYMENT_CHECK_URL).
 
+   IT ALSO STARTS THE THANK-YOU EMAIL (27 Dec 2026, Greg): every 5 minutes a Cron Trigger runs "scheduled" at the
+   bottom. It asks Stripe for the last day's paid orders and hands each buyer's email address and name to the
+   "tovakin-leads" program, which sends the email once per order (the wording is there, in cloudflare/leads.js).
+   This is separate from unlocking documents, so a problem with the email can never hold up a purchase.
+   Settings it needs in Cloudflare: a service binding named MAIL to the Worker "tovakin-leads", and a Cron Trigger
+   set to every 5 minutes. To turn the email off, remove the Cron Trigger. Optional variable
+   THANKS_LOOKBACK_HOURS: how far back to look for orders (25 when not set; Stripe payment pages stay open for up
+   to 24 hours).
+
    THE ONE LIST YOU EDIT: PAYMENT_LINKS below says which plan each Stripe Payment Link sells. It must list
    the same links as js/checkout.js. When you switch from test links to live links, add the live ones here
    too (you can leave the test ones in), then click Deploy again in Cloudflare. */
@@ -110,5 +119,31 @@ export default {
 
     /* free = paid $0 with a 100%-off code (beta testers); the site then retires that browser's beta discount */
     return reply({ ok: true, plan: sold.plan, household: sold.household, doc: doc, session: session, free: s.amount_total === 0 });
+  },
+
+  async scheduled(event, env) {
+    if (!env.STRIPE_SECRET_KEY || !env.MAIL) { console.log('thank-you email not set up'); return; }
+    var since = Math.floor(Date.now() / 1000) - (Number(env.THANKS_LOOKBACK_HOURS) || 25) * 3600;
+    var after = '';
+    do {
+      var res = await fetch('https://api.stripe.com/v1/checkout/sessions?status=complete&limit=100&created[gte]=' + since +
+        '&expand[]=data.payment_link' + (after ? '&starting_after=' + after : ''), { headers: { Authorization: 'Bearer ' + env.STRIPE_SECRET_KEY } });
+      if (!res.ok) { console.log('thank-you: Stripe answered ' + res.status); return; }
+      var page = await res.json();
+      for (var s of page.data) {
+        /* document purchases only: not $0 test orders, and not printing orders for documents already bought */
+        var link = s.payment_link && typeof s.payment_link === 'object' ? s.payment_link.url : '';
+        var who = s.customer_details || {};
+        if (s.payment_status !== 'paid' || !s.amount_total || !PAYMENT_LINKS[link] || !who.email) continue;
+        try {
+          var sent = await env.MAIL.fetch('https://tovakin-leads.internal/thanks', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ session: s.id, email: who.email, name: who.name || '' })
+          });
+          if (!sent.ok) console.log('thank-you not sent, will retry: ' + sent.status);
+        } catch (e) { console.log('thank-you not sent, will retry: ' + e); }
+      }
+      after = page.has_more && page.data.length ? page.data[page.data.length - 1].id : '';
+    } while (after);
   }
 };

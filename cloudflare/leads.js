@@ -26,7 +26,13 @@
    CUSTOMER RATINGS (24 Dec 2026, Greg) -- POST /rating from js/rating.js (the payment-received page):
      saves the stars and comments in LEADS as "rating:..." (one per Stripe receipt, kept until deleted by hand) and
      emails them to NOTIFY_TO. If that email fails, the daily Cron Trigger tries again. Nothing is posted anywhere
-     automatically. The receipt number isn't checked here: look it up in Stripe before posting a comment. */
+     automatically. The receipt number isn't checked here: look it up in Stripe before posting a comment.
+
+   THANK-YOU EMAIL (27 Dec 2026, Greg) -- to everyone who buys, whatever they bought, once per order:
+     the Worker "payment-check" sees a new paid order in Stripe and hands the buyer's email address and first name to
+     this Worker over a private Cloudflare "service binding" (never over the public internet: see THANKS_HOST). This
+     Worker sends the email and remembers only a scrambled receipt number ("thanks:...", 90 days), so nobody is
+     thanked twice. Edit the wording in thanksLetter below. */
 const ALLOWED = ['https://www.tovakin.com', 'https://tovakin.com'];
 const SITE = 'https://www.tovakin.com/';
 const PAGES = { will: 'will.html', trust: 'trust.html' };
@@ -132,6 +138,53 @@ function checklistLetter(lead, workerUrl, step, env) {
     '<p>Questions? Just reply to this email.</p><p>Tovakin<br>support@tovakin.com</p>' + foot + '</div>' };
 }
 
+/* ---- thank-you email after a purchase ---- */
+/* Only a service binding can call this Worker by this made-up host name. A request from the internet always arrives
+   under the Worker's real address, so nobody outside can use /thanks to send email. */
+const THANKS_HOST = 'tovakin-leads.internal';
+function firstName(full) {
+  const n = String(full || '').trim().split(/\s+/)[0];
+  if (!/^\p{L}[\p{L}'’-]{1,19}$/u.test(n)) return '';
+  /* "LINDA" or "linda" becomes "Linda"; "DeShawn" is left alone */
+  return n === n.toUpperCase() || n === n.toLowerCase() ? n[0].toUpperCase() + n.slice(1).toLowerCase() : n;
+}
+function thanksLetter(order) {
+  const name = firstName(order.name);
+  return {
+    subject: 'Thank you for choosing Tovakin',
+    html: '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#222;max-width:560px">' +
+      '<p>Hi' + (name ? ' ' + esc(name) : '') + ',</p>' +
+      '<p>Thank you for your purchase. We know these documents matter to you and your family, and we appreciate you choosing Tovakin.</p>' +
+      '<p><strong>Before you sign,</strong> please read the signing steps. Each document has its own, such as who must be there when you sign.</p>' +
+      '<p><a href="' + SITE + 'signing.html" style="' + BTN + '">See the signing steps</a></p>' +
+      '<p><strong>How did it go?</strong> Good or bad, <a href="' + esc(SITE + 'rate.html?session_id=' + encodeURIComponent(order.session)) + '">your honest star rating</a> helps us improve. It takes about a minute.</p>' +
+      '<p>If you have a question or something isn\'t right, just reply to this email.</p>' +
+      '<p>Greg<br>Tovakin<br>support@tovakin.com</p>' +
+      '<p style="font-size:12px;color:#777">You\'re getting this one email because you bought from tovakin.com. Your receipt comes separately from Stripe. ' +
+      'Tovakin is not a law firm and does not give legal advice.</p></div>'
+  };
+}
+async function sendThanks(request, env) {
+  const reply = (o, status) => new Response(JSON.stringify(o), { status, headers: { 'Content-Type': 'application/json' } });
+  if (!env.LEADS || !env.MS_CLIENT_SECRET) return reply({ error: 'setup' }, 500);
+  const o = await request.json(), email = String(o.email || '').trim();
+  if (!/^cs_(test|live)_[A-Za-z0-9]{10,200}$/.test(o.session || '')) return reply({ error: 'session' }, 400);
+  if (email.length > 200 || !/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(email)) return reply({ error: 'email' }, 400);
+  const key = 'thanks:' + await sha(o.session);
+  if (await env.LEADS.get(key)) return reply({ ok: true, already: true }, 200);
+  /* remembered before sending, so a slow send can't go out twice; forgotten again if it fails, so it's retried */
+  await env.LEADS.put(key, '1', { expirationTtl: 90 * 86400 });
+  try {
+    const m = thanksLetter(o);
+    await sendMail(env, await graphToken(env), email, m.subject, m.html);
+  } catch (e) {
+    console.log('thank-you send failed, will retry', String(e));
+    await env.LEADS.delete(key);
+    return reply({ error: 'send' }, 502);
+  }
+  return reply({ ok: true }, 200);
+}
+
 /* ---- customer ratings ---- */
 function ratingLetter(r) {
   const row = (k, v) => '<p><strong>' + k + ':</strong> ' + esc(v).replace(/\n/g, '<br>') + '</p>';
@@ -156,6 +209,7 @@ export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
     const url = new URL(request.url), base = url.origin;
+    if (url.hostname === THANKS_HOST) return request.method === 'POST' && url.pathname === '/thanks' ? sendThanks(request, env) : json({ error: 'not found' }, 404, origin);
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
 
     if (request.method === 'GET' && url.pathname === '/stop') {
