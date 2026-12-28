@@ -36,7 +36,9 @@
 /* EMAILED DOCUMENTS (27 Dec 2026, Greg) -- /docs/... from js/email-docs.js and js/my-documents.js:
      a customer who has paid can ask for a link to their finished PDF. They must tick the consent box first.
      - The PDF is encrypted before it is stored. The key is in the emailed link and nowhere else, so the stored file
-       can't be opened from the Cloudflare dashboard.
+       can't be opened from the Cloudflare dashboard. The page sends the key in the body of a request, never in an
+       address or header, because Cloudflare's logs record those. The download address carries a throwaway code instead,
+       which stops working after 10 minutes (docTicket).
      - The link goes only to the email address on the Stripe order, never to one typed on the page.
      - It stops working after DOCS_HOURS; the 15-minute Cron Trigger deletes the file. "Delete my copy now" is on the page.
      - A record that they agreed (a scrambled receipt number, the date and the wording's version) is kept 2 years.
@@ -47,6 +49,7 @@ const DOCS_HOURS = 48;
 const DOCS_CRON = '*/15 * * * *';
 const DOCS_MAX = 25 * 1024 * 1024;
 const DOCS_A_DAY = 5;   /* per order */
+const TICKET_SECONDS = 600;
 const ALLOWED = ['https://www.tovakin.com', 'https://tovakin.com'];
 const SITE = 'https://www.tovakin.com/';
 const PAGES = { will: 'will.html', trust: 'trust.html' };
@@ -223,6 +226,18 @@ function hex(b) { return [...b].map(x => x.toString(16).padStart(2, '0')).join('
 async function docKeys(t) {
   return { file: 'docs/' + hex(await hash('file:' + t)), key: await crypto.subtle.importKey('raw', await hash('key:' + t), 'AES-GCM', false, ['encrypt', 'decrypt']) };
 }
+async function seal(key, data) { const iv = crypto.getRandomValues(new Uint8Array(12)); return { iv: hex(iv), data: await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, data) }; }
+function unhex(s) { return new Uint8Array(s.match(/../g).map(x => parseInt(x, 16))); }
+/* a throwaway code for the download address. The key is kept for 10 minutes, itself locked with that code. */
+async function docTicket(env, t) {
+  const code = hex(crypto.getRandomValues(new Uint8Array(32))), k = await docKeys(code), s = await seal(k.key, enc.encode(t));
+  await env.LEADS.put('docsticket:' + k.file, JSON.stringify({ iv: s.iv, data: hex(new Uint8Array(s.data)) }), { expirationTtl: TICKET_SECONDS });
+  return code;
+}
+async function fromTicket(env, code) {
+  const k = await docKeys(code), s = JSON.parse(await env.LEADS.get('docsticket:' + k.file) || 'null');
+  return s ? new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unhex(s.iv) }, k.key, unhex(s.data))) : '';
+}
 function docsLetter(name, link, until) {
   const when = new Date(until).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' Pacific time';
   const P = '<p style="margin:0 0 16px">';
@@ -240,7 +255,6 @@ function docsLetter(name, link, until) {
 }
 async function docsRequest(request, env, url, origin) {
   if (!env.DOCS || !env.LEADS) return json({ error: 'setup' }, 500, origin);
-  const t = url.searchParams.get('t') || '', goodT = /^[a-f0-9]{64}$/.test(t);
 
   if (request.method === 'POST' && url.pathname === '/docs/send') {
     if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
@@ -260,12 +274,12 @@ async function docsRequest(request, env, url, origin) {
     if (String.fromCharCode(...new Uint8Array(body.slice(0, 5))) !== '%PDF-') return json({ error: 'not a pdf' }, 400, origin);
     await env.LEADS.put(dayK, String(n + 1), { expirationTtl: 2 * 86400 });
 
-    const token = hex(crypto.getRandomValues(new Uint8Array(32))), k = await docKeys(token), iv = crypto.getRandomValues(new Uint8Array(12));
+    const token = hex(crypto.getRandomValues(new Uint8Array(32))), k = await docKeys(token), sealed = await seal(k.key, body);
     const until = now + DOCS_HOURS * 3600000;
     /* only one copy per order: asking again replaces the last one, and its link stops working */
     const lastK = 'docslast:' + order, last = await env.LEADS.get(lastK);
     if (last) await env.DOCS.delete(last);
-    await env.DOCS.put(k.file, await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, k.key, body), { customMetadata: { until: String(until), iv: hex(iv) } });
+    await env.DOCS.put(k.file, sealed.data, { customMetadata: { until: String(until), iv: sealed.iv } });
     await env.LEADS.put(lastK, k.file, { expirationTtl: DOCS_HOURS * 3600 });
     await env.LEADS.put('docsagreed:' + order + ':' + now, JSON.stringify({ at: new Date(now).toISOString(), wording: agree }), { expirationTtl: 730 * 86400 });
     try {
@@ -279,17 +293,21 @@ async function docsRequest(request, env, url, origin) {
     return json({ ok: true, to: who.email.replace(/^(.)[^@]*/, '$1•••'), until }, 200, origin);
   }
 
-  if (!goodT) return json({ error: 'gone' }, 410, origin);
+  const good = x => /^[a-f0-9]{64}$/.test(x), download = request.method === 'GET' && url.pathname === '/docs/file';
+  if (!download && request.method !== 'POST') return json({ error: 'not found' }, 404, origin);
+  let t = '';
+  if (download) { const code = url.searchParams.get('c') || ''; t = good(code) ? await fromTicket(env, code) : ''; }
+  else t = (await request.text()).slice(0, 100);
+  if (!good(t)) return json({ error: 'gone' }, 410, origin);
   const k = await docKeys(t);
-  if (request.method === 'POST' && url.pathname === '/docs/delete') { await env.DOCS.delete(k.file); return json({ ok: true }, 200, origin); }
-  if (request.method !== 'GET') return json({ error: 'not found' }, 404, origin);
+  if (url.pathname === '/docs/delete') { await env.DOCS.delete(k.file); return json({ ok: true }, 200, origin); }
   const info = await env.DOCS.head(k.file), until = info ? Number(info.customMetadata.until) : 0;
   if (!info || Date.now() >= until) { if (info) await env.DOCS.delete(k.file); return json({ error: 'gone' }, 410, origin); }
   if (url.pathname === '/docs/info') return json({ ok: true, until }, 200, origin);
-  if (url.pathname === '/docs/file') {
+  if (url.pathname === '/docs/ticket') return json({ ok: true, code: await docTicket(env, t) }, 200, origin);
+  if (download) {
     const o = await env.DOCS.get(k.file);
-    const iv = new Uint8Array(o.customMetadata.iv.match(/../g).map(x => parseInt(x, 16)));
-    const pdf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, k.key, await o.arrayBuffer());
+    const pdf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unhex(o.customMetadata.iv) }, k.key, await o.arrayBuffer());
     return new Response(pdf, { headers: { 'Content-Type': 'application/pdf', 'Content-Disposition': 'attachment; filename="Tovakin-Documents.pdf"', 'Cache-Control': 'no-store, private', 'Referrer-Policy': 'no-referrer', 'X-Robots-Tag': 'noindex' } });
   }
   return json({ error: 'not found' }, 404, origin);
