@@ -88,3 +88,10 @@
 .sp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .state-pick #doc-pick { max-width: 100%; }
 @media (max-width: 760px) { .sp-inline { white-space: normal; } .state-pick #doc-pick { width: 100%; max-width: 100%; font-size: 24px; } }
+
+/* every state's guide, listed under the main article on the topic */
+.guide-list { margin-top: 44px; }
+.guide-list h2 { font-size: clamp(24px, 3vw, 30px); line-height: 1.15; margin-bottom: 16px; }
+.guide-list ul { list-style: none; margin: 0; padding: 0; columns: 3 170px; column-gap: 24px; }
+.guide-list li { break-inside: avoid; }
+.guide-list a { display: inline-block; padding: 7px 0; font-size: 17px; }

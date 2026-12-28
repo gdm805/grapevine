@@ -18,7 +18,7 @@
       var slug = chunk.slice(0, nl).trim();
       var rest = chunk.slice(nl + 1), cut = rest.search(/^---\s*$/m);
       if (cut < 0) return;
-      var a = { slug: slug, title: slug, category: 'General', date: '', summary: '', image: '', alt: '', place: '', body: rest.slice(cut).replace(/^---\s*\n/, '').trim() };
+      var a = { slug: slug, title: slug, category: 'General', date: '', summary: '', image: '', alt: '', place: '', related: '', body: rest.slice(cut).replace(/^---\s*\n/, '').trim() };
       rest.slice(0, cut).split('\n').forEach(function (l) {
         var m = /^(\w+):\s*(.*)$/.exec(l.trim());
         if (m && a.hasOwnProperty(m[1])) a[m[1]] = m[2].trim();
@@ -164,10 +164,20 @@
     return '<figure class="photo photo-article"><picture><source type="image/webp" srcset="' + esc(base) + '-800.webp' + q + ' 800w, ' + esc(base) + '-1600.webp' + q + ' 1600w" sizes="' + sizes + '">' +
       '<img src="' + esc(base) + '-1600.jpg' + q + '" alt="' + esc(a.alt) + '" width="1600" height="' + (PHOTO_H[a.image] || 1000) + '" decoding="async"></picture></figure>';
   }
+  var GUIDE_RELATED = {};
+  GUIDE_RELATED[STATE_CAT] = ['what-is-a-will', 'how-much-does-a-will-cost', 'do-i-need-a-lawyer-to-make-a-will'];
+  GUIDE_RELATED[TRUST_CAT] = ['what-is-a-living-trust', 'how-much-does-a-living-trust-cost', 'why-a-living-trust'];
+  GUIDE_RELATED[NOWILL_CAT] = ['dying-without-a-will', 'what-is-probate', 'what-is-a-will'];
+  GUIDE_RELATED[PROBATE_CAT] = ['what-is-probate', 'beneficiary-designations', 'why-a-living-trust'];
   function articleView(a) {
-    var related = isGuide(a) ? articles.filter(function (x) { return !isGuide(x); }).slice(0, 2)
-      : articles.filter(function (x) { return x.slug !== a.slug && x.category === a.category; }).slice(0, 2);
-    if (related.length < 2) related = related.concat(articles.filter(function (x) { return x.slug !== a.slug && related.indexOf(x) < 0; })).slice(0, 2);
+    /* "Keep reading": the article's own "related:" line, then the newest in its category (same rules as
+       related_to() in tools/build_learn.py, which makes the real article pages) */
+    var named = GUIDE_RELATED[a.category] || a.related.split(',').map(function (s) { return s.trim(); });
+    var related = named.map(function (s) { return articles.filter(function (x) { return x.slug === s && s !== a.slug; })[0]; }).filter(Boolean);
+    if (related.length < 2) {
+      var topics = articles.filter(function (x) { return !isGuide(x) && x.slug !== a.slug && related.indexOf(x) < 0; });
+      related = related.concat(topics.filter(function (x) { return x.category === a.category; }), topics.filter(function (x) { return x.category !== a.category; })).slice(0, 2);
+    }
     return '<article class="article"><div class="container narrow">' +
       '<a class="back" href="#"><svg class="ico flip" aria-hidden="true"><use href="#i-arrow"/></svg> All articles</a>' +
       '<p class="post-cat">' + esc(a.category) + '</p><h1>' + esc(a.title) + '</h1>' +
