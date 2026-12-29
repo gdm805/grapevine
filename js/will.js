@@ -6341,7 +6341,7 @@
         '<ul>' + miss.map(function (s) { return '<li><button type="button" class="link" data-goto="' + esc(s.id) + '">' + esc(s.label || s.id) + '</button>: ' + esc(validateStep(s.id)[0] || '') + '</li>'; }).join('') + '</ul></div>');
     }
     if (stepId === 'review' && flow && flow.docs.indexOf(docId) > -1 && !missingSteps().length) window.GVFlow.markDone(docId);
-    /* everything answered: the emailed reminders stop (js/flow.js) */
+    /* everything answered: the emailed reminders now say it's ready to download (js/flow.js) */
     if (stepId === 'review' && !BLANK && window.GVReminders && !missingSteps().length) window.GVReminders.check(kindKey);
     if (stepId === 'review') {
       if (inFlow) {

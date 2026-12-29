@@ -211,38 +211,44 @@ window.GVFlow = (function () {
   return { start: start, rebuild: rebuild, upgrade: upgrade, needsAbout: needsAbout, current: current, useTrust: useTrust, markDone: markDone, clear: clear, baseOf: baseOf, baseLabel: function (id) { return LABELS[baseOf(id)] || baseOf(id); }, pageFor: pageFor, labelFor: labelFor, plans: FLOWS };
 })();
 
-/* STOP THE REMINDERS WHEN THEY FINISH (29 Dec 2026, Greg). Someone who asked for a link back (js/save-later.js) gets up to
-   3 reminders. The answers never leave this browser, so this browser has to say when the document is finished. It sends
-   only the code it was given at sign-up, to cloudflare/leads.js, which then deletes the email address.
-   Finished = every question answered: for a package, in every document in it. A purchase counts too.
-   If the message doesn't get through, the code is kept and it is tried again on the next page. */
+/* WHAT THE EMAILED REMINDERS NEED TO KNOW (29 Dec 2026, Greg). Someone who asked for a link back (js/save-later.js) gets up
+   to 3 reminders. The answers never leave this browser, so this browser has to say when
+     - every question is answered (for a package, in every document in it): "ready", and the reminders say it's ready;
+     - it's bought: "done", and the reminders stop. (cloudflare/leads.js also sees purchases made with the same email.)
+   It sends only the code it was given at sign-up. If a message doesn't get through, it is tried again on the next page. */
 window.GVReminders = (function () {
   var KEY = 'grapevine.savelater.v1', API = 'https://tovakin-leads.gdm805.workers.dev', busy = {};
   function state() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   function keep(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { /* ignore */ } }
-  function finished(doc, answered) {
+  function stage(doc, answered) {
     var F = window.GVFlow, Pay = window.GVPay, kinds = doc === 'will' ? ['will'] : ['trust', 'trustjoint'];
-    if (Pay && kinds.some(function (k) { return Pay.hasPaid(k); })) return true;
+    if (Pay && kinds.some(function (k) { return Pay.hasPaid(k); })) return 'done';
     var f = F.current();
     if (f && f.docs && f.docs.some(function (id) { return kinds.indexOf(F.baseOf(id)) > -1; })) {
-      return f.docs.every(function (id) { return (f.done || []).indexOf(id) > -1; });
+      return f.docs.every(function (id) { return (f.done || []).indexOf(id) > -1; }) ? 'ready' : '';
     }
-    return kinds.indexOf(answered) > -1;
+    return kinds.indexOf(answered) > -1 ? 'ready' : '';
   }
-  /* answered: the document on this page, when its last question has just been answered (js/will.js) */
+  /* answered: the document on this page, when its last question has just been answered (js/will.js).
+     due = what still has to be sent, told = what has been */
   function check(answered) {
     try {
       if (window.top !== window) return;
       var s = state(), ids = s.ids || {};
       Object.keys(ids).forEach(function (doc) {
-        var id = ids[doc];
-        if (busy[id] || !((s.over || {})[doc] || finished(doc, answered))) return;
+        var id = ids[doc], now = stage(doc, answered) || (s.due || {})[doc];
+        if (!now || busy[id] || (s.told || {})[doc] === now) return;
         busy[id] = true;
-        s.over = s.over || {}; s.over[doc] = 1; keep(s);
-        fetch(API + '/done', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: id }), keepalive: true })
+        s.due = s.due || {}; s.due[doc] = now; keep(s);
+        fetch(API + '/' + now, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: id }), keepalive: true })
           .then(function (r) {
-            if (!r.ok) throw new Error('done');
-            var now = state(); if (now.ids && now.ids[doc] === id) delete now.ids[doc]; if (now.over) delete now.over[doc]; keep(now);
+            if (!r.ok) throw new Error(now);
+            busy[id] = false;
+            var t = state(); if (!t.ids || t.ids[doc] !== id) return;
+            if (t.due) delete t.due[doc];
+            t.told = t.told || {};
+            if (now === 'done') { delete t.ids[doc]; delete t.told[doc]; } else t.told[doc] = now;
+            keep(t);
           })
           .catch(function () { busy[id] = false; });
       });
