@@ -13,8 +13,8 @@
   function card(h) { root.innerHTML = '<div class="paid-card">' + h + '</div>'; }
   function gone() {
     card('<h1>This link has expired</h1><p class="lead">Links work for 48 hours. We’ve deleted our copy, or a newer link replaced this one.</p>' +
-      '<p>To get your documents again, open tovakin.com on the device and browser you used to make them. You can download them there or ask for a new link.</p>' +
-      '<div class="paid-actions"><a class="btn btn-primary" href="package.html">Go to my package</a></div>' +
+      '<p>To get your documents again, use the same device and browser you made them in, go to tovakin.com and choose “My documents” in the menu. You can download them there or ask for a new link.</p>' +
+      '<div class="paid-actions"><a class="btn btn-primary" href="my-documents.html">Go to My documents</a></div>' +
       '<p class="paid-note">Need help? Email <a href="mailto:support@tovakin.com">support@tovakin.com</a>.</p>');
   }
   function trouble() {
