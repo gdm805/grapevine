@@ -175,6 +175,17 @@ window.GVFlow = (function () {
     return nextPage(f);
   }
 
+  /* THE LINK IN "PICK UP WHERE YOU LEFT OFF" EMAILS (29 Dec 2026, Greg): it named trust.html or will.html, which is the
+     wrong page for a couple's joint trust and looks like a blank start in any other browser. My documents finds what is
+     really saved here. New emails link there directly (cloudflare/leads.js); this is for the ones already sent. */
+  (function () {
+    try {
+      if (window.top !== window || !/(^|\/)(will|trust)\.html$/.test(location.pathname)) return;
+      var q = new URLSearchParams(location.search);
+      if (q.get('utm_source') === 'email' && /^(savelater|reminder)$/.test(q.get('utm_medium') || '')) location.replace('my-documents.html' + location.search);
+    } catch (e) { /* ignore */ }
+  })();
+
   /* START FROM A LINK (17 Dec 2026, Greg): will.html?plan=essentials or trust.html?plan=trustonly starts that
      package, the same as its Start button on the pricing page -- so the home page and the ads can send people
      straight into the questions. Since 22 Dec 2026 (Greg) the home page starts the SHORT versions: plan=will (the

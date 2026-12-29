@@ -6688,6 +6688,11 @@
       if (SPOUSE2 || inFlowNow()) return;
       var page = location.pathname.split('/').pop() || '';
       if (!/\.html$/.test(page)) return;
+      /* just opening another document doesn't replace the one already under way (29 Dec 2026) */
+      if (stepId === 'start') {
+        var was = JSON.parse(localStorage.getItem('grapevine.lastdoc.v1') || 'null'), ans = was && was.ls && was.ls !== LS_KEY && JSON.parse(localStorage.getItem(was.ls) || 'null');
+        if (ans && ans.step && ans.step !== 'start') return;
+      }
       localStorage.setItem('grapevine.lastdoc.v1', JSON.stringify({ ls: LS_KEY, page: page, label: window.GVFlow ? window.GVFlow.baseLabel(kindKey) : '', paid: paidUp() }));
     } catch (e) { /* ignore */ }
   }
