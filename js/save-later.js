@@ -1,7 +1,8 @@
 /* SAVE FOR LATER (17 Dec 2026, Greg). On the Will and Living Trust pages, once someone is past the first
    screen, a small box offers: "Not finishing today? We'll email you a link back." The email address (and which
    document: will or trust) goes to the Cloudflare program "tovakin-leads" (cloudflare/leads.js), which emails
-   them a link from support@tovakin.com and one reminder two days later. Nothing else is sent: never their
+   them a link from support@tovakin.com and up to 3 reminders over the next week, which stop when they finish (the
+   code it sends back is kept here and used by GVReminders in js/flow.js). Nothing else is sent: never their
    answers, name or anything they typed into the document. Their answers stay saved in this browser only.
    Set the program's web address below; while it is '' the box doesn't show. */
 window.GV_LEADS_URL = 'https://tovakin-leads.gdm805.workers.dev';
@@ -25,7 +26,7 @@ window.GV_LEADS_URL = 'https://tovakin-leads.gdm805.workers.dev';
           '<input class="input" id="sl-email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>' +
           '<button type="submit" class="btn btn-secondary">Email me a link</button>' +
         '</div>' +
-        '<p class="sl-fine">One email now and one reminder. Nothing else. <button type="button" class="link" data-sl-no>No thanks</button></p>' +
+        '<p class="sl-fine">One email now, then up to 3 reminders over the next week. They stop when you finish. <button type="button" class="link" data-sl-no>No thanks</button></p>' +
         '<p class="sl-msg" role="status"></p>' +
       '</form>';
     var step = document.getElementById('will-step');
@@ -46,7 +47,9 @@ window.GV_LEADS_URL = 'https://tovakin-leads.gdm805.workers.dev';
       }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok && j.ok, j: j }; }); })
         .then(function (res) {
           if (!res.ok) throw new Error(res.j && res.j.error);
-          remember('sent', kind === 'will' ? 'will' : 'trust');
+          var doc = kind === 'will' ? 'will' : 'trust', ids = state().ids || {};
+          remember('sent', doc);
+          if (res.j.id) { ids[doc] = res.j.id; remember('ids', ids); if (window.GVReminders) window.GVReminders.check(); }
           form.innerHTML = '<p class="sl-head"><strong>Sent.</strong> Check your inbox for a link back. Come back on this same device and browser and your answers will be here.</p>';
         })
         .catch(function () { btn.disabled = false; msg.textContent = 'That didn’t go through. Please try again, or email support@tovakin.com.'; });
