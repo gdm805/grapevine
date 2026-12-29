@@ -68,6 +68,12 @@
     text.split('\n').forEach(function (raw) {
       var line = raw.trim(), m;
       if (!line) { flush(); return; }
+      /* a download box: "!download Heading | free/file.pdf | Description" (same rule in tools/build_learn.py) */
+      if ((m = /^!download\s+([^|]+)\|\s*(free\/[\w\-]+\.pdf)\s*\|(.+)$/.exec(line))) {
+        flush();
+        html += '<aside class="dl-box"><div><h2>' + esc(m[1].trim()) + '</h2><p>' + inline(m[3].trim()) + '</p></div><a class="btn btn-primary" href="' + m[2] + '" target="_blank" rel="noopener">Download (PDF)</a></aside>';
+        return;
+      }
       if (line.charAt(0) === '|') { if (para.length || ul.length) { var t = tbl; tbl = []; flush(); tbl = t; } tbl.push(line); return; }
       if (tbl.length) flush();
       if ((m = /^##\s+(.*)$/.exec(line))) { flush(); html += '<h2>' + inline(m[1]) + '</h2>'; }

@@ -30,6 +30,7 @@ window.LEARN_ARTICLES = String.raw`
 //
 //  In the article text you can use:
 //      ## A heading            - a bullet point           **bold**
+//      !download Heading | free/file.pdf | Description      (a box with a download button)
 //      [link words](https://example.com)      or a link to a page on this site, like [pricing](pricing.html)
 //
 //  Categories you use become the filter buttons automatically.
@@ -305,7 +306,7 @@ You can [write your durable power of attorney](dpoa.html) here.
 title: What is probate? How it works, time and cost
 category: Trusts
 date: 2026-10-26
-updated: 2026-12-28
+updated: 2026-12-29
 summary: Probate is the court process that settles a person's estate after death. See what probate court does, how long it takes, what it costs and how to avoid it.
 image: learn-probate
 alt: Illustration of a probate court filing
@@ -340,6 +341,8 @@ A probate court generally:
 - **What is left is distributed.** It goes to the people named in the will, or to relatives under state law.
 
 Not every case means a trip to the courthouse. Many states have an informal version for estates no one is fighting over. In Massachusetts, for example, informal probate is handled by a magistrate with [no hearings](https://www.mass.gov/info-details/learn-about-the-types-of-probate-for-an-estate).
+
+!download Free probate checklist | free/tovakin-probate-checklist.pdf | Two printable pages for families and executors: the steps in order, the papers to gather and the dates to know. No sign-up needed.
 
 ## What goes through probate, and what doesn't
 

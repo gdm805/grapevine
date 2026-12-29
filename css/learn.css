@@ -95,3 +95,11 @@
 .guide-list ul { list-style: none; margin: 0; padding: 0; columns: 3 170px; column-gap: 24px; }
 .guide-list li { break-inside: avoid; }
 .guide-list a { display: inline-block; padding: 7px 0; font-size: 17px; }
+
+/* a free download inside an article (29 Dec 2026): a "!download" line in learn/articles.js */
+.dl-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 32px; margin: 32px 0; padding: clamp(20px, 3vw, 30px); background: var(--grape-tint); border-radius: var(--r-xl); }
+.dl-box > div { flex: 1 1 300px; }
+.prose .dl-box h2 { font-size: clamp(24px, 2.8vw, 30px); margin: 0 0 8px; }
+.prose .dl-box p { font-size: 17px; line-height: 1.55; margin: 0; }
+.prose .dl-box .btn { color: #fff; }
+@media (max-width: 720px) { .dl-box .btn { width: 100%; } }
