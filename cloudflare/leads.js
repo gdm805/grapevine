@@ -2,10 +2,11 @@
    The Will and Living Trust pages' "Not finishing today?" box (js/save-later.js) sends an email address here.
    This program:
      1. emails that person a link back to their Will or Living Trust, from support@tovakin.com (Microsoft 365);
-     2. two days later, emails ONE reminder (a daily Cron Trigger runs the check), then forgets the address;
+     2. emails up to REMINDERS reminders, REMIND_EVERY days apart, until they buy (a daily Cron Trigger runs the
+        check), then forgets the address. See REMINDERS below;
      3. emails Greg a short "new lead" note, if NOTIFY_TO is set.
    Every email has a one-click "stop" link that deletes the address at once. Nothing else is stored: just the
-   email address, will or trust, and the date. Addresses are deleted after the reminder (or after 7 days).
+   email address, the first name if they gave one, will or trust, whether every question is answered, and the date. Addresses are deleted after the last reminder (always within 10 days).
 
    Setup (Cloudflare dashboard):
      - KV namespace "tovakin-leads", bound to this Worker as LEADS
@@ -45,6 +46,18 @@
      Setup: R2 bucket "tovakin-doc-links" bound as DOCS, with a lifecycle rule deleting objects after 3 days (a
      backstop); service binding CHECK to grapevine-payment-check; a second Cron Trigger, exactly DOCS_CRON below.
      The wording is in js/email-docs.js; privacy.html section 2 says the same. Change them together. */
+/* REMINDERS ABOUT UNFINISHED DOCUMENTS (29 Dec 2026, Greg): how many, and how many days apart. They stop early when
+     - they buy anything with the same email address (sendThanks), or their browser shows a purchase (/done, js/flow.js);
+     - they click the stop link.
+   Answering every question doesn't stop them; it changes the wording from "pick up where you left off" to "ready to
+   download". The answers never leave their browser, so that browser says so, with the code it got at sign-up (/ready).
+   All of them go out inside a week because Safari can erase a site's saved answers after 7 days without a visit.
+   One email per address at a time, however many documents they saved. The first reminder is the one people have always
+   been told about; the others need the POSTAL_ADDRESS variable (CAN-SPAM) and wait until it is set.
+   People who signed up before this change were promised a single reminder, and that is what they get.
+   The numbers are also in js/save-later.js and privacy.html: change them together. */
+const REMINDERS = 3;
+const REMIND_EVERY = 2;
 const DOCS_HOURS = 48;
 const DOCS_CRON = '*/15 * * * *';
 const DOCS_MAX = 25 * 1024 * 1024;
@@ -101,13 +114,46 @@ function frame(body, note) {
     '<p style="margin:0 0 8px;font-size:12px;color:#666">' + note + '</p>' +
     '<p style="margin:0;font-size:12px;color:#666">' + COMPANY + '</p></td></tr></table></div>';
 }
+/* reminder number n (1 to REMINDERS); docs = what they saved, ['will'], ['trust'] or both; ready = every question is
+   answered and only the purchase is left. The name is the one they typed in the box, if they gave one. */
+function reminderLetter(lead, docs, n, ready, workerUrl, env) {
+  const page = 'my-documents.html', link = SITE + page + '?utm_source=email&utm_medium=reminder&utm_content=' + n;
+  const stop = workerUrl + '/stop?id=' + lead.id;
+  const what = docs.map(d => NAMES[d]).join(' and '), two = docs.length > 1, last = n >= REMINDERS, name = firstName(lead.name);
+  const it = two ? 'them' : 'it', P = '<p style="margin:0 0 16px">';
+  const open = ready ? [
+    'Good news: you\'ve answered every question for your ' + what + '. The hard part is done! All that\'s left is to read ' + it + ' through and download ' + it + '.',
+    'Just checking in. Your ' + what + ' ' + (two ? 'are' : 'is') + ' all filled in and ready for you to read and download whenever you have a few minutes.',
+    'This is our last note about your ' + what + '. You\'ve done all the work, and we\'d love to see you finish. ' + (two ? 'They\'re' : 'It\'s') + ' ready to read and download.'
+  ] : [
+    'Thanks for starting your ' + what + ' with us. You\'ve already made a good start, and you can pick up right where you left off.',
+    'Just checking in on your ' + what + '. Life gets busy, we know! There are still a few questions left, and you can do them a little at a time.',
+    'This is our last note about your ' + what + '. You\'ve already made a start, and we\'d love to help you finish.'
+  ];
+  const subject = ready ? ['your ' + what + ' ' + (two ? 'are' : 'is') + ' ready', 'your ' + what + ' ' + (two ? 'are' : 'is') + ' still here for you', 'one last note about your ' + what]
+    : ['your ' + what + ' ' + (two ? 'are' : 'is') + ' waiting for you', 'ready to pick up where you left off?', 'one last note about your ' + what];
+  const i = Math.min(n, open.length) - 1, sub = subject[i];
+  return {
+    subject: name ? name + ', ' + sub : sub[0].toUpperCase() + sub.slice(1),
+    html: frame(P + 'Hi' + (name ? ' ' + esc(name) : '') + ',</p>' + P + open[i] + '</p>' +
+      '<p style="margin:24px 0;text-align:center"><a href="' + esc(link) + '" style="' + BTN + ';font-size:18px;padding:16px 32px">' + (ready ? 'Open my documents' : 'Continue my documents') + '</a></p>' +
+      P + 'Or go to <a href="' + esc(link) + '" style="color:#2f6fdb">www.tovakin.com/' + page + '</a>. <strong>Use the same phone or computer, and the same browser, you started in.</strong> Your answers are saved there, not on our servers.</p>' +
+      (last ? P + 'One tip: some browsers, including Safari on iPhone, can erase saved answers after about a week without a visit, so it\'s best not to wait too long.</p>' : '') +
+      P + (ready ? 'You pay only when you download, and every purchase has a 30-day money-back guarantee.' : 'It\'s free to finish and read everything. You pay only when you download, and every purchase has a 30-day money-back guarantee.') + '</p>' +
+      P + '<strong>Need a hand?</strong> Reply to this email, write to <a href="mailto:support@tovakin.com" style="color:#2f6fdb">support@tovakin.com</a>, or tap <strong>Help</strong> at the top of <a href="' + SITE + '" style="color:#2f6fdb">our website</a> to chat with our automated assistant any time.</p>',
+      'You asked us at tovakin.com to email you a link and reminders. ' + (last ? 'This is the last one. ' : 'We send ' + REMINDERS + ' at most, and they stop when you buy. ') +
+      '<a href="' + esc(stop) + '" style="color:#666">Stop the reminders</a> (one click; we delete your address).' +
+      (env.POSTAL_ADDRESS ? '<br>' + esc(env.POSTAL_ADDRESS) : ''))
+  };
+}
+/* the link they asked for, sent at once. reminder = true only for people who signed up before 29 Dec 2026 */
 function letter(lead, workerUrl, reminder) {
   const link = SITE + 'my-documents.html?utm_source=email&utm_medium=' + (reminder ? 'reminder' : 'savelater');
   const stop = workerUrl + '/stop?id=' + lead.id;
   const name = NAMES[lead.doc];
   return {
     subject: reminder ? 'Your ' + name + ' is waiting for you' : 'Your link back to your ' + name,
-    html: frame('<p>Hi,</p>' +
+    html: frame('<p>Hi' + (firstName(lead.name) ? ' ' + esc(firstName(lead.name)) : '') + ',</p>' +
       (reminder ? '<p>Just a reminder that your ' + name + ' on Tovakin is saved and ready when you are.</p>'
                 : '<p>Here is your link to pick up your ' + name + ' where you left off.</p>') +
       '<p><a href="' + esc(link) + '" style="display:inline-block;background:#2f6fdb;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Continue my ' + name + '</a></p>' +
@@ -115,7 +161,7 @@ function letter(lead, workerUrl, reminder) {
       'If the button opens somewhere else, open that browser, go to tovakin.com and choose <strong>My documents</strong> in the menu.</p>' +
       '<p>It\'s free to finish and read your whole document; you pay only when you download it, and every purchase has a 30-day money-back guarantee.</p>' +
       '<p>Questions? Just reply to this email.</p>',
-      'You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : 'We\'ll send one reminder in two days. ') +
+      'You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : 'If you don\'t finish, we\'ll send up to ' + REMINDERS + ' reminders over the next week. They stop when you buy. ') +
       '<a href="' + esc(stop) + '" style="color:#666">Don\'t email me again</a>.')
   };
 }
@@ -198,6 +244,25 @@ function thanksLetter(order) {
       'You\'re getting this one email because you bought from tovakin.com. Your receipt comes separately.')
   };
 }
+/* every saved sign-up, or delete the ones for one address (remindersOnly leaves the free checklist's emails alone) */
+async function allLeads(env) {
+  const out = []; let cursor;
+  do {
+    const page = await env.LEADS.list({ prefix: 'lead:', cursor });
+    cursor = page.list_complete ? null : page.cursor;
+    for (const k of page.keys) { const lead = JSON.parse(await env.LEADS.get(k.name) || 'null'); if (lead) out.push({ key: k.name, lead }); }
+  } while (cursor);
+  return out;
+}
+/* a sign-up is kept 10 days from the day it was made, however often it is updated */
+function saveLead(env, lead) {
+  return env.LEADS.put('lead:' + lead.id, JSON.stringify(lead), { expirationTtl: Math.max(60, Math.round((lead.at + 10 * DAY - Date.now()) / 1000)) });
+}
+async function forget(env, email, remindersOnly) {
+  for (const x of await allLeads(env)) {
+    if (x.lead.email === email.toLowerCase() && !(remindersOnly && x.lead.kind === 'checklist')) await env.LEADS.delete(x.key);
+  }
+}
 async function sendThanks(request, env) {
   const reply = (o, status) => new Response(JSON.stringify(o), { status, headers: { 'Content-Type': 'application/json' } });
   if (!env.LEADS || !env.MS_CLIENT_SECRET) return reply({ error: 'setup' }, 500);
@@ -208,6 +273,8 @@ async function sendThanks(request, env) {
   if (await env.LEADS.get(key)) return reply({ ok: true, already: true }, 200);
   /* remembered before sending, so a slow send can't go out twice; forgotten again if it fails, so it's retried */
   await env.LEADS.put(key, '1', { expirationTtl: 90 * 86400 });
+  /* they bought: no more "not finished" reminders. A problem here must never hold up the thank-you. */
+  try { await forget(env, email, true); } catch (e) { console.log('could not stop reminders', String(e)); }
   try {
     const m = thanksLetter(o);
     await sendMail(env, await graphToken(env), email, m.subject, m.html);
@@ -353,8 +420,22 @@ export default {
 
     if (request.method === 'GET' && url.pathname === '/stop') {
       const id = (url.searchParams.get('id') || '').replace(/[^a-f0-9]/g, '');
-      if (id) await env.LEADS.delete('lead:' + id);
+      const mine = id ? JSON.parse(await env.LEADS.get('lead:' + id) || 'null') : null;
+      if (mine) { await env.LEADS.delete('lead:' + id); await forget(env, mine.email); }
       return new Response('<!doctype html><meta name="viewport" content="width=device-width"><body style="font-family:Arial,sans-serif;padding:40px;max-width:520px;margin:auto"><h1>Done</h1><p>We won\'t email you again, and we\'ve deleted your address.</p><p><a href="' + SITE + '">Back to Tovakin</a></p></body>', { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+    }
+    /* the customer's own browser says every question is answered (/ready) or it's bought (/done): only the code is sent */
+    if (request.method === 'POST' && (url.pathname === '/done' || url.pathname === '/ready')) {
+      if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
+      if (!env.LEADS) return json({ error: 'setup' }, 500, origin);
+      let b = {}; try { b = await request.json() || {}; } catch (e) { /* bad json */ }
+      if (!/^[a-f0-9]{24}$/.test(b.id || '')) return json({ error: 'id' }, 400, origin);
+      if (url.pathname === '/done') await env.LEADS.delete('lead:' + b.id);
+      else {
+        const lead = JSON.parse(await env.LEADS.get('lead:' + b.id) || 'null');
+        if (lead && lead.next && !lead.ready) await saveLead(env, { ...lead, ready: true });
+      }
+      return json({ ok: true }, 200, origin);
     }
     if (request.method === 'POST' && url.pathname === '/checklist') {
       if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
@@ -416,31 +497,34 @@ export default {
     const doc = body.doc === 'trust' ? 'trust' : 'will';
     if (email.length > 200 || !/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/.test(email)) return json({ error: 'email' }, 400, origin);
 
-    /* limits: 5 per hour from one connection (scrambled IP, forgotten after an hour), one per address per day */
+    /* limits: 5 per hour from one connection (scrambled IP, forgotten after an hour), one per address and document per day */
     const ipKey = 'ip:' + await sha((request.headers.get('CF-Connecting-IP') || '') + new Date().toISOString().slice(0, 13));
     const n = parseInt(await env.LEADS.get(ipKey), 10) || 0;
     if (n >= 5) return json({ error: 'busy' }, 429, origin);
     await env.LEADS.put(ipKey, String(n + 1), { expirationTtl: 3700 });
-    const dayKey = 'day:' + await sha(email + new Date().toISOString().slice(0, 10));
+    const dayKey = 'day:' + await sha(email + doc + new Date().toISOString().slice(0, 10));
     if (await env.LEADS.get(dayKey)) return json({ ok: true }, 200, origin);
     await env.LEADS.put(dayKey, '1', { expirationTtl: 90000 });
 
-    const lead = { id: rid(), email, doc, at: Date.now(), reminded: false };
-    await env.LEADS.put('lead:' + lead.id, JSON.stringify(lead), { expirationTtl: 7 * 86400 });
+    /* sent = reminders so far, next = when the next one is due (an hour early, so the daily run never just misses it) */
+    const now = Date.now(), lead = { id: rid(), email, name: firstName(body.name), doc, at: now, sent: 0, next: now + REMIND_EVERY * DAY - 3600000 };
+    await saveLead(env, lead);
     try {
       const token = await graphToken(env), m = letter(lead, base, false);
       await sendMail(env, token, email, m.subject, m.html);
       if (env.NOTIFY_TO && !/^support@/i.test(env.NOTIFY_TO)) {
-        await sendMail(env, token, env.NOTIFY_TO, 'No reply needed: someone saved their ' + NAMES[doc] + ' for later', '<p><strong>Automatic notice. You don\'t need to do anything.</strong></p><p>' + esc(email) + ' started a ' + NAMES[doc] + ' on tovakin.com and used the "Not finishing today?" box. We\'ve already emailed them their link back, and one reminder goes out in 2 days. They haven\'t reported a problem.</p>');
+        await sendMail(env, token, env.NOTIFY_TO, 'No reply needed: someone saved their ' + NAMES[doc] + ' for later', '<p><strong>Automatic notice. You don\'t need to do anything.</strong></p><p>' + esc(email) + ' started a ' + NAMES[doc] + ' on tovakin.com and used the "Not finishing today?" box. We\'ve already emailed them their link back, and up to ' + REMINDERS + ' reminders go out over the next week, stopping if they buy. They haven\'t reported a problem.</p>');
       }
     } catch (e) {
       console.log('send failed', String(e));
+      /* forgotten again, so trying again really sends it */
+      await env.LEADS.delete('lead:' + lead.id); await env.LEADS.delete(dayKey);
       return json({ error: 'send' }, 502, origin);
     }
-    return json({ ok: true }, 200, origin);
+    return json({ ok: true, id: lead.id }, 200, origin);
   },
 
-  /* daily: save-for-later -- one reminder to each address saved 2+ days ago, then delete it;
+  /* daily: save-for-later -- the reminders that are due (see REMINDERS);
      free checklist -- the day-2 and day-5 emails */
   async scheduled(event, env) {
     await purgeDocs(env);
@@ -448,35 +532,52 @@ export default {
     if (!env.LEADS || !env.MS_CLIENT_SECRET) return;
     const base = env.WORKER_URL || 'https://tovakin-leads.gdm805.workers.dev';
     let token = null, cursor;
-    do {
-      const page = await env.LEADS.list({ prefix: 'lead:', cursor });
-      cursor = page.list_complete ? null : page.cursor;
-      for (const k of page.keys) {
-        const lead = JSON.parse(await env.LEADS.get(k.name) || 'null');
-        if (lead && lead.kind === 'checklist') {
-          /* day 2 and day 5 follow-ups; marketing emails need POSTAL_ADDRESS (CAN-SPAM) */
-          const due = lead.step === 0 ? 2 : 5, age = Date.now() - lead.at;
-          if (!env.POSTAL_ADDRESS || age < due * DAY - 3600000) continue;
-          try {
-            token = token || await graphToken(env);
-            const m = checklistLetter(lead, base, lead.step + 1, env);
-            await sendMail(env, token, lead.email, m.subject, m.html);
-          } catch (e) { console.log('checklist follow-up failed', String(e)); continue; }
-          if (lead.step === 0) {
-            lead.step = 1;
-            await env.LEADS.put(k.name, JSON.stringify(lead), { expirationTtl: Math.max(60, Math.round((lead.at + 10 * DAY - Date.now()) / 1000)) });
-          } else await env.LEADS.delete(k.name);
-          continue;
-        }
-        if (!lead || Date.now() - lead.at < 2 * DAY - 3600000) continue;
+    const leads = await allLeads(env), people = {};
+    for (const { key, lead } of leads) {
+      if (lead.next) { (people[lead.email] = people[lead.email] || []).push({ key, lead }); continue; }
+      if (lead.kind === 'checklist') {
+        /* day 2 and day 5 follow-ups; marketing emails need POSTAL_ADDRESS (CAN-SPAM) */
+        const due = lead.step === 0 ? 2 : 5, age = Date.now() - lead.at;
+        if (!env.POSTAL_ADDRESS || age < due * DAY - 3600000) continue;
         try {
           token = token || await graphToken(env);
-          const m = letter(lead, base, true);
+          const m = checklistLetter(lead, base, lead.step + 1, env);
           await sendMail(env, token, lead.email, m.subject, m.html);
-        } catch (e) { console.log('reminder failed', String(e)); continue; }
-        await env.LEADS.delete(k.name);
+        } catch (e) { console.log('checklist follow-up failed', String(e)); continue; }
+        if (lead.step === 0) {
+          lead.step = 1;
+          await env.LEADS.put(key, JSON.stringify(lead), { expirationTtl: Math.max(60, Math.round((lead.at + 10 * DAY - Date.now()) / 1000)) });
+        } else await env.LEADS.delete(key);
+        continue;
       }
-    } while (cursor);
+      /* signed up before 29 Dec 2026: the one reminder they were promised */
+      if (Date.now() - lead.at < 2 * DAY - 3600000) continue;
+      try {
+        token = token || await graphToken(env);
+        const m = letter(lead, base, true);
+        await sendMail(env, token, lead.email, m.subject, m.html);
+      } catch (e) { console.log('reminder failed', String(e)); continue; }
+      await env.LEADS.delete(key);
+    }
+
+    /* one email per person, covering everything they saved. The newest sign-up sets the pace. */
+    for (const mine of Object.values(people)) {
+      mine.sort((a, b) => b.lead.at - a.lead.at);
+      const newest = mine[0].lead, n = newest.sent + 1;
+      if (Date.now() < newest.next || (n > 1 && !env.POSTAL_ADDRESS)) continue;
+      const docs = Object.keys(NAMES).filter(d => mine.some(x => x.lead.doc === d));
+      try {
+        token = token || await graphToken(env);
+        const m = reminderLetter(newest, docs, n, mine.every(x => x.lead.ready), base, env);
+        /* counted before sending: if something breaks in between, they get one too few, never one too many */
+        for (const { key, lead } of mine) {
+          const next = { ...lead, sent: lead.sent + 1, next: Date.now() + REMIND_EVERY * DAY - 3600000 };
+          if (next.sent >= REMINDERS) await env.LEADS.delete(key);
+          else await saveLead(env, next);
+        }
+        await sendMail(env, token, newest.email, m.subject, m.html);
+      } catch (e) { console.log('reminder failed', String(e)); }
+    }
 
     /* customer ratings whose email to Greg didn't go through */
     cursor = undefined;
