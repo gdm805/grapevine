@@ -140,7 +140,7 @@ function reminderLetter(lead, docs, n, ready, workerUrl, env) {
       P + 'Or go to <a href="' + esc(link) + '" style="color:#2f6fdb">www.tovakin.com/' + page + '</a>. <strong>Use the same phone or computer, and the same browser, you started in.</strong> Your answers are saved there, not on our servers.</p>' +
       (last ? P + 'One tip: some browsers, including Safari on iPhone, can erase saved answers after about a week without a visit, so it\'s best not to wait too long.</p>' : '') +
       P + (ready ? 'You pay only when you download, and every purchase has a 30-day money-back guarantee.' : 'It\'s free to finish and read everything. You pay only when you download, and every purchase has a 30-day money-back guarantee.') + '</p>' +
-      P + 'Stuck on something, or have a question? Just reply to this email. We\'re happy to help.</p>',
+      P + '<strong>Need a hand?</strong> Reply to this email, write to <a href="mailto:support@tovakin.com" style="color:#2f6fdb">support@tovakin.com</a>, or tap <strong>Help</strong> at the top of <a href="' + SITE + '" style="color:#2f6fdb">our website</a> to chat with our automated assistant any time.</p>',
       'You asked us at tovakin.com to email you a link and reminders. ' + (last ? 'This is the last one. ' : 'We send ' + REMINDERS + ' at most, and they stop when you buy. ') +
       '<a href="' + esc(stop) + '" style="color:#666">Stop the reminders</a> (one click; we delete your address).' +
       (env.POSTAL_ADDRESS ? '<br>' + esc(env.POSTAL_ADDRESS) : ''))
