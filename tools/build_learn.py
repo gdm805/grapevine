@@ -128,6 +128,13 @@ def body(text, inline):
         line = raw.strip()
         if not line:
             flush(); continue
+        # a download box: "!download Heading | free/file.pdf | Description" (same rule in js/learn.js)
+        m = re.match(r'^!download\s+([^|]+)\|\s*(free/[\w\-]+\.pdf)\s*\|(.+)$', line)
+        if m:
+            flush()
+            out.append('<aside class="dl-box"><div><h2>%s</h2><p>%s</p></div><a class="btn btn-primary" href="../%s" target="_blank" rel="noopener">Download (PDF)</a></aside>'
+                       % (esc(m.group(1).strip()), inline(m.group(3).strip()), m.group(2)))
+            continue
         if line[0] == '|':
             if para or ul:
                 keep = tbl[:]; tbl.clear(); flush(); tbl.extend(keep)
