@@ -65,6 +65,7 @@ def parse(raw):
         if not cut:
             continue
         a = {'slug': slug, 'title': slug, 'category': 'General', 'date': '', 'summary': '', 'image': '', 'alt': '', 'cta': '', 'place': '',
+             'updated': '', 'related': '', 'guides': '',
              'body': re.sub(r'^---\s*\n', '', rest[cut.start():]).strip()}
         for line in rest[:cut.start()].split('\n'):
             mm = re.match(r'^(\w+):\s*(.*)$', line.strip())
@@ -166,28 +167,53 @@ def row(a):
             % (esc(a['slug']), esc(a['category']), esc(a['title']), esc(a['summary']), esc(fmt_date(a['date'])), a['minutes']))
 
 
+GUIDES = ('State guides', 'Trust guides', 'No-will guides', 'Probate guides')
+# what a state guide shows under "Keep reading": the main articles on its own topic (keep the same in js/learn.js)
+GUIDE_RELATED = {'State guides': ['what-is-a-will', 'how-much-does-a-will-cost', 'do-i-need-a-lawyer-to-make-a-will'],
+                 'Trust guides': ['what-is-a-living-trust', 'how-much-does-a-living-trust-cost', 'why-a-living-trust'],
+                 'No-will guides': ['dying-without-a-will', 'what-is-probate', 'what-is-a-will'],
+                 'Probate guides': ['what-is-probate', 'beneficiary-designations', 'why-a-living-trust']}
+GUIDE_LISTS = {'State guides': 'How to make a will in your state', 'Trust guides': 'How to make a living trust in your state',
+               'No-will guides': 'What happens without a will in your state', 'Probate guides': 'How to avoid probate in your state'}
+
+
+def related_to(a, published):
+    """The articles under "Keep reading": the article's own "related:" line, then the newest in its category."""
+    live = {x['slug']: x for x in published}
+    named = GUIDE_RELATED.get(a['category']) or [s.strip() for s in a['related'].split(',')]
+    out = [live[s] for s in named if s in live and s != a['slug']]
+    if len(out) < 2:
+        topics = [x for x in published if x['category'] not in GUIDES and x['slug'] != a['slug'] and x not in out]
+        topics.sort(key=lambda x: x['category'] != a['category'])   # same category first; the sort keeps newest first
+        out = (out + topics)[:2]
+    return out
+
+
+def guide_list(a, published):
+    """A "guides:" line lists every state's guide of that category, so readers and search engines reach each one."""
+    found = sorted((re.sub(r'^.* in ', '', x['title']), x['slug']) for x in published if x['category'] == a['guides'])
+    if not found:
+        return ''
+    return ('<section class="guide-list"><h2>%s</h2><ul>%s</ul></section>'
+            % (GUIDE_LISTS[a['guides']], ''.join('<li><a href="%s.html">%s</a></li>' % (esc(s), esc(n)) for n, s in found)))
+
+
 def article_html(a, published, inline, version):
     # optional "cta: Button words | page.html" line in an article: its own button instead of "Compare the documents"
     c = [x.strip() for x in a['cta'].split('|')] if a['cta'] else []
     cta = (('Free to answer and read. Pay only when you download.', esc(c[1]), esc(c[0])) if len(c) == 2 and re.match(r'^[\w\-./#?=&]+$', c[1])
            else ('See what each document does, then answer a few plain questions to make yours.', 'index.html#finder', 'Compare the documents'))
-    # a state guide's "Keep reading" shows topic articles, not two other states' guides
-    guides = ('State guides', 'Trust guides', 'No-will guides', 'Probate guides')
-    if a['category'] in guides:
-        related = [x for x in published if x['category'] not in guides][:2]
-    else:
-        related = [x for x in published if x['slug'] != a['slug'] and x['category'] == a['category']][:2]
-    if len(related) < 2:
-        related = (related + [x for x in published if x['slug'] != a['slug'] and x not in related])[:2]
+    related = related_to(a, published)
+    day = 'Updated ' + fmt_date(a['updated']) if a['updated'] else fmt_date(a['date'])
     return ('<article class="article"><div class="container narrow">'
             '<a class="back" href="../learn.html"><svg class="ico flip" aria-hidden="true"><use href="#i-arrow"/></svg> All articles</a>'
             '<p class="post-cat">%s</p><h1>%s</h1><p class="post-meta">%s &middot; %d min read</p>%s'
-            '<div class="prose">%s</div>'
+            '<div class="prose">%s</div>%s'
             '<p class="note"><strong>General information, not legal advice.</strong> Laws differ by state and change over time. Tovakin is not a law firm. For advice about your situation, talk to a licensed attorney in your state.</p>'
             '<aside class="cta-card"><div><h2>Ready to put this into action?</h2><p>%s</p></div><a class="btn btn-primary" href="../%s">%s <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></aside>'
             '%s</div></article>'
-            % (esc(a['category']), esc(a['title']), esc(fmt_date(a['date'])), a['minutes'],
-               photo(a, '(min-width: 760px) 720px, 94vw', version, '../'), body(a['body'], inline),
+            % (esc(a['category']), esc(a['title']), esc(day), a['minutes'],
+               photo(a, '(min-width: 760px) 720px, 94vw', version, '../'), body(a['body'], inline), guide_list(a, published),
                cta[0], cta[1], cta[2],
                ('<section class="related"><h3>Keep reading</h3><ul class="post-list">' + ''.join(row(x) for x in related) + '</ul></section>') if related else ''))
 
@@ -246,6 +272,8 @@ def main():
               'author': {'@type': 'Organization', 'name': 'Tovakin', 'url': SITE},
               'publisher': {'@type': 'Organization', 'name': 'Tovakin', 'url': SITE,
                             'logo': {'@type': 'ImageObject', 'url': SITE + 'images/apple-touch-icon.png'}}}
+        if a['updated']:
+            ld['dateModified'] = a['updated']
         page = shell
         page = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, page)
         page = re.sub(r'<title>.*?</title>', '<title>%s</title>' % esc(title), page)
@@ -302,7 +330,7 @@ def main():
     # sitemap: keep the other pages, replace the article lines
     sm = read('sitemap.xml')
     sm = re.sub(r'\s*<url><loc>https://www\.tovakin\.com/learn/[^<]*</loc>.*?</url>', '', sm, flags=re.S)
-    lines = ''.join('\n  <url><loc>%slearn/%s.html</loc><lastmod>%s</lastmod><priority>0.7</priority></url>' % (SITE, a['slug'], a['date'] or today) for a in sorted(published, key=lambda x: x['slug']))
+    lines = ''.join('\n  <url><loc>%slearn/%s.html</loc><lastmod>%s</lastmod><priority>0.7</priority></url>' % (SITE, a['slug'], a['updated'] or a['date'] or today) for a in sorted(published, key=lambda x: x['slug']))
     sm = sm.replace('\n</urlset>', lines + '\n</urlset>')
     write('sitemap.xml', sm)
 

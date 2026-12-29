@@ -22,6 +22,9 @@ window.LEARN_ARTICLES = String.raw`
 //      alt: A short description of the photo, for screen readers
 //      place: Oregon           (optional: this article is only about one state. It comes off the site
 //                               while that state is in GV_CLOSED_STATES in js/plans.js)
+//      updated: 2026-12-28     (optional: the day you last made a real change to the article)
+//      related: slug, slug     (optional: the articles to show under "Keep reading")
+//      guides: Probate guides  (optional: list every state's guide of that category under the article)
 //      ---
 //      Your article text. Leave a blank line between paragraphs.
 //
@@ -41,6 +44,8 @@ date: 2026-09-22
 summary: A will says who receives your property and who you would want to raise your children. Here is what it does, and what it doesn't.
 image: learn-will
 alt: A printed Last Will and Testament
+related: will-vs-living-trust, choosing-an-executor, do-i-need-a-lawyer-to-make-a-will
+guides: State guides
 ---
 A will is a legal document that says what happens to your property after you die. It also lets you name the person who will carry out your wishes, called your executor, and, if you have children under 18, the person you would want to raise them, called a guardian.
 
@@ -72,6 +77,7 @@ date: 2026-09-21
 summary: Both say who gets your property. They differ on probate, privacy, cost and what happens if you become unable to manage your own affairs.
 image: learn-will-or-trust
 alt: A couple talking together at their kitchen table
+related: why-a-living-trust, what-is-probate, how-much-does-a-will-cost
 ---
 Both a will and a living trust let you decide who receives your property. They work differently, and some people have both.
 
@@ -99,6 +105,8 @@ date: 2026-09-20
 summary: Without a will, state law decides who inherits and a court decides who raises your children. Here's how that generally works.
 image: learn-intestate
 alt: Hands opening an old family photo album
+related: what-is-a-will, what-is-probate, how-much-does-a-will-cost
+guides: No-will guides
 ---
 When someone dies without a valid will, they are said to have died "intestate." The law of their state then decides what happens to their property.
 
@@ -134,6 +142,8 @@ date: 2026-10-13
 summary: A living trust holds your property while you are alive and passes it to the people you choose after you die, usually without going through probate court.
 image: learn-trust-home
 alt: A brick family home with a front lawn
+related: how-much-does-a-living-trust-cost, will-vs-living-trust, why-a-living-trust
+guides: Trust guides
 ---
 A living trust is a legal arrangement you set up during your lifetime. You move property such as your home and accounts into the trust, and the trust's written instructions say who manages it and who receives it. This article is about a revocable living trust, which you can change or cancel at any time while you have capacity.
 
@@ -170,6 +180,7 @@ date: 2026-09-23
 summary: A pour-over will is the safety net for your living trust. It sends anything you forgot to put in the trust into it after you die.
 image: learn-pour-over
 alt: Water being poured into a pottery pitcher
+related: do-you-need-a-will-if-you-have-a-trust, how-to-fund-a-living-trust
 ---
 A pour-over will is a will that works together with a living trust. Instead of leaving your property to individual people, it leaves whatever is not already in your trust to your trust, so it "pours over" into it. From there, your trust's instructions decide who receives it.
 
@@ -201,6 +212,7 @@ date: 2026-09-19
 summary: Your executor carries out your will. Here is what the job involves.
 image: learn-executor
 alt: A family playing soccer together in a sunny park
+related: what-is-probate, what-is-a-will
 ---
 Your executor is the person you name in your will to handle your estate after you die.
 
@@ -235,6 +247,7 @@ date: 2026-09-18
 summary: A guardian would raise your children if you couldn't. Here is how a nomination works.
 image: learn-guardian
 alt: A mother and her young daughter laughing together on a couch
+related: child-travel-consent-letter, leaving-money-to-children
 ---
 If you have children under 18, a will is where you nominate a guardian for them. A guardian is the person you nominate to care for your children if you die and there is no other parent who can.
 
@@ -257,6 +270,7 @@ date: 2026-09-17
 summary: One handles your money and paperwork. The other handles your medical decisions. Both matter if you couldn't speak for yourself.
 image: learn-poa
 alt: Two people holding hands
+related: does-my-spouse-have-power-of-attorney, what-a-power-of-attorney-lets-someone-do
 ---
 A will only takes effect after you die. Two other documents help if you become unable to make decisions while you are alive: a power of attorney and a health care directive.
 
@@ -288,39 +302,129 @@ Requirements for these documents, including how they are signed, differ by state
 You can [write your durable power of attorney](dpoa.html) here.
 
 === what-is-probate
-title: What is probate, and why do people try to avoid it?
+title: What is probate? How it works, time and cost
 category: Trusts
 date: 2026-10-26
-summary: Probate is the court process for settling an estate. Here is what it involves, why it can be slow and public, and the usual ways around it.
+updated: 2026-12-28
+summary: Probate is the court process that settles a person's estate after death. See what probate court does, how long it takes, what it costs and how to avoid it.
 image: learn-probate
 alt: Illustration of a probate court filing
+cta: Start your living trust free | trust.html
+related: how-to-put-your-house-in-a-living-trust, beneficiary-designations, dying-without-a-will
+guides: Probate guides
 ---
-Probate is the court-supervised process of settling someone's estate after they die. The court confirms the will is valid (or applies state law if there is no will), appoints the person who will handle the estate, and oversees paying debts and passing property to the people who receive it.
+Probate is the court process that settles a person's estate after they die. The court decides whether the will is valid, appoints someone to handle the estate, and makes sure debts are paid before the property goes to the people who inherit it. If there is no will, state law decides who inherits.
 
-## What happens in probate
+## What does probate mean?
 
-- **The will is filed with the court.** If there is no will, state law decides who inherits.
-- **A personal representative is appointed.** This is the executor named in the will, or someone the court chooses.
-- **Creditors are notified.** Debts and final bills are paid from the estate.
-- **Property is distributed.** What is left goes to the people named in the will, or to relatives under state law.
+People use the word in two ways. In the narrow sense, probate means proving to a court that a will is valid. In everyday use, it means the whole job of settling an estate through the court, whether or not there was a will.
 
-## Why people try to avoid it
+## What is probate court?
 
-- **Time.** Probate often takes months, and sometimes more than a year.
-- **Cost.** Court fees, and often attorney and appraisal fees, are paid from the estate.
-- **Privacy.** Probate files are generally public records, so anyone can read the will and see what was left to whom.
-- **More than one state.** Real estate in another state can require a separate probate there.
+Probate court is the court that handles wills and estates. In some states it is a separate court, and in others it is part of the regular trial court. The name varies too. In New York, for example, it is called Surrogate's Court.
 
-## Common ways around probate
+A probate court generally:
 
-- **A living trust.** Property held in the trust passes to your beneficiaries without probate. See [what a living trust is](learn.html#what-is-a-living-trust).
-- **Beneficiary designations.** Life insurance, retirement accounts and many bank accounts pass directly to the person you name on the account.
-- **Joint ownership.** Property owned jointly with a right of survivorship usually passes to the surviving owner.
-- **Small-estate procedures.** Many states offer a simpler process when an estate is below a set amount.
+- decides whether a will is valid
+- appoints the person who handles the estate, called the executor, administrator or personal representative
+- gives that person the papers banks and others ask for before they release property
+- settles disputes between family members, creditors and beneficiaries
 
-Probate isn't always bad. For a simple estate it can be straightforward, and the court's supervision can help settle disputes. How much it costs, and how long it takes, depends a great deal on your state.
+## How probate works, step by step
 
-You can compare your options on our [Documents & Pricing](pricing.html) page.
+- **Someone files with the court.** Usually the executor named in the will files the will, a death certificate and a petition in the county where the person lived.
+- **The court appoints a personal representative.** This is normally the executor named in the will. Without a will, the court appoints someone, often a close relative.
+- **Heirs and creditors are told.** Creditors get a set time to make claims.
+- **Property is listed and valued.** Some estates need an appraisal.
+- **Debts, taxes and expenses are paid.** They come out of the estate, not out of the family's own pockets in most cases.
+- **What is left is distributed.** It goes to the people named in the will, or to relatives under state law.
+
+Not every case means a trip to the courthouse. Many states have an informal version for estates no one is fighting over. In Massachusetts, for example, informal probate is handled by a magistrate with [no hearings](https://www.mass.gov/info-details/learn-about-the-types-of-probate-for-an-estate).
+
+## What goes through probate, and what doesn't
+
+Probate is generally for property that was in the person's name alone, with no beneficiary named.
+
+| Property | Goes through probate? |
+|---|---|
+| A home in the person's name alone | Usually yes |
+| A bank account in one name with no beneficiary | Usually yes |
+| Life insurance or a retirement account with a living beneficiary | No |
+| A bank or brokerage account with a payable or transfer on death beneficiary | No |
+| Property owned jointly with a right of survivorship | Not when the first owner dies |
+| Property held in a living trust | No |
+
+See [accounts that pass outside your will](learn.html#beneficiary-designations) for how beneficiary forms work.
+
+## Probate of a will: does a will avoid probate?
+
+No. A will tells the court what you want, but the will itself goes through probate. What a will does is let you choose who inherits and who is in charge. If you die without one, state law makes those choices. See [what happens if you die without a will](learn.html#dying-without-a-will).
+
+## How long does probate take?
+
+Often six months to a year and a half. The American Bar Association says the average estate finishes in [six to nine months](https://www.americanbar.org/groups/public_education/resources/law_issues_for_consumers/probate_howlong/). California's courts say formal probate there typically takes [9 to 18 months](https://selfhelp.courts.ca.gov/probate/formal-probate), and sometimes longer. Disputes, property that is hard to sell and tax questions add time.
+
+## How much does probate cost?
+
+It depends on the state and the size of the estate. FindLaw puts the usual total at [3% to 5% of the estate's value](https://www.findlaw.com/estate/probate/what-is-probate.html). The costs can include:
+
+- **Court filing fees**, from under $50 to several hundred dollars
+- **Lawyer fees**, which are often the largest part
+- **The personal representative's fee**, if they choose to take one
+- **Appraisals, notices and a bond**, when they are required
+
+These costs are normally paid by the estate, which leaves less for the people who inherit.
+
+## Do small estates need probate?
+
+Often not the full version. Most states have a shorter process for estates under a set amount, and the amount differs widely. A few examples:
+
+| State | Small estate limit | Main conditions |
+|---|---|---|
+| [Texas](learn.html#how-to-avoid-probate-in-texas) | $75,000 | Doesn't count the homestead. No will being probated |
+| [Utah](learn.html#how-to-avoid-probate-in-utah) | $100,000 | No real estate |
+| [New York](learn.html#how-to-avoid-probate-in-new-york) | $50,000 | Personal property only, no real estate |
+| [Massachusetts](learn.html#how-to-avoid-probate-in-massachusetts) | $25,000 | Personal property only, not counting a car |
+
+## Why people try to avoid probate
+
+- **Time.** Your family may wait months before property can be passed on.
+- **Cost.** Fees come out of what you leave behind.
+- **Privacy.** Probate files are generally public, so anyone can read the will.
+- **More than one state.** Real estate in another state can mean a second probate there.
+
+Probate isn't always bad. For a simple estate it can be straightforward, and a judge's supervision helps when people disagree.
+
+## How to avoid probate
+
+- **A living trust.** Property you put in the trust passes to the people you choose without probate. It works for almost anything you own, including your home. See [what a living trust is](learn.html#what-is-a-living-trust) and [what one costs](learn.html#how-much-does-a-living-trust-cost).
+- **Beneficiary designations.** Name a beneficiary on life insurance, retirement accounts and bank accounts.
+- **Joint ownership with a right of survivorship.** The property passes to the surviving owner.
+- **Transfer on death deeds.** Some states let you name who gets your home on a recorded deed.
+
+With Tovakin you can [make a living trust online](living-trust.html) and read the whole document before you pay.
+
+## Frequently asked questions
+
+**Is probate always required?** No. It is generally needed only for property that was in the person's name alone and has no beneficiary. Small estates can often use a shorter process.
+
+**Who starts probate?** Usually the executor named in the will. If there is no will, a spouse, adult child or other close relative often asks the court to appoint them.
+
+**What happens if you don't file for probate?** Property in the person's name alone can stay stuck, because banks and buyers need proof of who has authority over it. Many states also set deadlines for turning in the will or opening a case.
+
+**Does a living trust avoid probate?** Yes, for the property that is actually in the trust. Anything left out may still need probate, so [fund the trust](learn.html#how-to-fund-a-living-trust) after you sign it.
+
+**Do you need a lawyer for probate?** It depends on the state and the estate. Some simple estates are handled without one. Get a lawyer's help if there is a dispute, a business, large debts or possible estate tax.
+
+## Sources
+
+- [Texas Law Help](https://texaslawhelp.org/article/probate-court-basics): probate court basics and the Texas small estate limit
+- [Massachusetts courts](https://www.mass.gov/info-details/learn-about-the-types-of-probate-for-an-estate): types of probate and voluntary administration
+- [Utah courts](https://www.utcourts.gov/en/self-help/case-categories/probate/informal-probate.html): informal probate and small estates
+- [New York SCPA 1301](https://www.nysenate.gov/legislation/laws/SCP/1301): small estates
+- [California courts](https://selfhelp.courts.ca.gov/probate/formal-probate): how long formal probate takes
+- [American Bar Association](https://www.americanbar.org/groups/public_education/resources/law_issues_for_consumers/probate_howlong/): how long probate takes
+- [FindLaw](https://www.findlaw.com/estate/probate/what-is-probate.html): costs
 
 === how-to-fund-a-living-trust
 title: How to fund a living trust (and why it matters)
@@ -329,6 +433,7 @@ date: 2026-11-02
 summary: A living trust only controls what's actually in it. Here is what "funding" means and how different kinds of property are moved in.
 image: learn-keys
 alt: A hand holding house keys at a front door
+related: how-to-put-your-house-in-a-living-trust, beneficiary-designations
 ---
 Signing a living trust is only the first step. A trust can only manage and pass on the property that is actually in it. Moving your property into the trust is called "funding" it, and a trust that is never funded may not avoid probate at all.
 
@@ -364,6 +469,7 @@ date: 2026-11-09
 summary: A durable power of attorney lets someone you trust handle your money and paperwork. Here is what that can include, and its limits.
 image: learn-poa-powers
 alt: Illustration of a durable power of attorney
+related: does-my-spouse-have-power-of-attorney, how-much-does-a-power-of-attorney-cost
 ---
 A durable power of attorney lets you name someone, called your agent, to handle your financial and legal affairs. "Durable" means it keeps working if you become unable to make decisions yourself, which is when it is usually needed most.
 
@@ -402,6 +508,7 @@ date: 2026-11-16
 summary: Privacy law keeps your medical information private, even from family. A HIPAA authorization lets the people you choose talk to your doctors.
 image: learn-doctor
 alt: A doctor talking with a patient in a medical office
+related: does-my-spouse-have-power-of-attorney, power-of-attorney-and-health-care-directive
 ---
 A federal privacy law, known as HIPAA, keeps your medical records private. That privacy also applies to family: without an authorization, your family may not be able to get answers from your doctors or hospital.
 
@@ -434,6 +541,7 @@ date: 2026-11-23
 summary: Children can't manage an inheritance on their own. Here are the usual ways to leave money to a minor, and what happens if you don't plan for it.
 image: learn-money-children
 alt: Illustration of a will with a parent and child badge
+related: choosing-a-guardian, child-travel-consent-letter
 ---
 Children under 18 generally can't own or manage significant property in their own name. If you leave money directly to a minor and don't plan for who manages it, a court may need to appoint someone to do so, which can be slow and expensive.
 
@@ -453,6 +561,98 @@ Life insurance and retirement accounts pass to whoever is named on the account. 
 
 You can [write your will](will.html) or [your living trust](trust.html) here.
 
+=== child-travel-consent-letter
+title: Child travel consent letter: what it should say
+category: Children
+date: 2026-12-28
+summary: When a child travels without both parents, a signed and notarized consent letter can prevent trouble at the border. See who signs and what it should say.
+image: learn-guardian
+alt: A mother and her young daughter laughing together on a couch
+cta: Start your travel consent | minor-travel.html
+related: choosing-a-guardian, leaving-money-to-children
+---
+A child travel consent letter is a signed statement from a parent saying their child has permission to travel with another adult, with only one parent, or alone. The United States doesn't require one for a child to leave the country, but other countries may ask for it, and the federal government recommends having it notarized.
+
+## When you need a consent letter
+
+| Who the child travels with | Who should sign | Is a letter a good idea? |
+|---|---|---|
+| Both parents | No one | Not usually needed |
+| One parent | The parent who stays home | Yes, for travel abroad |
+| Grandparent, relative or friend | Both parents | Yes |
+| School, team or church group | Both parents | Yes. Ask if the group has its own form |
+| Alone | Both parents | Yes. Ask the airline about its rules too |
+
+The signing advice comes from [USA.gov](https://www.usa.gov/travel-documents-children). Many countries check for international child abduction at the border, so a child who isn't with both parents may get extra questions.
+
+## Is a consent letter required by law?
+
+Not by the United States. The State Department says the U.S. [does not require evidence of both parents' permission](https://travel.state.gov/en/international-travel/planning/personal-needs/minors.html) for a minor to travel internationally. Some other countries do, and their rules change. Before you book, check the State Department's page for the country and ask its embassy or consulate.
+
+Canada is a good example. It says a letter isn't legally required, but that not having one [may cause delays or a refusal](https://travel.gc.ca/travelling/children/consent-letter) to enter or leave a country.
+
+## What a child travel consent letter should include
+
+- The child's full name and date of birth
+- Each parent's name, address and phone number
+- The name of the adult traveling with the child, and how they know the child
+- Where the child is going, and the travel dates
+- A clear statement that the parent gives permission for the trip
+- Each parent's signature and the date
+- A notary's certificate
+
+USA.gov also suggests writing the letter in English.
+
+## Does it need to be notarized?
+
+USA.gov says a notarized letter is preferred, and the State Department says some countries require one. A notary checks who is signing, which makes the letter harder to question. Bring the signed original on the trip, not only a photo of it.
+
+If the parents live apart, they don't have to sign together. Each parent can sign in front of a different notary, on a different day.
+
+## If one parent has sole custody
+
+Some countries accept proof of sole legal custody in place of the other parent's letter. Carry a copy of the court order. If the other parent has died, a copy of the death certificate can answer the question. If a custody order limits travel, follow the order, and talk to a family lawyer if you aren't sure what it allows.
+
+## What about medical care on the trip?
+
+Permission to travel is not permission to make medical decisions. If your child gets sick or hurt while you can't be reached, a doctor may want to see that the adult with them is allowed to consent to treatment.
+
+A medical power of attorney for a minor gives that adult written authority for a limited time. State rules differ on how long it lasts and how it must be signed. Pack a copy of your child's insurance card and a list of allergies and medicines as well.
+
+## Other documents to carry
+
+- **Passport.** Children need their own travel documents, even infants.
+- **Birth certificate.** The State Department says to always bring a copy of each child's birth certificate, or other evidence of your legal relationship.
+- **Custody papers,** if they apply to your family.
+- **A visa,** if the country asks for one.
+
+## Do you need a letter for travel inside the United States?
+
+Usually not. A letter is mostly for border and airline questions on trips abroad. But if your child is flying alone, the airline sets the rules. The Department of Transportation says there are [no federal rules for unaccompanied minors](https://www.transportation.gov/airconsumer/when-kids-fly-alone) and that airlines have their own procedures and charges, so ask before you book.
+
+Written permission for medical care can still matter on a trip across the state, such as a week with grandparents or at camp.
+
+## Make your travel consent online
+
+Tovakin's [minor travel and medical authorization](minor-travel.html) is $29. You answer a few questions, and it writes the travel consent with a notary certificate for your state. In most states we serve, it also includes a medical power of attorney for the adult caring for your child. Parents can sign together or separately, and you can read all of it before you pay.
+
+## Frequently asked questions
+
+**Can a child travel with grandparents without a consent letter?** Often, yes, especially inside the United States. For a trip abroad, carry a notarized letter signed by both parents, since the other country may ask for it.
+
+**Does one parent need the other's permission to travel?** The U.S. doesn't ask for proof when you leave, but the country you're visiting might, and your custody order may have its own rules.
+
+**How long is a travel consent letter good for?** Usually for the trip and dates written in it. A separate letter for each trip is the safest choice for travel abroad.
+
+**Is a consent letter the same as guardianship?** No. A letter gives permission for a trip. It doesn't change who has custody. To name who would raise your children if you died, see [naming a guardian for your children](learn.html#choosing-a-guardian).
+
+## Sources
+
+- [USA.gov](https://www.usa.gov/travel-documents-children): international travel documents for children
+- [U.S. State Department](https://travel.state.gov/en/international-travel/planning/personal-needs/minors.html): traveling with minors
+- [Government of Canada](https://travel.gc.ca/travelling/children/consent-letter): consent letters for children
+- [U.S. Department of Transportation](https://www.transportation.gov/airconsumer/when-kids-fly-alone): when kids fly alone
+
 === planning-for-your-pets
 title: Planning for your pets
 category: Pets
@@ -460,6 +660,7 @@ date: 2026-11-22
 summary: Pets can't inherit, but you can name who will care for them and leave money for their care. Here's how.
 image: learn-pets
 alt: A woman hugging her dog outdoors
+related: what-is-a-will, update-your-will-or-trust
 ---
 Under the law, pets are property, so they can't inherit money themselves. A will can name a person to take them, and can leave that person money.
 
@@ -480,6 +681,7 @@ date: 2026-12-07
 summary: Estate plans can go out of date. Here are life events that can affect yours.
 image: learn-life-events
 alt: Illustration of a will with a calendar
+related: beneficiary-designations, after-you-sign-your-documents
 ---
 A will or trust reflects your life at the moment you sign it. As your family, property and address change, your documents can fall out of step with what you want.
 
@@ -506,6 +708,7 @@ title: Your documents after signing
 category: Wills
 date: 2026-12-14
 summary: Where signed documents are often kept, who uses copies, and how a trust is funded.
+related: update-your-will-or-trust, choosing-an-executor
 ---
 Signed documents only help if the people named in them can find and use them.
 
@@ -542,6 +745,7 @@ date: 2026-11-03
 summary: Nine states treat most property a married couple acquires as owned equally by both. Several others let couples opt in. Here is what community property is, where it applies, and how each state handles property passing to the surviving spouse.
 image: learn-community-property
 alt: Illustration of a will with a half-and-half badge
+related: dying-without-a-will, beneficiary-designations
 ---
 In most states, property belongs to whichever spouse owns it, often shown by whose name is on the title. A few states follow a different system called community property.
 
@@ -637,6 +841,7 @@ date: 2026-10-25
 summary: Both say who receives your property. They differ on probate, privacy, incapacity, how an inheritance is paid out, and cost. Here are the facts, side by side.
 image: learn-trust-differences
 alt: Illustration of a living trust with a comparison badge
+related: what-is-probate, how-much-does-a-living-trust-cost
 ---
 A will and a revocable living trust both say who receives your property. They work differently in several ways. Here are six differences, a side-by-side comparison, and what each one does not do.
 
@@ -734,6 +939,7 @@ date: 2026-11-27
 summary: Life insurance, retirement accounts and some bank accounts go to the people named on the account's own form, not to the people named in a will or trust.
 image: learn-beneficiaries
 alt: Illustration of a beneficiary designation form
+related: what-is-probate, update-your-will-or-trust
 ---
 Some property doesn't follow your will at all. Life insurance, retirement accounts and certain bank and investment accounts pass to whoever is named on the account's beneficiary form. This is called a beneficiary designation, and it generally controls even if your will or trust says something different.
 
@@ -5963,6 +6169,7 @@ summary: What you actually pay for a will: lawyer fees, online services, witness
 image: learn-cost-will
 alt: Illustration of a will with a price badge
 cta: Start your will free | will.html
+related: do-i-need-a-lawyer-to-make-a-will, planning-for-your-pets, will-vs-living-trust
 ---
 A will can cost anything from the price of a notary's stamp to several thousand dollars. What you pay depends mostly on who prepares it, and much less on what the law requires, because the legal requirements are the same either way.
 
@@ -6017,6 +6224,7 @@ summary: No state requires a lawyer to make a valid will. Here's when doing it y
 image: learn-lawyer-will
 alt: Illustration of a will with a question badge
 cta: Start your will free | will.html
+related: how-much-does-a-will-cost, choosing-an-executor
 ---
 No. No state requires a lawyer to make a will. A will is valid if you have the legal capacity to make one and you sign it the way your state requires, usually in front of two witnesses. Whether a lawyer is worth paying for depends on how complicated your situation is.
 
@@ -10430,6 +10638,7 @@ summary: What a living trust costs with a lawyer, with an online service or on y
 image: learn-cost-trust
 alt: Illustration of a living trust with a price badge
 cta: Start your living trust free | trust.html
+related: why-a-living-trust, can-you-make-a-living-trust-without-a-lawyer
 ---
 A living trust often costs about $2,000 or more with a lawyer, or a few hundred dollars with an online service. At Tovakin, a living trust is $249 for one person or $299 for a couple's joint trust. If you own a home, expect a separate, usually smaller cost to move it into the trust.
 
@@ -10511,6 +10720,7 @@ summary: The steps to move your home into a living trust: the new deed, the nota
 image: learn-house-trust
 alt: Illustration of a living trust with a house badge
 cta: Start your living trust free | trust.html
+related: how-to-fund-a-living-trust, what-is-probate
 ---
 To put your house in a living trust, you sign a new deed that transfers it from you to yourself as trustee, then record that deed with the county. You need a signed trust first. A mortgage usually doesn't stop you: federal law protects most homeowners who move the home they live in into their own living trust.
 
@@ -10598,6 +10808,7 @@ summary: Yes. You can make your own living trust without a lawyer. Here is what 
 image: learn-lawyer-trust
 alt: Illustration of a living trust with a question badge
 cta: Start your living trust free | trust.html
+related: how-much-does-a-living-trust-cost, why-a-living-trust
 ---
 Yes. You can make your own living trust without hiring a lawyer. It has to meet your state's rules for creating and signing a trust, and you have to move your property into it. Whether a lawyer is worth paying for depends on how complicated your situation is.
 
@@ -10673,6 +10884,7 @@ summary: Usually, yes. A living trust only covers what's in it. A pour-over will
 image: learn-trust-and-will
 alt: Illustration of a living trust with a plus badge
 cta: Start your trust and will free | trust.html?plan=trustonly
+related: what-is-a-pour-over-will, will-vs-living-trust
 ---
 Usually, yes. A living trust only controls the property you put in it. A will covers whatever is left out, and it's where parents name a guardian for their children. The will that goes with a living trust is called a pour-over will.
 
@@ -10735,6 +10947,7 @@ summary: A living will covers medical care while you're alive. A will covers you
 image: learn-living-will-vs-will
 alt: Illustration of a living will with a comparison badge
 cta: Start your health care directive free | hcd.html
+related: how-to-make-a-living-will, what-is-a-will
 ---
 A living will says what medical care you want if you're alive but can't speak for yourself. A last will and testament says who gets your property after you die. They sound alike, but they do different jobs, and one can't replace the other.
 
@@ -10794,6 +11007,7 @@ summary: What to put in a living will, how to choose a health care agent, how si
 image: learn-make-living-will
 alt: Illustration of a health care directive with a checkmark badge
 cta: Start your health care directive free | hcd.html
+related: living-will-vs-will, does-my-spouse-have-power-of-attorney
 ---
 To make a living will, you decide what medical care you'd want if you couldn't speak for yourself, write it in a document that fits your state's rules, and sign it the way your state requires. You don't need a lawyer. Most people make it together with naming a health care agent, in one document called a health care directive or advance directive.
 
@@ -10878,6 +11092,7 @@ summary: What a power of attorney costs with a lawyer, online or with a free sta
 image: learn-cost-poa
 alt: Illustration of a durable power of attorney with a price badge
 cta: Start your power of attorney free | dpoa.html
+related: does-my-spouse-have-power-of-attorney, how-long-does-a-power-of-attorney-last
 ---
 A power of attorney can cost nothing if you fill in a free state form, or about $150 to $450 if a lawyer drafts it. At Tovakin, a durable power of attorney is $49 for one person or $79 for a couple. You'll usually pay a small notary fee on top.
 
@@ -10941,6 +11156,7 @@ summary: A durable power of attorney usually lasts until you cancel it or die. H
 image: learn-poa-lasts
 alt: Illustration of a durable power of attorney with a clock badge
 cta: Start your power of attorney free | dpoa.html
+related: what-a-power-of-attorney-lets-someone-do, does-my-spouse-have-power-of-attorney
 ---
 A durable power of attorney usually lasts until you cancel it or die, unless it lists an end date. It doesn't expire just because it's old. It always ends at death: after that, your agent has no authority, and your will or trust takes over.
 
@@ -11018,6 +11234,7 @@ summary: No. Marriage doesn't give your spouse power of attorney. Here is what a
 image: learn-spouse-poa
 alt: Illustration of a durable power of attorney with a wedding rings badge
 cta: Start your power of attorney free | dpoa.html
+related: how-much-does-a-power-of-attorney-cost, power-of-attorney-and-health-care-directive
 ---
 No. Being married doesn't give your spouse power of attorney. Your spouse can use accounts you own together, and in most states can help with medical decisions, but can't automatically manage property that's in your name alone. For that, you each need to sign a document naming the other.
 
