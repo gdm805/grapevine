@@ -6341,6 +6341,8 @@
         '<ul>' + miss.map(function (s) { return '<li><button type="button" class="link" data-goto="' + esc(s.id) + '">' + esc(s.label || s.id) + '</button>: ' + esc(validateStep(s.id)[0] || '') + '</li>'; }).join('') + '</ul></div>');
     }
     if (stepId === 'review' && flow && flow.docs.indexOf(docId) > -1 && !missingSteps().length) window.GVFlow.markDone(docId);
+    /* everything answered: the emailed reminders now say it's ready to download (js/flow.js) */
+    if (stepId === 'review' && !BLANK && window.GVReminders && !missingSteps().length) window.GVReminders.check(kindKey);
     if (stepId === 'review') {
       if (inFlow) {
         if (isLastInFlow) {
@@ -7016,12 +7018,12 @@
     else if (b.hasAttribute('data-pane')) { setPane(b.getAttribute('data-pane')); }
     else if (b.hasAttribute('data-reset-pkg')) {
       /* start the WHOLE package over: erase every document's answers and the details carried between them
-         (purchases and the beta-tester flag are kept), then go to the package's first document */
+         (purchases, the beta-tester flag and the code that stops emailed reminders are kept), then go to the package's first document */
       if (!resetPkgArmed) { resetPkgArmed = true; b.textContent = 'Click again to erase all answers in this package'; setTimeout(function () { resetPkgArmed = false; if (b.isConnected) b.textContent = 'Start the whole package over'; }, 5000); return; }
       var fl0 = window.GVFlow && window.GVFlow.current(), planKey = fl0 ? fl0.plan : '';
       try {
         Object.keys(localStorage).forEach(function (k) {
-          if (k.indexOf('grapevine.') === 0 && k.indexOf('grapevine.paid.') !== 0 && k.indexOf('grapevine.beta') !== 0) localStorage.removeItem(k);
+          if (k.indexOf('grapevine.') === 0 && k.indexOf('grapevine.paid.') !== 0 && k.indexOf('grapevine.beta') !== 0 && k !== 'grapevine.savelater.v1') localStorage.removeItem(k);
         });
       } catch (x) { /* ignore */ }
       var fl1 = planKey && window.GVFlow ? window.GVFlow.start(planKey) : null;
