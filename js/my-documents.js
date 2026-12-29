@@ -1,4 +1,7 @@
-/* MY DOCUMENTS (27 Dec 2026, Greg): the page the emailed link opens (js/email-docs.js, cloudflare/leads.js). The code
+/* MY DOCUMENTS (29 Dec 2026, Greg): the "My documents" link in the menu, and the links in our "pick up where you left
+   off" emails, open this page. It lists what is saved in this browser and leads straight back to it (see saved below).
+   Nothing is looked up anywhere else, and nothing is sent.
+   With a code after the # it is something else: (27 Dec 2026, Greg) the page the emailed DOWNLOAD link opens (js/email-docs.js, cloudflare/leads.js). The code
    after the # in the address is the only key to the file. Browsers never send that part to the site that hosts this
    page, and this page has no ads or tracking code on it. Keep it that way. */
 (function () {
@@ -49,7 +52,66 @@
       }).catch(function () { armed = false; del.disabled = false; del.textContent = 'That didn’t work. Click to try again.'; });
     });
   }
+  /* ---- no code in the address: what is saved in this browser ---- */
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function read(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
+  var KINDS = ['trust', 'trustjoint', 'will', 'schedulea', 'cert', 'affidavit', 'assignment', 'pourover', 'dpoa', 'hcd', 'dementia', 'hipaa',
+    'finalwishes', 'contacts', 'petrust', 'trustamend', 'codicil', 'minortravel'];
+  var PACKAGES = { will: 'Last Will', essentials: 'Will Package', complete: 'Complete Package', health: 'Powers of Attorney and Health Care Package', trustpaper: 'Trust Paperwork Package', trustonly: 'Trust Package' };
+  /* how far one document got: '' (not started), 'going' or 'review' (every question answered) */
+  function progress(id) {
+    var base = id.split(':')[0], s = read('grapevine.' + base + (base === 'will' ? '.v2' : '.v1') + (/:2$/.test(id) ? '.s2' : ''));
+    return !s || !s.answers || !s.step || s.step === 'start' ? '' : s.step === 'review' ? 'review' : 'going';
+  }
+  function saved() {
+    var F = window.GVFlow, Pay = window.GVPay, list = [], inPkg = [], f = F.current();
+    if (f && f.docs && f.docs.length && f.plan !== 'doc' && PACKAGES[f.plan]) {
+      var done = f.done || [], started = done.length || f.docs.some(progress);
+      var paid = f.docs.every(function (id) { return Pay.hasPaid(F.baseOf(id)); });
+      if (started || paid) {
+        inPkg = f.docs.map(F.baseOf);
+        var left = f.docs.filter(function (id) { return done.indexOf(id) === -1; });
+        /* the package page lists every document, each with its own button; someone still answering goes to the next one */
+        list.push({ name: PACKAGES[f.plan], paid: paid, ready: !left.length,
+          note: done.length + ' of ' + f.docs.length + ' documents answered', href: paid || !left.length ? 'package.html' : F.pageFor(left[0]) });
+      }
+    }
+    var last = (read('grapevine.lastdoc.v1') || {}).page;
+    KINDS.forEach(function (k) {
+      if (inPkg.indexOf(k) > -1) return;
+      [k, k + ':2'].forEach(function (id) {
+        var p = progress(id); if (!p) return;
+        var page = F.pageFor(id), item = { name: F.baseLabel(k) + (id !== k ? ' (second person)' : ''), paid: Pay.hasPaid(k), ready: p === 'review',
+          note: p === 'review' ? 'Every question answered' : 'Started, not finished', href: page + (p === 'review' ? (page.indexOf('?') > -1 ? '&' : '?') + 'review=1' : '') };
+        if (page === last) list.splice(list[0] && inPkg.length ? 1 : 0, 0, item); else list.push(item);
+      });
+    });
+    return list;
+  }
+  function mine() {
+    var list = saved(), q = new URLSearchParams(location.search), emailed = q.get('utm_source') === 'email';
+    /* from our email, with just one thing saved: straight back to it */
+    if (emailed && list.length === 1) { location.replace(list[0].href); return; }
+    if (!list.length) {
+      card('<h1>' + (emailed ? 'Your answers aren’t in this browser' : 'No saved documents in this browser') + '</h1>' +
+        '<p class="lead">Your answers are kept in the browser you typed them in, not on our servers. If you’ve already started, here’s how to get back to them.</p>' +
+        '<ol class="mydocs-steps"><li><strong>Use the same phone, tablet or computer</strong> you started on.</li>' +
+        '<li><strong>Open the same browser,</strong> such as Safari or Chrome. A link tapped inside an email, Facebook or Google app can open in that app instead.</li>' +
+        '<li><strong>Type tovakin.com/my-documents.html</strong> in the address bar at the top.</li></ol>' +
+        '<p class="paid-sign"><strong>Already paid?</strong> Look for our email called “Open your Tovakin documents.” Its button unlocks your purchase. If you downloaded your PDF, it’s in your Downloads folder. On an iPhone, that’s in the Files app.</p>' +
+        '<p class="paid-note">If you used a private window or cleared your browsing data, the answers are gone and we don’t have a copy. Still stuck? Email <a href="mailto:support@tovakin.com">support@tovakin.com</a>.</p>' +
+        '<div class="paid-actions"><a class="btn btn-secondary" href="pricing.html">Start a document</a></div>');
+      return;
+    }
+    card('<h1>My documents</h1><p class="lead">Pick up where you left off. These are saved in this browser, on this device.</p>' +
+      '<div class="mydocs-list">' + list.map(function (d) {
+        return '<div class="mydocs-row"><div><strong>' + esc(d.name) + '</strong><span>' + esc(d.note) + (d.paid ? ' · Paid' : '') + '</span></div>' +
+          '<a class="btn btn-primary" href="' + esc(d.href) + '" aria-label="' + esc((d.paid && d.ready ? 'Open and download ' : d.ready ? 'Open ' : 'Continue ') + d.name) + '">' + (d.paid && d.ready ? 'Open and download' : d.ready ? 'Open' : 'Continue') + '</a></div>';
+      }).join('') + '</div>' +
+      '<p class="paid-note">To come back later, open tovakin.com in this same browser and choose “My documents” in the menu. Something missing? It may be in another browser or on another device. Email <a href="mailto:support@tovakin.com">support@tovakin.com</a> if you need help.</p>');
+  }
   function start() {
+    if (!location.hash) return mine();
     if (!t) return gone();
     card('<h1>Finding your documents…</h1>');
     ask('info').then(function (a) { if (a.ok) show(a.until); else if (a.error === 'gone') gone(); else trouble(); }).catch(trouble);

@@ -52,7 +52,6 @@ const DOCS_A_DAY = 5;   /* per order */
 const TICKET_SECONDS = 600;
 const ALLOWED = ['https://www.tovakin.com', 'https://tovakin.com'];
 const SITE = 'https://www.tovakin.com/';
-const PAGES = { will: 'will.html', trust: 'trust.html' };
 const NAMES = { will: 'Will', trust: 'Living Trust' };
 const DAY = 86400000;
 const STATES = ['Alaska', 'Arkansas', 'Delaware', 'District of Columbia', 'Hawaii', 'Idaho', 'Indiana', 'Iowa', 'Kansas',
@@ -103,7 +102,7 @@ function frame(body, note) {
     '<p style="margin:0;font-size:12px;color:#666">' + COMPANY + '</p></td></tr></table></div>';
 }
 function letter(lead, workerUrl, reminder) {
-  const link = SITE + PAGES[lead.doc] + '?utm_source=email&utm_medium=' + (reminder ? 'reminder' : 'savelater');
+  const link = SITE + 'my-documents.html?utm_source=email&utm_medium=' + (reminder ? 'reminder' : 'savelater');
   const stop = workerUrl + '/stop?id=' + lead.id;
   const name = NAMES[lead.doc];
   return {
@@ -112,8 +111,9 @@ function letter(lead, workerUrl, reminder) {
       (reminder ? '<p>Just a reminder that your ' + name + ' on Tovakin is saved and ready when you are.</p>'
                 : '<p>Here is your link to pick up your ' + name + ' where you left off.</p>') +
       '<p><a href="' + esc(link) + '" style="display:inline-block;background:#2f6fdb;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Continue my ' + name + '</a></p>' +
-      '<p>Your answers are saved in the browser you started in, so open the link on that same device and browser. ' +
-      'It\'s free to finish and read your whole document; you pay only when you download it, and every purchase has a 30-day money-back guarantee.</p>' +
+      '<p><strong>Use the same phone or computer, and the same browser, you started in.</strong> Your answers are saved there, not on our servers. ' +
+      'If the button opens somewhere else, open that browser, go to tovakin.com and choose <strong>My documents</strong> in the menu.</p>' +
+      '<p>It\'s free to finish and read your whole document; you pay only when you download it, and every purchase has a 30-day money-back guarantee.</p>' +
       '<p>Questions? Just reply to this email.</p>',
       'You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : 'We\'ll send one reminder in two days. ') +
       '<a href="' + esc(stop) + '" style="color:#666">Don\'t email me again</a>.')
@@ -431,7 +431,7 @@ export default {
       const token = await graphToken(env), m = letter(lead, base, false);
       await sendMail(env, token, email, m.subject, m.html);
       if (env.NOTIFY_TO && !/^support@/i.test(env.NOTIFY_TO)) {
-        await sendMail(env, token, env.NOTIFY_TO, 'New save-for-later: ' + NAMES[doc], '<p>' + esc(email) + ' asked for a link back to their ' + NAMES[doc] + ' on tovakin.com. A reminder goes out automatically in 2 days.</p>');
+        await sendMail(env, token, env.NOTIFY_TO, 'No reply needed: someone saved their ' + NAMES[doc] + ' for later', '<p><strong>Automatic notice. You don\'t need to do anything.</strong></p><p>' + esc(email) + ' started a ' + NAMES[doc] + ' on tovakin.com and used the "Not finishing today?" box. We\'ve already emailed them their link back, and one reminder goes out in 2 days. They haven\'t reported a problem.</p>');
       }
     } catch (e) {
       console.log('send failed', String(e));

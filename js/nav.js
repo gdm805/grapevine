@@ -1,6 +1,21 @@
 (function () {
   'use strict';
 
+  /* MY DOCUMENTS (29 Dec 2026, Greg): the way back to a saved or bought document, last in the menu and in the footer of
+     every page (my-documents.html, js/my-documents.js). Added here so it doesn't have to be typed into every page. */
+  (function () {
+    var here = /(^|\/)my-documents(\.html)?$/.test(location.pathname);
+    ['.primary', '.foot-nav'].forEach(function (sel) {
+      var menu = document.querySelector(sel);
+      if (!menu || menu.querySelector('a[href*="my-documents"]')) return;
+      var a = document.createElement('a');
+      a.href = window.GVUrl ? window.GVUrl('my-documents.html') : 'my-documents.html';
+      a.textContent = 'My documents';
+      if (here && sel === '.primary') a.setAttribute('aria-current', 'page');
+      menu.appendChild(a);
+    });
+  })();
+
   /* The menu button (three lines) that phones and tablets see instead of the full menu: tap it to open
      the menu below the header, tap again, press Escape, or pick a page to close it. */
   var header = document.querySelector('.site-header');
@@ -78,7 +93,7 @@
    on the document pages themselves, which already restore the answers. */
 (function () {
   'use strict';
-  if (document.querySelector("[data-kind]") || /(package|about-you)\.html$/.test(location.pathname)) return;
+  if (document.querySelector("[data-kind]") || /(package|about-you|my-documents)(\.html)?$/.test(location.pathname)) return;
   var f = null;
   try { f = JSON.parse(localStorage.getItem('grapevine.flow.v1') || 'null'); } catch (e) { f = null; }
   if (!f || !f.docs || !f.docs.length) { oneDoc(); return; }
