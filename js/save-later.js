@@ -47,7 +47,7 @@ window.GV_LEADS_URL = 'https://tovakin-leads.gdm805.workers.dev';
         .then(function (res) {
           if (!res.ok) throw new Error(res.j && res.j.error);
           remember('sent', kind === 'will' ? 'will' : 'trust');
-          form.innerHTML = '<p class="sl-head"><strong>Sent.</strong> Check your inbox for a link back. Come back on this same device and browser and your answers will be here.</p>';
+          form.innerHTML = '<p class="sl-head"><strong>Sent.</strong> Check your inbox for a link back. Come back on this same device and browser and your answers will be here. You can also choose “My documents” in the menu.</p>';
         })
         .catch(function () { btn.disabled = false; msg.textContent = 'That didn’t go through. Please try again, or email support@tovakin.com.'; });
     });

@@ -165,7 +165,7 @@
       '<div class="sum-row"><span class="sum-l">' + (plan === 'doc' ? 'Document' : 'Plan') + '</span><span class="sum-v">' + esc(plan === 'doc' && window.GVFlow ? window.GVFlow.baseLabel(docKey) : p.name) + '</span></div>' +
       '<div class="sum-row"><span class="sum-l">Amount</span><span class="sum-v">' + amount + '</span></div>' +
       '</div>' +
-      '<p class="paid-note"><strong>Save your files right away.</strong> Your purchase is remembered only in this browser on this device. If you switch devices or clear your browser data, email support@tovakin.com with your Stripe receipt and we’ll help you get back in.</p>' +
+      '<p class="paid-note"><strong>Save your files right away.</strong> To come back later, open tovakin.com in this same browser on this device and choose “My documents” in the menu. On a different device, the button in our email called “Open your Tovakin documents” unlocks your purchase, but you’ll need to answer the questions again. Need help? Email support@tovakin.com.</p>' +
       '</div>';
     /* the 1 to 5 star rating box (js/rating.js), only for payments Stripe has confirmed */
     if (verified && window.GVRating) window.GVRating.show(root.querySelector('.paid-card'), { session: session, free: wasFree });
