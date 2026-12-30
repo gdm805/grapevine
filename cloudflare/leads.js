@@ -8,7 +8,8 @@
      4. sends the same link again when asked ("Email me the link again", POST /again, 30 Dec 2026), up to SENDS_A_DAY
         a day. That never starts a new round of reminders.
    Every email has a one-click "stop" link that deletes the address at once. Nothing else is stored: just the
-   email address, the first name if they gave one, will or trust, whether every question is answered, and the date. Addresses are deleted after the last reminder (always within 10 days).
+   email address, the first name if they gave one, will or trust, whether every question is answered, the
+   app or browser they used (such as "google", see startedIn), and the date. Addresses are deleted after the last reminder (always within 10 days).
 
    Setup (Cloudflare dashboard):
      - KV namespace "tovakin-leads", bound to this Worker as LEADS
@@ -117,6 +118,30 @@ function frame(body, note) {
     '<p style="margin:0 0 8px;font-size:12px;color:#666">' + note + '</p>' +
     '<p style="margin:0;font-size:12px;color:#666">' + COMPANY + '</p></td></tr></table></div>';
 }
+/* WHERE THEIR ANSWERS ARE (30 Dec 2026, Greg): answers stay in the app or browser they were typed in, and a link tapped
+   in an email often opens in a different one. The first customers who asked for a link were in the Google app on an
+   iPhone, and the email only said "the same browser". So the browser's own description of itself, sent with every
+   request, is boiled down to one of these words, kept with the sign-up, and the emails say how to get back there.
+   Not recognized, or signed up before this: the general wording. */
+const APPS = { google: 'the Google app', facebook: 'the Facebook app', instagram: 'the Instagram app', edge: 'Edge', firefox: 'Firefox', duckduckgo: 'DuckDuckGo',
+  samsung: 'Samsung Internet', opera: 'Opera', chrome: 'Chrome', safari: 'Safari' };
+function startedIn(request) {
+  const ua = request.headers.get('User-Agent') || '';
+  const found = [['google', /\bGSA\//], ['facebook', /\bFBA[NV]\b|FB_IAB/], ['instagram', /\bInstagram\b/], ['edge', /\bEdg(e|A|iOS)?\//], ['firefox', /\b(Firefox|FxiOS)\//],
+    ['duckduckgo', /DuckDuckGo|\bDdg\//], ['samsung', /SamsungBrowser\//], ['opera', /\b(OPR|OPT|OPiOS)\//], ['', /; wv\)/], ['chrome', /\b(Chrome|CriOS)\//], ['safari', /\bVersion\/[\d.]+ .*Safari\//]]
+    .find(x => x[1].test(ua));
+  return found ? found[0] : '';
+}
+/* two = more than one document saved; it only changes "it" to "them" */
+function wayBack(app, two) {
+  const P = '<p style="margin:0 0 16px">', page = '<strong>tovakin.com/my-documents.html</strong>', it = two ? 'them' : 'it', where = Object.hasOwn(APPS, app || '') ? APPS[app] : '';
+  if (!where) return P + '<strong>Don\'t see your answers?</strong> They\'re saved in the app or browser you started in, not on our servers, and this link may open in a different one. ' +
+    'On the same phone or computer, open the one you used, such as the Google app, Safari or Chrome, and go to ' + page + '.</p>';
+  const how = app === 'facebook' || app === 'instagram' ? 'open ' + where + ', open our website from Tovakin\'s page there, and choose <strong>My documents</strong> in the menu'
+    : app === 'google' ? 'open the Google app, type ' + page + ' in the search bar and open that page' : 'open ' + where + ' and go to ' + page;
+  return P + '<strong>It looks like you started in ' + where + '.</strong> Your answers are saved there, not on our servers. If this link opens somewhere else, you won\'t see them. To get back to ' + it +
+    ', use the same phone or computer: ' + how + '.</p>';
+}
 /* reminder number n (1 to REMINDERS); docs = what they saved, ['will'], ['trust'] or both; ready = every question is
    answered and only the purchase is left. The name is the one they typed in the box, if they gave one. */
 function reminderLetter(lead, docs, n, ready, workerUrl, env) {
@@ -140,7 +165,7 @@ function reminderLetter(lead, docs, n, ready, workerUrl, env) {
     subject: name ? name + ', ' + sub : sub[0].toUpperCase() + sub.slice(1),
     html: frame(P + 'Hi' + (name ? ' ' + esc(name) : '') + ',</p>' + P + open[i] + '</p>' +
       '<p style="margin:24px 0;text-align:center"><a href="' + esc(link) + '" style="' + BTN + ';font-size:18px;padding:16px 32px">' + (ready ? 'Open my documents' : 'Continue my documents') + '</a></p>' +
-      P + 'Or go to <a href="' + esc(link) + '" style="color:#2f6fdb">www.tovakin.com/' + page + '</a>. <strong>Use the same phone or computer, and the same browser, you started in.</strong> Your answers are saved there, not on our servers.</p>' +
+      P + 'Or go to <a href="' + esc(link) + '" style="color:#2f6fdb">www.tovakin.com/' + page + '</a>.</p>' + wayBack(lead.app, two) +
       (last ? P + 'One tip: some browsers, including Safari on iPhone, can erase saved answers after about a week without a visit, so it\'s best not to wait too long.</p>' : '') +
       P + (ready ? 'You pay only when you download, and every purchase has a 30-day money-back guarantee.' : 'It\'s free to finish and read everything. You pay only when you download, and every purchase has a 30-day money-back guarantee.') + '</p>' +
       P + '<strong>Need a hand?</strong> Reply to this email, write to <a href="mailto:support@tovakin.com" style="color:#2f6fdb">support@tovakin.com</a>, or tap <strong>Help</strong> at the top of <a href="' + SITE + '" style="color:#2f6fdb">our website</a> to chat with our automated assistant any time.</p>',
@@ -161,8 +186,7 @@ function letter(lead, workerUrl, reminder, again) {
       (reminder ? '<p>Just a reminder that your ' + name + ' on Tovakin is saved and ready when you are.</p>'
                 : '<p>Here is your link to pick up your ' + name + ' where you left off.</p>') +
       '<p><a href="' + esc(link) + '" style="display:inline-block;background:#2f6fdb;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold">Continue my ' + name + '</a></p>' +
-      '<p><strong>Use the same phone or computer, and the same browser, you started in.</strong> Your answers are saved there, not on our servers. ' +
-      'If the button opens somewhere else, open that browser, go to tovakin.com and choose <strong>My documents</strong> in the menu.</p>' +
+      wayBack(lead.app) +
       '<p>It\'s free to finish and read your whole document; you pay only when you download it, and every purchase has a 30-day money-back guarantee.</p>' +
       '<p>Questions? Just reply to this email.</p>',
       'You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : again ? 'Asking for it again doesn\'t add any reminders. ' : 'If you don\'t finish, we\'ll send up to ' + REMINDERS + ' reminders over the next week. They stop when you buy. ') +
@@ -277,6 +301,11 @@ async function sendAgain(env, lead, dayKey, base, origin) {
 /* a sign-up is kept 10 days from the day it was made, however often it is updated */
 function saveLead(env, lead) {
   return env.LEADS.put('lead:' + lead.id, JSON.stringify(lead), { expirationTtl: Math.max(60, Math.round((lead.at + 10 * DAY - Date.now()) / 1000)) });
+}
+/* asked again: they are in the app or browser that has their answers now */
+async function usedNow(env, lead, request) {
+  const app = startedIn(request);
+  if (app && app !== lead.app) { lead.app = app; await saveLead(env, lead); }
 }
 async function forget(env, email, remindersOnly) {
   for (const x of await allLeads(env)) {
@@ -465,6 +494,7 @@ export default {
       if (!/^[a-f0-9]{24}$/.test(b.id || '')) return json({ error: 'id' }, 400, origin);
       const lead = JSON.parse(await env.LEADS.get('lead:' + b.id) || 'null');
       if (!lead || !NAMES[lead.doc]) return json({ error: 'gone' }, 404, origin);
+      await usedNow(env, lead, request);
       return sendAgain(env, lead, await linkDayKey(lead.email, lead.doc), base, origin);
     }
     if (request.method === 'POST' && url.pathname === '/checklist') {
@@ -536,10 +566,10 @@ export default {
     if (Number(sentToday) >= SENDS_A_DAY) return json({ error: 'limit' }, 429, origin);
     /* asked already today: the same link again, on the same sign-up, so the reminders don't start over */
     const same = earlier ? JSON.parse(await env.LEADS.get('lead:' + earlier) || 'null') : null;
-    if (same) return sendAgain(env, same, dayKey, base, origin);
+    if (same) { await usedNow(env, same, request); return sendAgain(env, same, dayKey, base, origin); }
 
     /* sent = reminders so far, next = when the next one is due (an hour early, so the daily run never just misses it) */
-    const now = Date.now(), lead = { id: rid(), email, name: firstName(body.name), doc, at: now, sent: 0, next: now + REMIND_EVERY * DAY - 3600000 };
+    const now = Date.now(), lead = { id: rid(), email, name: firstName(body.name), doc, app: startedIn(request), at: now, sent: 0, next: now + REMIND_EVERY * DAY - 3600000 };
     await env.LEADS.put(dayKey, (Number(sentToday) + 1) + ':' + lead.id, { expirationTtl: 90000 });
     await saveLead(env, lead);
     try {
