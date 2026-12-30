@@ -80,7 +80,7 @@
       '<li>Download them, then print the PDF.</li>' +
       '<li>Sign each one, following its signing steps (on this page).</li></ol>' +
       /* no way to pay until every document is answered (30 Dec 2026, Greg): the button goes to the next one instead */
-      (open.length ? '<a class="btn btn-primary pay-btn" href="' + esc(docHref(open[0], '')) + '">Finish your ' + esc(F.labelFor(open[0])) + ' <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>' :
+      (open.length ? '<a class="btn btn-primary pay-btn" href="' + esc(docHref(open[0], '')) + '">Finish the next document <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>' :
       '<a class="btn btn-primary pay-btn" href="' + esc(checkoutHref) + '">' + (b ? 'Take the survey' : 'Pay ' + (price ? (GV && GV.money ? GV.money(price) : '$' + price) : '') + ' and download') + ' <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>') +
       '<p class="pkg-free">Checking and changing your answers stays free, before and after you pay.</p></div>';
   }
