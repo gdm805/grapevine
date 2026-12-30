@@ -72,7 +72,7 @@
         inPkg = f.docs.map(F.baseOf);
         var left = f.docs.filter(function (id) { return done.indexOf(id) === -1; });
         /* the package page lists every document, each with its own button; someone still answering goes to the next one */
-        list.push({ name: PACKAGES[f.plan], paid: paid, ready: !left.length,
+        list.push({ name: PACKAGES[f.plan], pkg: true, paid: paid, ready: !left.length,
           note: done.length + ' of ' + f.docs.length + ' documents answered', href: paid || !left.length ? 'package.html' : F.pageFor(left[0]) });
       }
     }
@@ -87,6 +87,13 @@
       });
     });
     return list;
+  }
+  /* bought, but with questions open (30 Dec 2026, Greg): they went back to change something, started another one after
+     buying, or paid early. "Paid" next to "not finished" read as if the unfinished answers had been paid for. */
+  function status(d) {
+    if (!d.paid) return d.note;
+    if (d.ready) return d.note + ' · Paid';
+    return 'Already purchased. ' + (d.pkg ? d.note + '.' : 'Some questions still need answers.');
   }
   function mine() {
     var list = saved(), q = new URLSearchParams(location.search), emailed = q.get('utm_source') === 'email';
@@ -105,7 +112,7 @@
     }
     card('<h1>My documents</h1><p class="lead">Pick up where you left off. These are saved in this browser, on this device.</p>' +
       '<div class="mydocs-list">' + list.map(function (d) {
-        return '<div class="mydocs-row"><div><strong>' + esc(d.name) + '</strong><span>' + esc(d.note) + (d.paid ? ' · Paid' : '') + '</span></div>' +
+        return '<div class="mydocs-row"><div><strong>' + esc(d.name) + '</strong><span>' + esc(status(d)) + '</span></div>' +
           '<a class="btn btn-primary" href="' + esc(d.href) + '" aria-label="' + esc((d.paid && d.ready ? 'Open and download ' : d.ready ? 'Open ' : 'Continue ') + d.name) + '">' + (d.paid && d.ready ? 'Open and download' : d.ready ? 'Open' : 'Continue') + '</a></div>';
       }).join('') + '</div>' +
       '<p class="paid-note">To come back later, open tovakin.com in this same browser and choose “My documents” in the menu. Something missing? It may be in another browser or on another device. Email <a href="mailto:support@tovakin.com">support@tovakin.com</a> if you need help.</p>');
