@@ -4,7 +4,9 @@
      1. emails that person a link back to their Will or Living Trust, from support@tovakin.com (Microsoft 365);
      2. emails up to REMINDERS reminders, REMIND_EVERY days apart, until they buy (a daily Cron Trigger runs the
         check), then forgets the address. See REMINDERS below;
-     3. emails Greg a short "new lead" note, if NOTIFY_TO is set.
+     3. emails Greg a short "new lead" note, if NOTIFY_TO is set;
+     4. sends the same link again when asked ("Email me the link again", POST /again, 30 Dec 2026), up to SENDS_A_DAY
+        a day. That never starts a new round of reminders.
    Every email has a one-click "stop" link that deletes the address at once. Nothing else is stored: just the
    email address, the first name if they gave one, will or trust, whether every question is answered, and the date. Addresses are deleted after the last reminder (always within 10 days).
 
@@ -58,6 +60,7 @@
    The numbers are also in js/save-later.js and privacy.html: change them together. */
 const REMINDERS = 3;
 const REMIND_EVERY = 2;
+const SENDS_A_DAY = 3;   /* the link back: per address and document */
 const DOCS_HOURS = 48;
 const DOCS_CRON = '*/15 * * * *';
 const DOCS_MAX = 25 * 1024 * 1024;
@@ -146,8 +149,9 @@ function reminderLetter(lead, docs, n, ready, workerUrl, env) {
       (env.POSTAL_ADDRESS ? '<br>' + esc(env.POSTAL_ADDRESS) : ''))
   };
 }
-/* the link they asked for, sent at once. reminder = true only for people who signed up before 29 Dec 2026 */
-function letter(lead, workerUrl, reminder) {
+/* the link they asked for, sent at once. reminder = true only for people who signed up before 29 Dec 2026;
+   again = they asked for the same link once more */
+function letter(lead, workerUrl, reminder, again) {
   const link = SITE + 'my-documents.html?utm_source=email&utm_medium=' + (reminder ? 'reminder' : 'savelater');
   const stop = workerUrl + '/stop?id=' + lead.id;
   const name = NAMES[lead.doc];
@@ -161,7 +165,7 @@ function letter(lead, workerUrl, reminder) {
       'If the button opens somewhere else, open that browser, go to tovakin.com and choose <strong>My documents</strong> in the menu.</p>' +
       '<p>It\'s free to finish and read your whole document; you pay only when you download it, and every purchase has a 30-day money-back guarantee.</p>' +
       '<p>Questions? Just reply to this email.</p>',
-      'You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : 'If you don\'t finish, we\'ll send up to ' + REMINDERS + ' reminders over the next week. They stop when you buy. ') +
+      'You asked us to email you this link at tovakin.com. ' + (reminder ? 'This is the only reminder we\'ll send. ' : again ? 'Asking for it again doesn\'t add any reminders. ' : 'If you don\'t finish, we\'ll send up to ' + REMINDERS + ' reminders over the next week. They stop when you buy. ') +
       '<a href="' + esc(stop) + '" style="color:#666">Don\'t email me again</a>.')
   };
 }
@@ -253,6 +257,22 @@ async function allLeads(env) {
     for (const k of page.keys) { const lead = JSON.parse(await env.LEADS.get(k.name) || 'null'); if (lead) out.push({ key: k.name, lead }); }
   } while (cursor);
   return out;
+}
+/* how many times the link went to this address for this document today, and the sign-up it belongs to: "2:<code>" */
+async function linkDayKey(email, doc) { return 'day:' + await sha(email + doc + new Date().toISOString().slice(0, 10)); }
+async function sendAgain(env, lead, dayKey, base, origin) {
+  const was = await env.LEADS.get(dayKey), n = parseInt(was, 10) || 0;
+  if (n >= SENDS_A_DAY) return json({ error: 'limit' }, 429, origin);
+  await env.LEADS.put(dayKey, (n + 1) + ':' + lead.id, { expirationTtl: 90000 });
+  try {
+    const m = letter(lead, base, false, true);
+    await sendMail(env, await graphToken(env), lead.email, m.subject, m.html);
+  } catch (e) {
+    console.log('send again failed', String(e));
+    await env.LEADS.put(dayKey, n + ':' + lead.id, { expirationTtl: 90000 });
+    return json({ error: 'send' }, 502, origin);
+  }
+  return json({ ok: true }, 200, origin);
 }
 /* a sign-up is kept 10 days from the day it was made, however often it is updated */
 function saveLead(env, lead) {
@@ -437,6 +457,16 @@ export default {
       }
       return json({ ok: true }, 200, origin);
     }
+    /* "Email me the link again": only the code is sent; the link goes to the address given at sign-up, never another one */
+    if (request.method === 'POST' && url.pathname === '/again') {
+      if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
+      if (!env.LEADS || !env.MS_CLIENT_SECRET) return json({ error: 'setup' }, 500, origin);
+      let b = {}; try { b = await request.json() || {}; } catch (e) { /* bad json */ }
+      if (!/^[a-f0-9]{24}$/.test(b.id || '')) return json({ error: 'id' }, 400, origin);
+      const lead = JSON.parse(await env.LEADS.get('lead:' + b.id) || 'null');
+      if (!lead || !NAMES[lead.doc]) return json({ error: 'gone' }, 404, origin);
+      return sendAgain(env, lead, await linkDayKey(lead.email, lead.doc), base, origin);
+    }
     if (request.method === 'POST' && url.pathname === '/checklist') {
       if (!ALLOWED.includes(origin)) return json({ error: 'forbidden' }, 403, origin);
       if (!env.LEADS || !env.MS_CLIENT_SECRET) return json({ error: 'setup' }, 500, origin);
@@ -497,17 +527,20 @@ export default {
     const doc = body.doc === 'trust' ? 'trust' : 'will';
     if (email.length > 200 || !/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/.test(email)) return json({ error: 'email' }, 400, origin);
 
-    /* limits: 5 per hour from one connection (scrambled IP, forgotten after an hour), one per address and document per day */
+    /* limits: 5 per hour from one connection (scrambled IP, forgotten after an hour), and SENDS_A_DAY per address and document */
     const ipKey = 'ip:' + await sha((request.headers.get('CF-Connecting-IP') || '') + new Date().toISOString().slice(0, 13));
     const n = parseInt(await env.LEADS.get(ipKey), 10) || 0;
     if (n >= 5) return json({ error: 'busy' }, 429, origin);
     await env.LEADS.put(ipKey, String(n + 1), { expirationTtl: 3700 });
-    const dayKey = 'day:' + await sha(email + doc + new Date().toISOString().slice(0, 10));
-    if (await env.LEADS.get(dayKey)) return json({ ok: true }, 200, origin);
-    await env.LEADS.put(dayKey, '1', { expirationTtl: 90000 });
+    const dayKey = await linkDayKey(email, doc), [sentToday, earlier] = String(await env.LEADS.get(dayKey) || '0').split(':');
+    if (Number(sentToday) >= SENDS_A_DAY) return json({ error: 'limit' }, 429, origin);
+    /* asked already today: the same link again, on the same sign-up, so the reminders don't start over */
+    const same = earlier ? JSON.parse(await env.LEADS.get('lead:' + earlier) || 'null') : null;
+    if (same) return sendAgain(env, same, dayKey, base, origin);
 
     /* sent = reminders so far, next = when the next one is due (an hour early, so the daily run never just misses it) */
     const now = Date.now(), lead = { id: rid(), email, name: firstName(body.name), doc, at: now, sent: 0, next: now + REMIND_EVERY * DAY - 3600000 };
+    await env.LEADS.put(dayKey, (Number(sentToday) + 1) + ':' + lead.id, { expirationTtl: 90000 });
     await saveLead(env, lead);
     try {
       const token = await graphToken(env), m = letter(lead, base, false);

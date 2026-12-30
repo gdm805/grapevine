@@ -6237,6 +6237,16 @@
     saveShared(answers, KIND);
   }
 
+  /* "Welcome back" also says how to leave and come back again (30 Dec 2026, Greg). The emailed link is mentioned only
+     to someone who asked for one for this document (js/save-later.js). */
+  function welcomeBack() {
+    var s = {}, doc = kindKey === 'will' ? 'will' : /^trust(joint)?$/.test(kindKey) ? 'trust' : '';
+    try { s = JSON.parse(localStorage.getItem('grapevine.savelater.v1') || '{}') || {}; } catch (e) { /* ignore */ }
+    var emailed = doc && (s.sent === doc || (s.ids || {})[doc]);
+    return '<p class="restored">Welcome back. We restored your answers from this browser. They save as you go, so you can close this page anytime. To return, use this same browser and ' +
+      (emailed ? 'click the link we emailed you, or ' : '') + 'choose <a href="' + esc(window.GVUrl ? window.GVUrl('my-documents.html') : 'my-documents.html') + '">My documents</a> in the menu.</p>';
+  }
+
   /* ---------- show the current step ---------- */
   function draw(focusSel) {
     /* a closed state can't get past the first screen by any route (a link to a later screen, a saved document,
@@ -6272,7 +6282,7 @@
       '<div class="p-top"><span>' + esc(vis[idx].label) + '</span><span>' + (inFlow ? 'This document: step ' : 'Step ') + (idx + 1) + ' of ' + vis.length + '</span></div>' +
       '<div class="pbar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><i style="width:' + Math.max(pct, 6) + '%"></i></div>' + (stepId === 'review' ? '' : priceLine(flow));
     var err = errors.length ? '<div class="errs" role="alert"><strong>Almost there.</strong><ul>' + errors.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul></div>' : '';
-    var note = (restored && stepId !== 'start') ? '<p class="restored">Welcome back. We restored your answers from this browser.</p>' : '';
+    var note = (restored && stepId !== 'start') ? welcomeBack() : '';
     if (startSkip) {
       note = '<p class="restored">' + esc(startSkip.text) + ' <button type="button" class="link" data-goto="start">Change</button></p>';
       /* kept until the person moves to another step: some documents redraw once their state's file loads */

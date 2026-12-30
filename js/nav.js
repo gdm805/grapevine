@@ -206,7 +206,7 @@ var GV_CHAT = { url: 'https://grapevine-help-chat.gdm805.workers.dev', on: true 
         '<textarea id="gv-chat-in" rows="2" maxlength="1500" placeholder="Type your question"></textarea>' +
         '<button type="submit" class="gv-chat-send">Send</button></form>' +
         '<p class="gv-help-note gv-chat-note">An automated assistant answers here. It helps with using Tovakin and can\u2019t give legal advice. Please don\u2019t type account numbers or Social Security numbers.</p></div>' : '') +
-      '<a class="gv-help-link" href="' + url('my-documents.html') + '">Get back to my documents &rarr;</a>' +
+      '<a class="gv-help-link" href="' + url('my-documents.html') + '">Get back to my documents &rarr;<span class="gv-help-sub">Also in the menu at the top of every page: My documents</span></a>' +
       '<a class="gv-help-link" href="' + signHref() + '">How do I sign my documents? &rarr;</a>' +
       '<a class="gv-help-link" href="' + url('questions.html') + '">Common questions &rarr;</a>' +
       '<a class="gv-help-link" href="mailto:support@tovakin.com?subject=Tovakin%20help">Email support@tovakin.com &rarr;</a>' +

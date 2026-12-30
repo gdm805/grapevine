@@ -481,6 +481,7 @@ a { color: var(--grape); }
 .gv-help-h { font: 600 17px/1.3 var(--sans); margin: 0 24px 10px 0; }
 .gv-help-link { display: block; padding: 10px 12px; margin-bottom: 8px; border-radius: 10px; background: var(--grape-tint, #efe8f7); color: var(--grape); font-weight: 600; text-decoration: none; font-size: 15px; }
 .gv-help-link:hover { text-decoration: underline; }
+.gv-help-sub { display: block; margin-top: 2px; font-weight: 400; font-size: 13.5px; line-height: 1.4; color: var(--ink-soft); }
 .gv-help-note { font-size: 13.5px; line-height: 1.45; color: var(--ink-soft); margin: 6px 0 0; }
 .gv-help-x { position: absolute; top: 6px; right: 8px; appearance: none; border: 0; background: none; font-size: 24px; line-height: 1; color: var(--ink-soft); cursor: pointer; padding: 4px 6px; }
 /* the help chat inside the panel (js/nav.js, cloudflare/help-chat.js) */
