@@ -6188,7 +6188,7 @@
       '<div class="quiet-btns"><button type="button" class="btn btn-primary btn-sm" data-quiet-keep>Pick up where I left off</button>' +
       '<button type="button" class="btn btn-secondary btn-sm" data-quiet-reset>Start over</button></div></div>';
   }
-  /* looking at the page isn't work: the 30 days start again only when an answer or the screen changes, or they choose */
+  /* opening a document restarts its 30 days. Once the question is showing, only an answer, a new screen or a choice does */
   function worked() {
     if (window.top !== window || /[?&]export=1\b/.test(location.search) || !window.GVQuiet) return;
     var now = JSON.stringify([stepId, answers]);
