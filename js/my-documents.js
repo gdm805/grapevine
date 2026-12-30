@@ -117,6 +117,9 @@
       }).join('') + '</div>' +
       '<p class="paid-note">To come back later, open tovakin.com in this same browser and choose “My documents” in the menu. Something missing? It may be in another browser or on another device. Email <a href="mailto:support@tovakin.com">support@tovakin.com</a> if you need help.</p>');
   }
+  /* Home, clicked from here, shows the home page and doesn't come straight back (js/open-saved.js) */
+  function noteHere() { try { sessionStorage.setItem('gv.mydocs', String(Date.now())); } catch (e) { /* storage blocked */ } }
+  noteHere(); window.addEventListener('pagehide', noteHere);
   function start() {
     if (!location.hash) return mine();
     if (!t) return gone();
