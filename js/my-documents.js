@@ -115,7 +115,11 @@
         return '<div class="mydocs-row"><div><strong>' + esc(d.name) + '</strong><span>' + esc(status(d)) + '</span></div>' +
           '<a class="btn btn-primary" href="' + esc(d.href) + '" aria-label="' + esc((d.paid && d.ready ? 'Open and download ' : d.ready ? 'Open ' : 'Continue ') + d.name) + '">' + (d.paid && d.ready ? 'Open and download' : d.ready ? 'Open' : 'Continue') + '</a></div>';
       }).join('') + '</div>' +
-      '<p class="paid-note">To come back later, open tovakin.com in this same browser and choose “My documents” in the menu. Something missing? It may be in another browser or on another device. Email <a href="mailto:support@tovakin.com">support@tovakin.com</a> if you need help.</p>');
+      /* the 30 days: GVQuiet in js/flow.js and js/open-saved.js. Only said while something is unfinished. */
+      (list.some(function (d) { return !d.ready; }) ?
+        '<p class="paid-note"><strong>Finishing later?</strong> Open tovakin.com in this same browser and you’ll come straight to this page. After 30 days without activity, the site opens on the home page instead, and you’ll find your documents under “My documents” in the menu. When you continue one, we’ll ask if you want to pick up where you left off or start over. We won’t erase your answers unless you choose to start over.</p><p class="paid-note">' :
+        '<p class="paid-note">To come back later, open tovakin.com in this same browser and choose “My documents” in the menu. ') +
+      'Something missing? It may be in another browser or on another device. Email <a href="mailto:support@tovakin.com">support@tovakin.com</a> if you need help.</p>');
   }
   /* Home, clicked from here, shows the home page and doesn't come straight back (js/open-saved.js) */
   function noteHere() { try { sessionStorage.setItem('gv.mydocs', String(Date.now())); } catch (e) { /* storage blocked */ } }
