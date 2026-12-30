@@ -6173,6 +6173,28 @@
     stepId = vis[j].id;
     startSkip = { id: 'start', landing: stepId, text: 'We filled in ' + labels.join(', ') + ' from your earlier answers.' };
   })();
+  /* 30 QUIET DAYS (js/flow.js GVQuiet): '' or, until they choose or simply carry on, 'doc' or 'pkg' */
+  var quiet = '', quietWas = '', quietArmed = false;
+  (function () {
+    if (BLANK || window.top !== window || /[?&]export=1\b/.test(location.search) || !window.GVQuiet) return;
+    var fl = window.GVFlow && window.GVFlow.current();
+    if (fl && fl.plan !== 'doc' && fl.docs.indexOf(docId) > -1) {
+      if (fl.docs.some(function (id) { return fl.done.indexOf(id) === -1; }) && window.GVQuiet.since(fl.docs)) quiet = 'pkg';
+    } else if (saved && saved.answers && saved.step && saved.step !== 'start' && saved.step !== 'review' && window.GVQuiet.since([docId])) quiet = 'doc';
+  })();
+  function quietBox() {
+    var what = quiet === 'pkg' ? 'documents are' : (window.GVFlow ? window.GVFlow.baseLabel(kindKey) : 'document') + ' is';
+    return '<div class="restored quiet-ask" role="status"><p><strong>Pick up where you left off, or start over?</strong> It\u2019s been more than 30 days. Your ' + esc(what) + ' still saved in this browser.</p>' +
+      '<div class="quiet-btns"><button type="button" class="btn btn-primary btn-sm" data-quiet-keep>Pick up where I left off</button>' +
+      '<button type="button" class="btn btn-secondary btn-sm" data-quiet-reset>Start over</button></div></div>';
+  }
+  /* looking at the page isn't work: the 30 days start again only when an answer or the screen changes, or they choose */
+  function worked() {
+    if (window.top !== window || /[?&]export=1\b/.test(location.search) || !window.GVQuiet) return;
+    var now = JSON.stringify([stepId, answers]);
+    if (quiet) { if (!quietWas) quietWas = now; if (quietWas === now) return; quiet = ''; }
+    window.GVQuiet.touch(docId);
+  }
   /* WHO IT'S FOR (22 Dec 2026, Greg): a will or living trust started on its own asks "just me, or me and my spouse or
      partner" on its first screen, with each price, because people coming from the home page never see the pricing
      page's choice. Packages take it from the pricing page. For a will, a couple gets two wills (js/flow.js); for a
@@ -6230,6 +6252,7 @@
     syncSignCounty(answers);
     autoTrustName(answers, KIND);
     try { localStorage.setItem(LS_KEY, JSON.stringify({ answers: answers, step: stepId })); } catch (e) { /* ignore */ }
+    worked();
     saveLastDoc();
     saveProfile(answers, KIND);
     saveTrustFacts(answers, KIND);
@@ -6290,6 +6313,8 @@
       note = '<p class="restored">We filled in ' + esc(skipNote.labels.join(', ')) + ' from your earlier answers. <button type="button" class="link" data-goto="' + esc(skipNote.id) + '">Change</button></p>';
       skipNote = null;
     }
+    if (quiet && quietWas && JSON.parse(quietWas)[0] !== stepId) quiet = '';
+    if (quiet) note = quietBox() + (startSkip ? note : '');
     var st = states.map[answers.state];
     var unsupported = stepId === 'start' && st && !st.supported && errors.indexOf(st.note) === -1 ? '<div class="errs"><p>' + esc(st.note || 'We can\u2019t offer a will in this state yet.') + '</p></div>' : '';
     var nav = stepId === 'review' ? '<div class="nav-row"><button type="button" class="btn btn-secondary" data-back>Back</button></div>' :
@@ -7010,6 +7035,15 @@
     else if (b.hasAttribute('data-next')) next();
     else if (b.hasAttribute('data-back')) back();
     else if (b.hasAttribute('data-goto')) go(b.getAttribute('data-goto'));
+    else if (b.hasAttribute('data-quiet-keep')) { quiet = ''; draw(); }
+    else if (b.hasAttribute('data-quiet-reset')) {
+      if (!quietArmed) { quietArmed = true; b.textContent = quiet === 'pkg' ? 'Click again to erase your answers in every document' : 'Click again to erase your answers'; setTimeout(function () { quietArmed = false; if (b.isConnected) b.textContent = 'Start over'; }, 5000); return; }
+      quietArmed = false;
+      if (quiet === 'pkg') { quiet = ''; window.GVQuiet.touch(docId); location.href = window.GVUrl(window.GVFlow.restart()); return; }
+      quiet = ''; answers = clone(KIND.empty); restored = false; startSkip = null;
+      try { localStorage.removeItem(LS_KEY); } catch (x) { /* ignore */ }
+      go('start');
+    }
     else if (b.hasAttribute('data-add')) {
       var k = b.getAttribute('data-add'); answers[k].push(clone(KIND.rows[k]));
       draw('[data-list="' + k + '"][data-i="' + (answers[k].length - 1) + '"]');
