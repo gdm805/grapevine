@@ -103,10 +103,12 @@ window.GVFlow = (function () {
   /* rebuild(plan, household): start that package again and count every document already answered in this
      browser (saved at its review screen) as done. Used when a package has gone missing from this browser but
      the answers or the purchase are still here (js/paid.js, js/will.js). */
-  function answered(id) {
+  function savedKey(id) {
     var base = baseOf(id);
-    var key = 'grapevine.' + base + (base === 'will' ? '.v2' : '.v1') + (/:2$/.test(id) ? '.s2' : '');
-    try { return (JSON.parse(localStorage.getItem(key) || 'null') || {}).step === 'review'; } catch (e) { return false; }
+    return 'grapevine.' + base + (base === 'will' ? '.v2' : '.v1') + (/:2$/.test(id) ? '.s2' : '');
+  }
+  function answered(id) {
+    try { return (JSON.parse(localStorage.getItem(savedKey(id)) || 'null') || {}).step === 'review'; } catch (e) { return false; }
   }
   function rebuild(plan, hh) {
     if (hh === 'couple' || hh === 'single') { try { sessionStorage.setItem('gv.household', hh); } catch (e) { /* ignore */ } }
@@ -120,6 +122,16 @@ window.GVFlow = (function () {
     var f = read(); if (!f || f.docs.indexOf(kind) === -1) return;
     if (f.done.indexOf(kind) === -1) { f.done.push(kind); write(f); }
     if (window.GVReminders) window.GVReminders.check();
+  }
+  /* start this package over: only its own documents and what they pass to each other are erased. Purchases, other
+     documents, and the name and address given in "About you" stay. Returns the first document's page. */
+  function restart() {
+    var f = read(); if (!f) return null;
+    try {
+      f.docs.map(savedKey).concat(['grapevine.trustfacts.v1', 'grapevine.trustpaper.v1', 'grapevine.shared.v1', 'grapevine.lastdoc.v1']).forEach(function (k) { localStorage.removeItem(k); });
+    } catch (e) { /* storage blocked */ }
+    f.done = []; write(f);
+    return pageFor(f.docs[0]);
   }
   function clear() { try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ } }
   function pageFor(id) { var p = PAGES[baseOf(id)] || '#'; return /:2$/.test(id) ? p + '?spouse=2' : p; }
@@ -208,7 +220,24 @@ window.GVFlow = (function () {
     } catch (e) { /* ignore */ }
   })();
 
-  return { start: start, rebuild: rebuild, upgrade: upgrade, needsAbout: needsAbout, current: current, useTrust: useTrust, markDone: markDone, clear: clear, baseOf: baseOf, baseLabel: function (id) { return LABELS[baseOf(id)] || baseOf(id); }, pageFor: pageFor, labelFor: labelFor, plans: FLOWS };
+  return { start: start, rebuild: rebuild, upgrade: upgrade, needsAbout: needsAbout, current: current, useTrust: useTrust, markDone: markDone, restart: restart, clear: clear, baseOf: baseOf, baseLabel: function (id) { return LABELS[baseOf(id)] || baseOf(id); }, pageFor: pageFor, labelFor: labelFor, plans: FLOWS };
+})();
+
+/* 30 QUIET DAYS (30 Dec 2026, Greg): when each document was last worked on, by document id. After 30 days without any
+   work, the document asks "pick up where you left off, or start over?" (js/will.js) and the site stops opening on My
+   documents because of it (js/open-saved.js, which reads the same note: keep the two in step). Nothing is ever erased
+   unless the person chooses to start over. A document saved before this existed has no date, so its 30 days start the
+   first time this browser is back. */
+window.GVQuiet = (function () {
+  var KEY = 'grapevine.worked.v1', DAYS = 30;
+  function read() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function touch(id) { var w = read(); w[id] = Date.now(); try { localStorage.setItem(KEY, JSON.stringify(w)); } catch (e) { /* storage blocked */ } }
+  /* ids: one document, or every document in a package (the latest work on any of them counts) */
+  function since(ids) {
+    var w = read(), last = Math.max.apply(null, ids.map(function (id) { return Number(w[id]) || 0; }));
+    return last > 0 && Date.now() - last > DAYS * 86400000;
+  }
+  return { touch: touch, since: since };
 })();
 
 /* WHAT THE EMAILED REMINDERS NEED TO KNOW (29 Dec 2026, Greg). Someone who asked for a link back (js/save-later.js) gets up
