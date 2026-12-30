@@ -95,7 +95,9 @@ window.GV_LEADS_URL = 'https://tovakin-leads.gdm805.workers.dev';
     if (!SHOW_ON[kind] || d.blank) return;
     var s = state(), already = s.sent === docOf(kind) || !!(s.ids || {})[docOf(kind)];
     var paid = !!(window.GVPay && window.GVPay.hasPaid(kind));
-    var show = d.step !== 'start' && (already ? !paid : !hiddenThisVisit);
+    /* paid and finished: that screen has its own "Email me the link", for the PDF (js/email-docs.js). Paid but still
+       answering questions: they need the way back as much as anyone. */
+    var show = d.step !== 'start' && (already ? !(paid && d.step === 'review') : !hiddenThisVisit);
     if (!show) { if (box) box.hidden = true; return; }
     if (already) buildAgain(kind); else if (view !== 'form') build(kind);
     box.hidden = false;
